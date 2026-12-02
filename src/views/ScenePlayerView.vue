@@ -217,7 +217,9 @@ async function playIndex(idx: number) {
 
   const seg = segments.value[idx]
   const speaker = scene.value.speakers.find((sp) => sp.id === seg.speakerId)
-  const audioUrl = await resolveAudioUrl(seg.audio, record.value)
+  const languageMode = audioLangMode.value
+  const audioUrl = languageMode === 'zh-only' ? null : await resolveAudioUrl(seg.audio, record.value)
+  if (languageMode !== audioLangMode.value) return
 
   isPlaying.value = true
   void persistPositionAndExposure(idx)
@@ -234,7 +236,7 @@ async function playIndex(idx: number) {
     rate: playbackRate.value * (speaker?.rate ?? 1),
     pitch: speaker?.pitch ?? 1.0,
     volume: volume.value,
-    languageMode: audioLangMode.value,
+    languageMode,
     onStart: (source) => {
       activeAudioSource.value = source
     },
@@ -247,6 +249,8 @@ async function playIndex(idx: number) {
     }
   })
 
+  if (languageMode !== audioLangMode.value) return
+
   if (res.warning) {
     speechWarning.value = res.warning
   }
@@ -255,6 +259,10 @@ async function playIndex(idx: number) {
     activeAudioSource.value = 'none'
   }
 }
+
+watch(audioLangMode, () => {
+  if (isPlaying.value) void playIndex(currentIndex.value)
+})
 
 function handleSegmentFinished() {
   if (!isPlaying.value || !course.value || !scene.value) return
@@ -812,13 +820,15 @@ onUnmounted(() => {
                   <option :value="2.0">2.0x</option>
                 </select>
 
-                <button
-                  type="button"
-                  class="px-2.5 py-1.5 rounded-lg border border-slate-700 text-slate-200 hover:bg-slate-800"
-                  @click="audioLangMode = audioLangMode === 'en-only' ? 'en-then-zh' : 'en-only'"
+                <select
+                  v-model="audioLangMode"
+                  :aria-label="t.player.audioLanguage"
+                  class="px-2 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-slate-100"
                 >
-                  {{ audioLangMode === 'en-only' ? t.player.audioEnOnly : t.player.audioEnZh }}
-                </button>
+                  <option value="en-only">{{ t.player.audioEnOnly }}</option>
+                  <option value="en-then-zh">{{ t.player.audioEnZh }}</option>
+                  <option value="zh-only">{{ t.player.audioZhOnly }}</option>
+                </select>
 
                 <div class="flex items-center gap-1.5 px-2 py-1 rounded-lg bg-slate-800/80">
                   <VolumeX v-if="volume === 0" class="w-3.5 h-3.5 text-slate-400" />

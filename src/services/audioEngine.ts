@@ -205,61 +205,68 @@ class AudioEngine {
     const volume = Math.min(1.0, Math.max(0.0, req.volume ?? 1.0))
     const languageMode = req.languageMode ?? 'en-only'
 
-    // Priority 1: Pre-generated audio file
-    if (req.audioUrl) {
-      const audioOk = await this.tryPlayAudioFile(req.audioUrl, rate, volume, myToken, () => {
-        if (this.playToken !== myToken) return
-        if (languageMode === 'en-then-zh' && req.textZh) {
-          this.speakSingleUtterance(
-            req.textZh,
-            'zh-CN',
-            undefined,
-            undefined,
-            req.preferredChineseVoiceUri,
-            rate,
-            1.0,
-            volume,
-            myToken,
-            () => {
-              if (this.playToken === myToken) req.onEnd?.()
-            },
-            (errMsg) => {
-              if (this.playToken === myToken) req.onError?.(errMsg)
-            }
-          )
-        } else {
-          req.onEnd?.()
-        }
-      })
+    const onDone = () => {
+      if (this.playToken === myToken) req.onEnd?.()
+    }
+    const onError = (message: string) => {
+      if (this.playToken === myToken) req.onError?.(message)
+    }
+    const fail = (warning: string): PlaybackStartResult => {
+      onError(warning)
+      return { started: false, source: 'none', warning }
+    }
+    const chineseText = req.textZh?.trim()
+    const speakChinese = (text: string) =>
+      this.speakSingleUtterance(
+        text, 'zh-CN', undefined, undefined, req.preferredChineseVoiceUri,
+        rate, 1.0, volume, myToken, onDone, onError
+      )
+    const afterEnglish = () => {
+      if (languageMode === 'en-then-zh' && chineseText) {
+        speakChinese(chineseText)
+      } else {
+        onDone()
+      }
+    }
 
+    // The bundled audio files contain English narration.
+    if (languageMode !== 'zh-only' && req.audioUrl) {
+      const audioOk = await this.tryPlayAudioFile(req.audioUrl, rate, volume, myToken, afterEnglish)
+      if (this.playToken !== myToken) return { started: false, source: 'none' }
       if (audioOk) {
         req.onStart?.('audio-file')
         return { started: true, source: 'audio-file' }
       }
-      // If pre-generated audio failed to load, fall through to Web Speech API
     }
 
-    // Priority 2: Web Speech API
     if (
       typeof window === 'undefined' ||
-      !('speechSynthesis' in window) ||
+      !window.speechSynthesis ||
       typeof SpeechSynthesisUtterance === 'undefined'
     ) {
-      const msg =
-        '当前浏览器不支持 Web Speech API 实时朗读，且该句子未附带音频文件。请更换现代浏览器或导入含音频的课程包。'
-      req.onError?.(msg)
-      return { started: false, source: 'none', warning: msg }
+      return fail(languageMode === 'zh-only'
+        ? '当前浏览器不支持中文实时朗读。'
+        : '当前浏览器不支持 Web Speech API 实时朗读，且该句子未附带音频文件。请更换现代浏览器或导入含音频的课程包。')
+    }
+
+    const diagnostics = this.getDiagnostics()
+    if (languageMode === 'zh-only') {
+      if (!chineseText) return fail('当前句子没有可朗读的中文译文。')
+      if (diagnostics.voicesLoaded > 0 && !diagnostics.hasChineseVoice) {
+        return fail('浏览器未检测到中文语音，请安装或启用中文语音。')
+      }
+      req.onStart?.('web-speech')
+      speakChinese(chineseText)
+      return { started: true, source: 'web-speech' }
     }
 
     const accent = req.accent ?? 'en-US'
-    const diagnostics = this.getDiagnostics()
     let warning: string | undefined
     if (diagnostics.voicesLoaded > 0 && !diagnostics.availableAccents[accent]) {
       warning = `浏览器未安装 ${accent} 语音引擎，将回退到默认英语语音。`
     }
 
     req.onStart?.('web-speech')
-
     this.speakSingleUtterance(
       req.textEn,
       accent,
@@ -270,33 +277,8 @@ class AudioEngine {
       req.pitch ?? 1.0,
       volume,
       myToken,
-      () => {
-        if (this.playToken !== myToken) return
-        if (languageMode === 'en-then-zh' && req.textZh) {
-          this.speakSingleUtterance(
-            req.textZh,
-            'zh-CN',
-            undefined,
-            undefined,
-            req.preferredChineseVoiceUri,
-            rate,
-            1.0,
-            volume,
-            myToken,
-            () => {
-              if (this.playToken === myToken) req.onEnd?.()
-            },
-            (errMsg) => {
-              if (this.playToken === myToken) req.onError?.(errMsg)
-            }
-          )
-        } else {
-          req.onEnd?.()
-        }
-      },
-      (errMsg) => {
-        if (this.playToken === myToken) req.onError?.(errMsg)
-      }
+      afterEnglish,
+      onError
     )
 
     return { started: true, source: 'web-speech', warning }

@@ -4,7 +4,7 @@ export type ThemeMode = 'light' | 'dark' | 'system'
 export type UiLocale = 'zh' | 'en'
 export type SubtitleMode = 'bilingual' | 'en' | 'zh' | 'hidden'
 export type LoopMode = 'off' | 'segment' | 'paragraph' | 'scene' | 'course'
-export type AudioLanguageMode = 'en-only' | 'en-then-zh'
+export type AudioLanguageMode = 'en-only' | 'en-then-zh' | 'zh-only'
 
 export interface UserSettings {
   theme: ThemeMode
