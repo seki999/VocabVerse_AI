@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 495" width="880" height="495">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d24"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="495" fill="url(#bg)"/>
+  <circle cx="760" cy="90" r="180" fill="#c084fc" opacity="0.12"/>
+  <circle cx="120" cy="420" r="160" fill="#ffffff" opacity="0.06"/>
+  <circle cx="695" cy="175" r="36" fill="#c084fc" opacity="0.85"/>
+  <ellipse cx="695" cy="175" rx="92" ry="30" transform="rotate(-22 695 175)" fill="none" stroke="#fff" stroke-width="3" opacity="0.75"/>
+  <circle cx="770" cy="144" r="9" fill="#fde047"/>
+  <rect x="56" y="56" width="290" height="32" rx="16" fill="#ffffff" fill-opacity="0.14"/>
+  <text x="74" y="77" fill="#c084fc" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="700" letter-spacing="1">SCENE 4 · SCI-FI DIAGRAM</text>
+  <text x="56" y="215" fill="#ffffff" font-family="Inter,Segoe UI,sans-serif" font-size="40" font-weight="800">Orbital Station Aurora-7</text>
+  <text x="56" y="262" fill="#e2e8f0" font-family="Inter,Segoe UI,sans-serif" font-size="19" opacity="0.92">Solar flare contingency &amp; resilient shield protocols</text>
+  <rect x="56" y="395" width="120" height="5" rx="2.5" fill="#c084fc"/>
+  <text x="56" y="432" fill="#cbd5e1" font-family="Inter,Segoe UI,sans-serif" font-size="14" opacity="0.78">VocabVerse AI · Demo Schematic Illustration</text>
+</svg>

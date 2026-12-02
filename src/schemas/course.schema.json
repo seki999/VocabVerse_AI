@@ -1,0 +1,690 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://vocabverse.ai/schemas/course.v1.schema.json",
+  "title": "VocabVerse AI Course Schema v1",
+  "description": "Formal, versioned JSON Schema for VocabVerse AI multi-scene English learning courses. Used both by runtime course import validation and CLI validation scripts.",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schemaVersion",
+    "courseId",
+    "title",
+    "titleZh",
+    "description",
+    "createdAt",
+    "updatedAt",
+    "difficulty",
+    "estimatedDurationSeconds",
+    "targetWords",
+    "scenes",
+    "metadata"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "description": "Semantic version of the course schema (e.g., '1.0.0'). Major version 1 is supported by VocabVerse AI v1."
+    },
+    "courseId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_-]{2,63}$",
+      "description": "Stable unique identifier for the course (lowercase letters, digits, hyphens, underscores). Used to preserve learning records across course updates."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "description": "English title of the course."
+    },
+    "titleZh": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "description": "Chinese title of the course."
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000,
+      "description": "Course overview in English or bilingual text."
+    },
+    "descriptionZh": {
+      "type": "string",
+      "maxLength": 2000,
+      "description": "Optional Chinese description of the course."
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 timestamp when the course was first created."
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 timestamp when the course was last updated."
+    },
+    "difficulty": {
+      "$ref": "#/definitions/Difficulty"
+    },
+    "estimatedDurationSeconds": {
+      "type": "integer",
+      "minimum": 60,
+      "description": "Estimated total learning duration of the course in seconds."
+    },
+    "coverImage": {
+      "oneOf": [
+        { "$ref": "#/definitions/ImageAsset" },
+        { "type": "null" }
+      ],
+      "description": "Optional course cover image (relative path, https URL, data:image URI, or ImageAsset object)."
+    },
+    "targetWords": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 300,
+      "items": { "$ref": "#/definitions/TargetWord" },
+      "description": "List of target English vocabulary words taught in this course (default ~50 words)."
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 50,
+      "items": { "$ref": "#/definitions/Scene" },
+      "description": "Ordered list of learning scenes (default 7 scenes, including at least one TOEIC mock exam scene)."
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "author": { "type": "string" },
+        "generator": { "type": "string" },
+        "languagePair": { "type": "string", "default": "en-zh" },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "courseRevision": { "type": "integer", "minimum": 1 },
+        "revisionNotes": { "type": "string" },
+        "declaredCoverageRate": { "type": "number", "minimum": 0, "maximum": 1 },
+        "license": { "type": "string" }
+      }
+    }
+  },
+  "definitions": {
+    "Difficulty": {
+      "type": "object",
+      "required": ["label", "level"],
+      "additionalProperties": true,
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Human-readable difficulty label, e.g., 'TOEIC 800-900' or 'B2 Upper-Intermediate'."
+        },
+        "labelZh": {
+          "type": "string",
+          "description": "Optional Chinese difficulty label."
+        },
+        "cefr": {
+          "type": "string",
+          "enum": ["A1", "A2", "B1", "B2", "C1", "C2"]
+        },
+        "toeicRange": {
+          "type": "string",
+          "description": "Target TOEIC proficiency band, e.g., '800-900'."
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5,
+          "description": "Numeric difficulty scale from 1 (beginner) to 5 (advanced) for sorting."
+        }
+      }
+    },
+    "ImageAsset": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "description": "Relative path inside course folder (e.g. 'images/scene-01.svg'), https URL, or safe data:image/* base64 URI."
+        },
+        {
+          "type": "object",
+          "required": ["src"],
+          "additionalProperties": true,
+          "properties": {
+            "src": { "type": "string", "minLength": 1 },
+            "alt": { "type": "string" },
+            "altZh": { "type": "string" },
+            "caption": { "type": "string" },
+            "captionZh": { "type": "string" },
+            "isPlaceholder": { "type": "boolean" },
+            "placeholderLabel": { "type": "string" }
+          }
+        }
+      ]
+    },
+    "AudioAsset": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "description": "Relative path inside course folder (e.g. 'audio/scene-01-seg-01.mp3') or https URL."
+        },
+        {
+          "type": "object",
+          "required": ["src"],
+          "additionalProperties": true,
+          "properties": {
+            "src": { "type": "string", "minLength": 1 },
+            "durationSeconds": { "type": "number", "minimum": 0 },
+            "startSeconds": { "type": "number", "minimum": 0 },
+            "endSeconds": { "type": "number", "minimum": 0 },
+            "mimeType": { "type": "string" }
+          }
+        }
+      ]
+    },
+    "WordMeaning": {
+      "type": "object",
+      "required": ["zh"],
+      "additionalProperties": true,
+      "properties": {
+        "partOfSpeech": { "type": "string" },
+        "zh": { "type": "string", "minLength": 1 },
+        "en": { "type": "string" },
+        "contextHint": { "type": "string" }
+      }
+    },
+    "Collocation": {
+      "type": "object",
+      "required": ["en"],
+      "additionalProperties": true,
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "zh": { "type": "string" }
+      }
+    },
+    "TargetWord": {
+      "type": "object",
+      "required": [
+        "id",
+        "lemma",
+        "phonetic",
+        "partOfSpeech",
+        "meanings",
+        "definitionEn",
+        "forms",
+        "collocations"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}$"
+        },
+        "lemma": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "phonetic": {
+          "type": "string",
+          "minLength": 1
+        },
+        "partOfSpeech": {
+          "type": "string",
+          "minLength": 1
+        },
+        "meanings": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/definitions/WordMeaning" }
+        },
+        "definitionEn": {
+          "type": "string",
+          "minLength": 1
+        },
+        "forms": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "description": "Explicit surface forms and inflections (plural, past tense, participle, derived forms used in course text)."
+        },
+        "collocations": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/Collocation" }
+        },
+        "image": {
+          "oneOf": [
+            { "$ref": "#/definitions/ImageAsset" },
+            { "type": "null" }
+          ]
+        },
+        "audio": {
+          "oneOf": [
+            { "$ref": "#/definitions/AudioAsset" },
+            { "type": "null" }
+          ]
+        },
+        "examples": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["en"],
+            "properties": {
+              "en": { "type": "string", "minLength": 1 },
+              "zh": { "type": "string" }
+            }
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "Speaker": {
+      "type": "object",
+      "required": ["id", "name"],
+      "additionalProperties": true,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "nameZh": { "type": "string" },
+        "role": { "type": "string" },
+        "accent": {
+          "type": "string",
+          "enum": ["en-US", "en-GB", "en-AU"],
+          "default": "en-US"
+        },
+        "gender": {
+          "type": "string",
+          "enum": ["male", "female", "neutral"],
+          "default": "neutral"
+        },
+        "voiceHint": { "type": "string" },
+        "rate": { "type": "number", "minimum": 0.5, "maximum": 2.0 },
+        "pitch": { "type": "number", "minimum": 0.5, "maximum": 2.0 },
+        "avatar": {
+          "oneOf": [
+            { "$ref": "#/definitions/ImageAsset" },
+            { "type": "null" }
+          ]
+        }
+      }
+    },
+    "WordAnnotation": {
+      "type": "object",
+      "required": ["wordId", "surfaceForm"],
+      "additionalProperties": true,
+      "properties": {
+        "wordId": { "type": "string", "minLength": 1 },
+        "surfaceForm": { "type": "string", "minLength": 1 },
+        "meaningZh": { "type": "string" },
+        "noteEn": { "type": "string" },
+        "noteZh": { "type": "string" }
+      }
+    },
+    "Segment": {
+      "type": "object",
+      "required": [
+        "id",
+        "textEn",
+        "textZh",
+        "durationSeconds",
+        "targetWordIds"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}$"
+        },
+        "paragraphIndex": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Zero-based paragraph grouping index used for paragraph-level looping, navigation, and free-reading layout."
+        },
+        "speakerId": {
+          "type": ["string", "null"]
+        },
+        "textEn": {
+          "type": "string",
+          "minLength": 1
+        },
+        "textZh": {
+          "type": "string"
+        },
+        "image": {
+          "oneOf": [
+            { "$ref": "#/definitions/ImageAsset" },
+            { "type": "null" }
+          ]
+        },
+        "audio": {
+          "oneOf": [
+            { "$ref": "#/definitions/AudioAsset" },
+            { "type": "null" }
+          ]
+        },
+        "durationSeconds": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "targetWordIds": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "optionalWordAnnotations": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/WordAnnotation" }
+        },
+        "passageId": {
+          "type": ["string", "null"],
+          "description": "Optional link to a Passage id (e.g., for TOEIC listening conversation/talk transcript segments)."
+        }
+      }
+    },
+    "Passage": {
+      "type": "object",
+      "required": ["id", "format", "textEn"],
+      "additionalProperties": true,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}$"
+        },
+        "title": { "type": "string" },
+        "titleZh": { "type": "string" },
+        "format": {
+          "type": "string",
+          "enum": [
+            "article",
+            "email",
+            "advertisement",
+            "table",
+            "notice",
+            "chat",
+            "memo",
+            "form",
+            "listening-script",
+            "other"
+          ]
+        },
+        "groupId": {
+          "type": ["string", "null"],
+          "description": "Shared identifier grouping multi-passage TOEIC Part 7 materials."
+        },
+        "headerMeta": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        },
+        "textEn": { "type": "string" },
+        "textZh": { "type": "string" },
+        "tableData": {
+          "type": "object",
+          "required": ["headers", "rows"],
+          "properties": {
+            "headers": { "type": "array", "items": { "type": "string" } },
+            "rows": {
+              "type": "array",
+              "items": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        },
+        "chatMessages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["sender", "textEn"],
+            "properties": {
+              "sender": { "type": "string" },
+              "time": { "type": "string" },
+              "textEn": { "type": "string" },
+              "textZh": { "type": "string" }
+            }
+          }
+        },
+        "image": {
+          "oneOf": [
+            { "$ref": "#/definitions/ImageAsset" },
+            { "type": "null" }
+          ]
+        },
+        "audio": {
+          "oneOf": [
+            { "$ref": "#/definitions/AudioAsset" },
+            { "type": "null" }
+          ]
+        },
+        "segmentIds": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "targetWordIds": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "QuizOption": {
+      "type": "object",
+      "required": ["id", "textEn"],
+      "additionalProperties": true,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "textEn": { "type": "string", "minLength": 1 },
+        "textZh": { "type": "string" },
+        "image": {
+          "oneOf": [
+            { "$ref": "#/definitions/ImageAsset" },
+            { "type": "null" }
+          ]
+        }
+      }
+    },
+    "Quiz": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "question",
+        "explanationEn",
+        "explanationZh",
+        "targetWordIds",
+        "relatedSegmentIds"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}$"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "single-choice",
+            "multiple-choice",
+            "true-false",
+            "fill-in-blank",
+            "word-meaning-match",
+            "image-to-word",
+            "audio-to-word",
+            "reading-comprehension",
+            "listening-comprehension",
+            "en-to-zh",
+            "zh-to-en",
+            "free-sentence"
+          ]
+        },
+        "toeicPart": {
+          "type": ["integer", "null"],
+          "enum": [1, 2, 3, 4, 5, 6, 7, null]
+        },
+        "passageId": {
+          "type": ["string", "null"]
+        },
+        "passageIds": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Optional list of passage IDs for multi-passage TOEIC Part 7 questions."
+        },
+        "audio": {
+          "oneOf": [
+            { "$ref": "#/definitions/AudioAsset" },
+            { "type": "null" }
+          ]
+        },
+        "audioTextEn": {
+          "type": "string",
+          "description": "Fallback spoken text for Web Speech API when no pre-generated audio file is attached."
+        },
+        "audioTextZh": {
+          "type": "string"
+        },
+        "image": {
+          "oneOf": [
+            { "$ref": "#/definitions/ImageAsset" },
+            { "type": "null" }
+          ]
+        },
+        "question": {
+          "type": "string",
+          "minLength": 1
+        },
+        "questionZh": {
+          "type": "string"
+        },
+        "options": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/QuizOption" }
+        },
+        "correctAnswer": {
+          "type": ["string", "boolean", "array", "null"],
+          "items": { "type": "string" },
+          "description": "Correct option id, array of ids (multiple-choice), boolean (true-false), string (fill-in-blank), or null (free-sentence)."
+        },
+        "acceptableAnswers": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "referenceAnswer": { "type": "string" },
+        "referenceAnswerZh": { "type": "string" },
+        "evaluationChecklist": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "explanationEn": { "type": "string" },
+        "explanationZh": { "type": "string" },
+        "maxAudioPlaysInExam": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "targetWordIds": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "relatedSegmentIds": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "Scene": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "titleZh",
+        "description",
+        "estimatedDurationSeconds",
+        "speakers",
+        "segments",
+        "passages",
+        "quizzes",
+        "targetWordIds"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}$"
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "Dynamic scene genre/type chosen freely by the content generator (e.g., 'toeic-mock-exam', 'sci-fi-mystery', 'tech-podcast', 'business-meeting'). Never restricted to a fixed enum."
+        },
+        "typeLabel": {
+          "type": "string",
+          "description": "Human-friendly English label for the dynamic scene type."
+        },
+        "typeLabelZh": {
+          "type": "string",
+          "description": "Human-friendly Chinese label for the dynamic scene type."
+        },
+        "isToeicExam": {
+          "type": "boolean",
+          "default": false,
+          "description": "Marks this scene as a TOEIC Listening & Reading mock exam scene."
+        },
+        "title": { "type": "string", "minLength": 1 },
+        "titleZh": { "type": "string", "minLength": 1 },
+        "description": { "type": "string", "minLength": 1 },
+        "descriptionZh": { "type": "string" },
+        "difficulty": { "$ref": "#/definitions/Difficulty" },
+        "coverImage": {
+          "oneOf": [
+            { "$ref": "#/definitions/ImageAsset" },
+            { "type": "null" }
+          ]
+        },
+        "estimatedDurationSeconds": {
+          "type": "integer",
+          "minimum": 10
+        },
+        "speakers": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/Speaker" }
+        },
+        "segments": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/Segment" }
+        },
+        "passages": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/Passage" }
+        },
+        "quizzes": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/Quiz" }
+        },
+        "toeicConfig": {
+          "type": "object",
+          "additionalProperties": true,
+          "properties": {
+            "timeLimitMinutes": { "type": "integer", "minimum": 1, "maximum": 180 },
+            "listeningPlayLimit": { "type": "integer", "minimum": 1, "maximum": 5 },
+            "partsIncluded": {
+              "type": "array",
+              "items": { "type": "integer", "enum": [1, 2, 3, 4, 5, 6, 7] }
+            },
+            "instructionsEn": { "type": "string" },
+            "instructionsZh": { "type": "string" }
+          }
+        },
+        "targetWordIds": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    }
+  }
+}

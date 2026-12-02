@@ -1,0 +1,1482 @@
+{
+  "schemaVersion": "1.0.0",
+  "courseId": "demo-course",
+  "title": "Global Operations & Strategic Leadership",
+  "titleZh": "全球运营与战略协作实战（示例课程）",
+  "description": "A multi-scene demonstration course showcasing 12 high-frequency TOEIC & workplace vocabulary words across 7 distinct genres—including a tech podcast, harbor mystery, executive negotiation, sci-fi orbital dispatch, urban documentary, leadership interview, and a full 7-part TOEIC Listening & Reading mock exam.",
+  "descriptionZh": "本示例课程精选 12 个高频 TOEIC 与职场核心词汇，通过科技播客、港口悬疑、商务谈判、太空科幻通讯、城市纪录片、深度面试以及完整 7 题型 TOEIC 模拟考试，全面演示 VocabVerse AI 的多场景沉浸学习与词汇覆盖校验体系。",
+  "createdAt": "2026-12-01T09:00:00Z",
+  "updatedAt": "2026-12-02T12:00:00Z",
+  "difficulty": {
+    "label": "TOEIC 800-900",
+    "labelZh": "TOEIC 800-900 分水平",
+    "cefr": "C1",
+    "toeicRange": "800-900",
+    "level": 4
+  },
+  "estimatedDurationSeconds": 2100,
+  "coverImage": {
+    "src": "images/course-cover.svg",
+    "alt": "Global Operations & Strategic Leadership Course Cover",
+    "caption": "Demo Course Schematic Cover",
+    "isPlaceholder": true,
+    "placeholderLabel": "Demo Schematic"
+  },
+  "targetWords": [
+    {
+      "id": "w-negotiate",
+      "lemma": "negotiate",
+      "phonetic": "/nɪˈɡoʊ.ʃi.eɪt/",
+      "partOfSpeech": "v.",
+      "meanings": [
+        { "partOfSpeech": "v.", "zh": "谈判；协商；顺利通过", "en": "to discuss formally to reach an agreement" }
+      ],
+      "definitionEn": "To try to reach an agreement or compromise by formal discussion with another party.",
+      "forms": ["negotiate", "negotiates", "negotiated", "negotiating", "negotiation", "negotiations"],
+      "collocations": [
+        { "en": "negotiate a contract", "zh": "协商合同" },
+        { "en": "negotiate favorable terms", "zh": "争取有利条款" }
+      ],
+      "image": { "src": "images/scene-03-boardroom.svg", "alt": "Negotiating in a boardroom", "isPlaceholder": true, "placeholderLabel": "Schematic" },
+      "tags": ["business", "toeic"]
+    },
+    {
+      "id": "w-streamline",
+      "lemma": "streamline",
+      "phonetic": "/ˈstriːm.laɪn/",
+      "partOfSpeech": "v.",
+      "meanings": [
+        { "partOfSpeech": "v.", "zh": "精简；使高效化；优化流程", "en": "to make an organization or system more efficient" }
+      ],
+      "definitionEn": "To make a system, workflow, or organization simpler, faster, and more effective.",
+      "forms": ["streamline", "streamlines", "streamlined", "streamlining"],
+      "collocations": [
+        { "en": "streamline operations", "zh": "精简运营流程" },
+        { "en": "streamlined workflow", "zh": "高效化工作流" }
+      ],
+      "image": { "src": "images/scene-01-harbor.svg", "alt": "Streamlined container terminal", "isPlaceholder": true, "placeholderLabel": "Schematic" },
+      "tags": ["operations", "toeic"]
+    },
+    {
+      "id": "w-allocate",
+      "lemma": "allocate",
+      "phonetic": "/ˈæl.ə.keɪt/",
+      "partOfSpeech": "v.",
+      "meanings": [
+        { "partOfSpeech": "v.", "zh": "分配；划拨（资金、资源、时间）", "en": "to distribute resources for a particular purpose" }
+      ],
+      "definitionEn": "To set aside and distribute money, staff, time, or equipment for a specific objective.",
+      "forms": ["allocate", "allocates", "allocated", "allocating", "allocation"],
+      "collocations": [
+        { "en": "allocate budget", "zh": "划拨预算" },
+        { "en": "resource allocation", "zh": "资源分配" }
+      ],
+      "image": { "src": "images/scene-01-harbor.svg", "alt": "Energy and resource allocation", "isPlaceholder": true, "placeholderLabel": "Schematic" },
+      "tags": ["finance", "toeic"]
+    },
+    {
+      "id": "w-resilient",
+      "lemma": "resilient",
+      "phonetic": "/rɪˈzɪl.jənt/",
+      "partOfSpeech": "adj.",
+      "meanings": [
+        { "partOfSpeech": "adj.", "zh": "有韧性的；能迅速恢复的；抗压的", "en": "able to withstand or recover quickly from difficult conditions" }
+      ],
+      "definitionEn": "Capable of absorbing disruption and recovering quickly without losing core function.",
+      "forms": ["resilient", "resilience"],
+      "collocations": [
+        { "en": "resilient infrastructure", "zh": "韧性基础设施" },
+        { "en": "supply chain resilience", "zh": "供应链韧性" }
+      ],
+      "image": { "src": "images/scene-04-scifi.svg", "alt": "Resilient orbital shield", "isPlaceholder": true, "placeholderLabel": "Schematic" },
+      "tags": ["strategy", "toeic"]
+    },
+    {
+      "id": "w-scrutinize",
+      "lemma": "scrutinize",
+      "phonetic": "/ˈskruː.tə.naɪz/",
+      "partOfSpeech": "v.",
+      "meanings": [
+        { "partOfSpeech": "v.", "zh": "仔细审查；详查", "en": "to examine or inspect closely and thoroughly" }
+      ],
+      "definitionEn": "To inspect records, figures, or claims with extreme care and critical attention.",
+      "forms": ["scrutinize", "scrutinizes", "scrutinized", "scrutinizing", "scrutiny"],
+      "collocations": [
+        { "en": "scrutinize financial records", "zh": "严查财务账目" },
+        { "en": "under close scrutiny", "zh": "在严密审查之下" }
+      ],
+      "image": { "src": "images/scene-02-mystery.svg", "alt": "Scrutinizing an audit ledger", "isPlaceholder": true, "placeholderLabel": "Schematic" },
+      "tags": ["audit", "toeic"]
+    },
+    {
+      "id": "w-consensus",
+      "lemma": "consensus",
+      "phonetic": "/kənˈsen.səs/",
+      "partOfSpeech": "n.",
+      "meanings": [
+        { "partOfSpeech": "n.", "zh": "共识；一致意见", "en": "a general agreement among a group" }
+      ],
+      "definitionEn": "General agreement reached by all or nearly all members of a group.",
+      "forms": ["consensus"],
+      "collocations": [
+        { "en": "reach a consensus", "zh": "达成共识" },
+        { "en": "broad consensus", "zh": "广泛共识" }
+      ],
+      "image": { "src": "images/scene-03-boardroom.svg", "alt": "Reaching consensus", "isPlaceholder": true, "placeholderLabel": "Schematic" },
+      "tags": ["leadership", "toeic"]
+    },
+    {
+      "id": "w-mitigate",
+      "lemma": "mitigate",
+      "phonetic": "/ˈmɪt.ɪ.ɡeɪt/",
+      "partOfSpeech": "v.",
+      "meanings": [
+        { "partOfSpeech": "v.", "zh": "减轻；缓和；降低（风险、损失）", "en": "to make something less severe, harmful, or painful" }
+      ],
+      "definitionEn": "To reduce the severity, risk, or negative impact of an undesirable event.",
+      "forms": ["mitigate", "mitigates", "mitigated", "mitigating", "mitigation"],
+      "collocations": [
+        { "en": "mitigate risk", "zh": "降低风险" },
+        { "en": "mitigate environmental impact", "zh": "减轻环境影响" }
+      ],
+      "image": { "src": "images/scene-04-scifi.svg", "alt": "Mitigating solar storm risk", "isPlaceholder": true, "placeholderLabel": "Schematic" },
+      "tags": ["risk", "toeic"]
+    },
+    {
+      "id": "w-benchmark",
+      "lemma": "benchmark",
+      "phonetic": "/ˈbentʃ.mɑːrk/",
+      "partOfSpeech": "n./v.",
+      "meanings": [
+        { "partOfSpeech": "n.", "zh": "基准；标杆；衡量标准" },
+        { "partOfSpeech": "v.", "zh": "以……为基准进行评估" }
+      ],
+      "definitionEn": "A standard or point of reference against which performance or quality is measured.",
+      "forms": ["benchmark", "benchmarks", "benchmarked", "benchmarking"],
+      "collocations": [
+        { "en": "industry benchmark", "zh": "行业标杆" },
+        { "en": "benchmark performance", "zh": "对标绩效表现" }
+      ],
+      "image": { "src": "images/scene-05-documentary.svg", "alt": "Transit benchmark", "isPlaceholder": true, "placeholderLabel": "Schematic" },
+      "tags": ["analytics", "toeic"]
+    },
+    {
+      "id": "w-incentive",
+      "lemma": "incentive",
+      "phonetic": "/ɪnˈsen.tɪv/",
+      "partOfSpeech": "n.",
+      "meanings": [
+        { "partOfSpeech": "n.", "zh": "激励措施；奖励；动机", "en": "something that motivates or encourages action" }
+      ],
+      "definitionEn": "A financial or non-financial reward designed to motivate higher effort or desired behavior.",
+      "forms": ["incentive", "incentives"],
+      "collocations": [
+        { "en": "financial incentive", "zh": "经济激励" },
+        { "en": "performance incentives", "zh": "绩效奖励" }
+      ],
+      "image": { "src": "images/scene-03-boardroom.svg", "alt": "Contract incentives", "isPlaceholder": true, "placeholderLabel": "Schematic" },
+      "tags": ["economics", "toeic"]
+    },
+    {
+      "id": "w-collaborate",
+      "lemma": "collaborate",
+      "phonetic": "/kəˈlæb.ə.reɪt/",
+      "partOfSpeech": "v.",
+      "meanings": [
+        { "partOfSpeech": "v.", "zh": "合作；协作；共同研发", "en": "to work jointly with others toward a shared goal" }
+      ],
+      "definitionEn": "To work jointly with colleagues, teams, or external organizations to produce or create something.",
+      "forms": ["collaborate", "collaborates", "collaborated", "collaborating", "collaboration"],
+      "collocations": [
+        { "en": "collaborate closely with", "zh": "与……紧密协作" },
+        { "en": "cross-team collaboration", "zh": "跨团队协作" }
+      ],
+      "image": { "src": "images/scene-06-interview.svg", "alt": "Cross-team collaboration", "isPlaceholder": true, "placeholderLabel": "Schematic" },
+      "tags": ["teamwork", "toeic"]
+    },
+    {
+      "id": "w-contingency",
+      "lemma": "contingency",
+      "phonetic": "/kənˈtɪn.dʒən.si/",
+      "partOfSpeech": "n.",
+      "meanings": [
+        { "partOfSpeech": "n.", "zh": "应急预案；突发事件；备用方案", "en": "a future event or circumstance that is possible but cannot be predicted with certainty" }
+      ],
+      "definitionEn": "A backup plan or reserve prepared in case an unexpected disruption occurs.",
+      "forms": ["contingency", "contingencies"],
+      "collocations": [
+        { "en": "contingency plan", "zh": "应急预案" },
+        { "en": "contingency fund", "zh": "应急备用金" }
+      ],
+      "image": { "src": "images/scene-04-scifi.svg", "alt": "Contingency backup protocol", "isPlaceholder": true, "placeholderLabel": "Schematic" },
+      "tags": ["planning", "toeic"]
+    },
+    {
+      "id": "w-feasible",
+      "lemma": "feasible",
+      "phonetic": "/ˈfiː.zə.bəl/",
+      "partOfSpeech": "adj.",
+      "meanings": [
+        { "partOfSpeech": "adj.", "zh": "可行的；行得通的；切实可行的", "en": "possible and practical to do easily or conveniently" }
+      ],
+      "definitionEn": "Capable of being accomplished practically within existing technical, financial, and time constraints.",
+      "forms": ["feasible", "feasibility"],
+      "collocations": [
+        { "en": "economically feasible", "zh": "经济上可行" },
+        { "en": "feasibility study", "zh": "可行性研究" }
+      ],
+      "image": { "src": "images/scene-06-interview.svg", "alt": "Feasibility evaluation", "isPlaceholder": true, "placeholderLabel": "Schematic" },
+      "tags": ["planning", "toeic"]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene-01-podcast",
+      "order": 1,
+      "type": "tech-podcast",
+      "typeLabel": "Tech Podcast",
+      "typeLabelZh": "科技播客",
+      "isToeicExam": false,
+      "title": "The Harbor Grid Reboot",
+      "titleZh": "海港电网重启：智慧港口背后的运营革命",
+      "description": "Podcast hosts Maya (en-US) and Liam (en-GB) explore how a major coastal port rebuilt its automated logistics grid after an outage.",
+      "descriptionZh": "两位科技播客主播深度拆解一座沿海大港如何在断电危机后重构自动化物流网络。",
+      "coverImage": {
+        "src": "images/scene-01-podcast.svg",
+        "alt": "Tech Podcast Studio Illustration",
+        "caption": "Episode 42: Rebuilding Smart Port Infrastructure",
+        "isPlaceholder": true,
+        "placeholderLabel": "Scene 1 Schematic"
+      },
+      "estimatedDurationSeconds": 240,
+      "speakers": [
+        { "id": "maya", "name": "Maya Chen", "nameZh": "玛雅", "role": "Host", "accent": "en-US", "gender": "female" },
+        { "id": "liam", "name": "Liam Brooks", "nameZh": "利亚姆", "role": "Co-host", "accent": "en-GB", "gender": "male" }
+      ],
+      "segments": [
+        {
+          "id": "s1-seg-01",
+          "paragraphIndex": 0,
+          "speakerId": "maya",
+          "textEn": "Welcome back to Signal & Scale. Today we scrutinize how Northbay Harbor managed to streamline container routing in just six months.",
+          "textZh": "欢迎回到《信号与规模》播客。今天我们来深入剖析北湾港如何在短短六个月内精简集装箱调度流程。",
+          "image": { "src": "images/scene-01-podcast.svg", "alt": "Podcast studio microphones", "isPlaceholder": true, "placeholderLabel": "Podcast Studio" },
+          "audio": null,
+          "durationSeconds": 8,
+          "targetWordIds": ["w-scrutinize", "w-streamline"]
+        },
+        {
+          "id": "s1-seg-02",
+          "paragraphIndex": 0,
+          "speakerId": "liam",
+          "textEn": "What impressed me most was their consensus-driven approach. Engineers had to collaborate with dock unions and negotiate software upgrades without halting ships.",
+          "textZh": "最让我印象深刻的是他们以共识为导向的做法。工程师们必须与码头工会紧密协作，在不中断船只通行的前提下协商软件升级。",
+          "image": null,
+          "audio": null,
+          "durationSeconds": 9,
+          "targetWordIds": ["w-consensus", "w-collaborate", "w-negotiate"]
+        },
+        {
+          "id": "s1-seg-03",
+          "paragraphIndex": 1,
+          "speakerId": "maya",
+          "textEn": "Exactly. To make the grid truly resilient, leadership chose to allocate twelve million dollars toward battery storage and a storm contingency plan.",
+          "textZh": "没错。为了让电网真正具备韧性，管理层决定划拨 1200 万美元用于储能电池和风暴应急预案。",
+          "image": { "src": "images/scene-01-harbor.svg", "alt": "Automated container cranes at harbor", "caption": "Smart cranes powered by allocated micro-grid batteries", "isPlaceholder": true, "placeholderLabel": "Harbor Grid" },
+          "audio": null,
+          "durationSeconds": 9,
+          "targetWordIds": ["w-resilient", "w-allocate", "w-contingency"]
+        },
+        {
+          "id": "s1-seg-04",
+          "paragraphIndex": 1,
+          "speakerId": "liam",
+          "textEn": "They also offered a green-shift incentive to carriers, helping mitigate peak-hour congestion and setting a new regional benchmark that proved financially feasible.",
+          "textZh": "他们还向航运公司提供了绿色错峰激励措施，成功缓解了高峰期拥堵，并树立了在财务上切实可行的区域新标杆。",
+          "image": null,
+          "audio": null,
+          "durationSeconds": 10,
+          "targetWordIds": ["w-incentive", "w-mitigate", "w-benchmark", "w-feasible"]
+        }
+      ],
+      "passages": [],
+      "quizzes": [
+        {
+          "id": "s1-q1",
+          "type": "single-choice",
+          "toeicPart": null,
+          "passageId": null,
+          "audio": null,
+          "image": null,
+          "question": "Why did Northbay Harbor allocate twelve million dollars to battery storage?",
+          "questionZh": "北湾港为什么划拨 1200 万美元用于储能电池？",
+          "options": [
+            { "id": "A", "textEn": "To make the harbor power grid more resilient against outages", "textZh": "让港口电网在停电风险下更具韧性" },
+            { "id": "B", "textEn": "To replace all dock workers with external contractors", "textZh": "用外部承包商取代所有码头工人" },
+            { "id": "C", "textEn": "To cancel the regional benchmark study", "textZh": "取消区域标杆研究" },
+            { "id": "D", "textEn": "To halt shipping routes for six months", "textZh": "暂停航线六个月" }
+          ],
+          "correctAnswer": "A",
+          "explanationEn": "Maya explicitly states that leadership allocated $12 million toward battery storage and a contingency plan to make the grid truly resilient.",
+          "explanationZh": "玛雅明确提到管理层划拨 1200 万美元用于储能和应急预案，目的是让电网真正具备抗压韧性。",
+          "targetWordIds": ["w-allocate", "w-resilient", "w-contingency"],
+          "relatedSegmentIds": ["s1-seg-03"]
+        },
+        {
+          "id": "s1-q2",
+          "type": "fill-in-blank",
+          "toeicPart": null,
+          "passageId": null,
+          "audio": null,
+          "image": null,
+          "question": "The green-shift ________ encouraged shipping carriers to reschedule arrivals and mitigate peak congestion.",
+          "questionZh": "绿色错峰____鼓励航运公司调整到港时间以缓解高峰拥堵。",
+          "correctAnswer": "incentive",
+          "acceptableAnswers": ["incentive", "incentives"],
+          "explanationEn": "'Incentive' means a reward or motivational policy encouraging desired behavior.",
+          "explanationZh": "incentive 表示激励措施或奖励机制，符合鼓励错峰调度的语境。",
+          "targetWordIds": ["w-incentive", "w-mitigate"],
+          "relatedSegmentIds": ["s1-seg-04"]
+        },
+        {
+          "id": "s1-q3",
+          "type": "true-false",
+          "toeicPart": null,
+          "passageId": null,
+          "audio": null,
+          "image": null,
+          "question": "True or False: The port halted all ships for six months while engineers upgraded the routing software.",
+          "questionZh": "判断正误：在工程师升级调度软件期间，港口停航了六个月。",
+          "correctAnswer": false,
+          "explanationEn": "False. Liam notes they negotiated software upgrades without halting ships.",
+          "explanationZh": "错误。利亚姆指出他们在不中断船只通行的情况下协商完成了软件升级。",
+          "targetWordIds": ["w-negotiate", "w-streamline"],
+          "relatedSegmentIds": ["s1-seg-02"]
+        },
+        {
+          "id": "s1-q4",
+          "type": "free-sentence",
+          "toeicPart": null,
+          "passageId": null,
+          "audio": null,
+          "image": null,
+          "question": "Write one original workplace sentence using both 'streamline' and 'feasible'.",
+          "questionZh": "请同时使用 streamline 和 feasible 写一句职场情景英文例句。",
+          "correctAnswer": null,
+          "referenceAnswer": "Automating our invoice review is technically feasible and will streamline monthly closing.",
+          "referenceAnswerZh": "将发票审核自动化在技术上是可行的，并且能够精简月度结账流程。",
+          "evaluationChecklist": [
+            "Uses 'streamline' as a verb meaning to simplify/improve efficiency.",
+            "Uses 'feasible' as an adjective meaning practical/workable.",
+            "Grammar and tense are natural in a workplace context."
+          ],
+          "explanationEn": "Compare your sentence against the reference and checklist. Open-ended writing uses honest self-evaluation in offline mode.",
+          "explanationZh": "请对照参考例句与自检清单评估你的表达，纯前端离线模式不做虚假自动评分。",
+          "targetWordIds": ["w-streamline", "w-feasible"],
+          "relatedSegmentIds": ["s1-seg-01", "s1-seg-04"]
+        }
+      ],
+      "targetWordIds": [
+        "w-negotiate", "w-streamline", "w-allocate", "w-resilient",
+        "w-scrutinize", "w-consensus", "w-mitigate", "w-benchmark",
+        "w-incentive", "w-collaborate", "w-contingency", "w-feasible"
+      ]
+    },
+    {
+      "id": "scene-02-mystery",
+      "order": 2,
+      "type": "harbor-mystery",
+      "typeLabel": "Mystery Drama",
+      "typeLabelZh": "悬疑微剧",
+      "isToeicExam": false,
+      "title": "The Missing Ledger at Pier 9",
+      "titleZh": "九号码头的失踪账册",
+      "description": "Forensic auditor Clara (en-GB) and inspector Owen (en-AU) investigate a midnight freight anomaly at Pier 9.",
+      "descriptionZh": "法务审计师克拉拉与探长欧文在雨夜追查九号码头神秘失踪的货运账册。",
+      "coverImage": {
+        "src": "images/scene-02-mystery.svg",
+        "alt": "Pier 9 Audit Office Mystery",
+        "isPlaceholder": true,
+        "placeholderLabel": "Scene 2 Schematic"
+      },
+      "estimatedDurationSeconds": 240,
+      "speakers": [
+        { "id": "clara", "name": "Clara Vance", "nameZh": "克拉拉", "role": "Auditor", "accent": "en-GB", "gender": "female" },
+        { "id": "owen", "name": "Inspector Owen", "nameZh": "欧文探长", "role": "Investigator", "accent": "en-AU", "gender": "male" }
+      ],
+      "segments": [
+        {
+          "id": "s2-seg-01",
+          "paragraphIndex": 0,
+          "speakerId": "clara",
+          "textEn": "Inspector, when I scrutinized the midnight manifest, three containers deviated sharply from our safety benchmark.",
+          "textZh": "探长，当我仔细核查午夜舱单时，发现有三个集装箱严重偏离了我们的安全基准。",
+          "image": { "src": "images/scene-02-mystery.svg", "alt": "Magnifying glass over shipping ledger", "isPlaceholder": true, "placeholderLabel": "Audit Ledger" },
+          "audio": null,
+          "durationSeconds": 8,
+          "targetWordIds": ["w-scrutinize", "w-benchmark"]
+        },
+        {
+          "id": "s2-seg-02",
+          "paragraphIndex": 0,
+          "speakerId": "owen",
+          "textEn": "Did someone have a financial incentive to bypass the streamlined customs gate and negotiate a private offload?",
+          "textZh": "是不是有人为了经济利益，故意绕过精简后的海关通道并私下协商卸货？",
+          "image": null,
+          "audio": null,
+          "durationSeconds": 8,
+          "targetWordIds": ["w-incentive", "w-streamline", "w-negotiate"]
+        },
+        {
+          "id": "s2-seg-03",
+          "paragraphIndex": 1,
+          "speakerId": "clara",
+          "textEn": "It looks feasible only if two insiders collaborated to re-allocate crane access and disable our contingency sensors.",
+          "textZh": "只有两名内部人员勾结协作，重新分配起重机权限并关闭应急传感器，这件事才行得通。",
+          "image": null,
+          "audio": null,
+          "durationSeconds": 9,
+          "targetWordIds": ["w-feasible", "w-collaborate", "w-allocate", "w-contingency"]
+        },
+        {
+          "id": "s2-seg-04",
+          "paragraphIndex": 1,
+          "speakerId": "owen",
+          "textEn": "Then we need rapid consensus with customs leadership to mitigate reputational damage and prove our oversight remains resilient.",
+          "textZh": "那我们必须迅速与海关高层达成共识，减轻声誉损失，并证明我们的监管体系依然稳固抗压。",
+          "image": null,
+          "audio": null,
+          "durationSeconds": 9,
+          "targetWordIds": ["w-consensus", "w-mitigate", "w-resilient"]
+        }
+      ],
+      "passages": [],
+      "quizzes": [
+        {
+          "id": "s2-q1",
+          "type": "multiple-choice",
+          "toeicPart": null,
+          "passageId": null,
+          "audio": null,
+          "image": null,
+          "question": "According to Clara, which TWO insider actions made the Pier 9 bypass feasible?",
+          "questionZh": "根据克拉拉的分析，哪两项内部操作让绕过监管变得可行？",
+          "options": [
+            { "id": "A", "textEn": "Re-allocating crane access", "textZh": "重新分配起重机权限" },
+            { "id": "B", "textEn": "Disabling contingency sensors", "textZh": "关闭应急传感器" },
+            { "id": "C", "textEn": "Publishing a public consensus report", "textZh": "发布公开共识报告" },
+            { "id": "D", "textEn": "Raising the regional safety benchmark", "textZh": "提高区域安全基准" }
+          ],
+          "correctAnswer": ["A", "B"],
+          "explanationEn": "Clara states insiders had to re-allocate crane access and disable contingency sensors.",
+          "explanationZh": "克拉拉指出必须同时重新分配起重机权限并关闭应急传感器。",
+          "targetWordIds": ["w-feasible", "w-allocate", "w-contingency"],
+          "relatedSegmentIds": ["s2-seg-03"]
+        },
+        {
+          "id": "s2-q2",
+          "type": "word-meaning-match",
+          "toeicPart": null,
+          "passageId": null,
+          "audio": null,
+          "image": null,
+          "question": "Which target word best means 'to examine records or evidence very closely'?",
+          "questionZh": "下列哪个目标词最符合“仔细审查记录或证据”的含义？",
+          "options": [
+            { "id": "A", "textEn": "scrutinize" },
+            { "id": "B", "textEn": "incentive" },
+            { "id": "C", "textEn": "consensus" },
+            { "id": "D", "textEn": "resilient" }
+          ],
+          "correctAnswer": "A",
+          "explanationEn": "Scrutinize means to inspect closely and critically.",
+          "explanationZh": "scrutinize 意为详查、仔细审查。",
+          "targetWordIds": ["w-scrutinize"],
+          "relatedSegmentIds": ["s2-seg-01"]
+        },
+        {
+          "id": "s2-q3",
+          "type": "image-to-word",
+          "toeicPart": null,
+          "passageId": null,
+          "audio": null,
+          "image": { "src": "images/scene-02-mystery.svg", "alt": "Audit magnifying glass scene", "isPlaceholder": true, "placeholderLabel": "Visual Prompt" },
+          "question": "Look at the audit investigation diagram. Which verb describes inspecting every line of the shipping ledger?",
+          "questionZh": "观察审计调查示意图，哪个动词描述“逐行详查货运账册”的动作？",
+          "options": [
+            { "id": "A", "textEn": "scrutinize" },
+            { "id": "B", "textEn": "mitigate" },
+            { "id": "C", "textEn": "allocate" },
+            { "id": "D", "textEn": "negotiate" }
+          ],
+          "correctAnswer": "A",
+          "explanationEn": "The magnifying glass over the audit ledger directly illustrates the verb 'scrutinize'.",
+          "explanationZh": "放大镜与账本的意象对应 scrutinize（仔细审查）。",
+          "targetWordIds": ["w-scrutinize"],
+          "relatedSegmentIds": ["s2-seg-01"]
+        }
+      ],
+      "targetWordIds": [
+        "w-negotiate", "w-streamline", "w-allocate", "w-resilient",
+        "w-scrutinize", "w-consensus", "w-mitigate", "w-benchmark",
+        "w-incentive", "w-collaborate", "w-contingency", "w-feasible"
+      ]
+    },
+    {
+      "id": "scene-03-boardroom",
+      "order": 3,
+      "type": "business-negotiation",
+      "typeLabel": "Executive Negotiation",
+      "typeLabelZh": "商务谈判",
+      "isToeicExam": false,
+      "title": "Negotiating the Solar Logistics Deal",
+      "titleZh": "太阳能物流合约的高管谈判",
+      "description": "Procurement VP David and vendor director Elena finalize a five-year clean freight agreement.",
+      "descriptionZh": "采购副总裁大卫与供应商总监埃琳娜就五年期绿色货运合约展开关键谈判。",
+      "coverImage": {
+        "src": "images/scene-03-boardroom.svg",
+        "alt": "Executive Boardroom Negotiation",
+        "isPlaceholder": true,
+        "placeholderLabel": "Scene 3 Schematic"
+      },
+      "estimatedDurationSeconds": 240,
+      "speakers": [
+        { "id": "david", "name": "David Park", "nameZh": "大卫", "role": "VP of Procurement", "accent": "en-US", "gender": "male" },
+        { "id": "elena", "name": "Elena Rostova", "nameZh": "埃琳娜", "role": "Vendor Director", "accent": "en-US", "gender": "female" }
+      ],
+      "segments": [
+        {
+          "id": "s3-seg-01",
+          "paragraphIndex": 0,
+          "speakerId": "david",
+          "textEn": "Elena, our finance team scrutinized your revised quote. Before we reach a consensus, we need to negotiate clearer delivery benchmarks.",
+          "textZh": "埃琳娜，我们的财务团队仔细审核了你们的新报价。在达成共识之前，我们需要协商更明确的交付基准。",
+          "image": { "src": "images/scene-03-boardroom.svg", "alt": "Boardroom chart comparison", "isPlaceholder": true, "placeholderLabel": "Boardroom" },
+          "audio": null,
+          "durationSeconds": 9,
+          "targetWordIds": ["w-scrutinize", "w-consensus", "w-negotiate", "w-benchmark"]
+        },
+        {
+          "id": "s3-seg-02",
+          "paragraphIndex": 0,
+          "speakerId": "elena",
+          "textEn": "Completely fair. If you allocate an early deposit, we can streamline customs clearance and build a resilient backup fleet.",
+          "textZh": "非常合理。如果贵方能先划拨一笔预付款，我们就能精简清关流程，并建立具备抗压韧性的备用车队。",
+          "image": null,
+          "audio": null,
+          "durationSeconds": 8,
+          "targetWordIds": ["w-allocate", "w-streamline", "w-resilient"]
+        },
+        {
+          "id": "s3-seg-03",
+          "paragraphIndex": 1,
+          "speakerId": "david",
+          "textEn": "That timeline sounds feasible, provided we collaborate on a winter contingency fund to mitigate fuel spikes.",
+          "textZh": "这个时间表听起来切实可行，前提是我们共同协作设立冬季应急基金以缓解油价飙升风险。",
+          "image": null,
+          "audio": null,
+          "durationSeconds": 8,
+          "targetWordIds": ["w-feasible", "w-collaborate", "w-contingency", "w-mitigate"]
+        },
+        {
+          "id": "s3-seg-04",
+          "paragraphIndex": 1,
+          "speakerId": "elena",
+          "textEn": "Agreed. Adding an on-time performance incentive will keep both teams aligned for the entire five-year term.",
+          "textZh": "没问题。增加准点履约激励条款会让双方团队在整整五年合约期内保持高度一致。",
+          "image": null,
+          "audio": null,
+          "durationSeconds": 8,
+          "targetWordIds": ["w-incentive"]
+        }
+      ],
+      "passages": [],
+      "quizzes": [
+        {
+          "id": "s3-q1",
+          "type": "audio-to-word",
+          "toeicPart": null,
+          "passageId": null,
+          "audio": null,
+          "audioTextEn": "consensus. Before we reach a consensus, we need clearer delivery benchmarks.",
+          "image": null,
+          "question": "Listen to the audio prompt and choose the target word being pronounced and used.",
+          "questionZh": "收听语音提示，选出其中朗读并使用的核心目标词。",
+          "options": [
+            { "id": "A", "textEn": "consensus" },
+            { "id": "B", "textEn": "contingency" },
+            { "id": "C", "textEn": "collaborate" },
+            { "id": "D", "textEn": "incentive" }
+          ],
+          "correctAnswer": "A",
+          "explanationEn": "The audio pronounces 'consensus', meaning general agreement among negotiating parties.",
+          "explanationZh": "语音朗读的是 consensus（共识、一致意见）。",
+          "targetWordIds": ["w-consensus", "w-benchmark"],
+          "relatedSegmentIds": ["s3-seg-01"]
+        },
+        {
+          "id": "s3-q2",
+          "type": "en-to-zh",
+          "toeicPart": null,
+          "passageId": null,
+          "audio": null,
+          "image": null,
+          "question": "Choose the most accurate Chinese translation for: 'mitigate fuel spikes through a winter contingency fund'",
+          "questionZh": "选择最贴切的中文翻译：",
+          "options": [
+            { "id": "A", "textEn": "通过冬季应急基金缓解燃料价格飙升风险" },
+            { "id": "B", "textEn": "取消冬季燃料采购的财务审计" },
+            { "id": "C", "textEn": "通过降低准点率减少运输激励" },
+            { "id": "D", "textEn": "重新起草五年期太阳能广告标杆" }
+          ],
+          "correctAnswer": "A",
+          "explanationEn": "'Mitigate' means to lessen severity, and 'contingency fund' means an emergency reserve fund.",
+          "explanationZh": "mitigate 意为缓解/减轻，contingency fund 意为应急备用基金。",
+          "targetWordIds": ["w-mitigate", "w-contingency"],
+          "relatedSegmentIds": ["s3-seg-03"]
+        },
+        {
+          "id": "s3-q3",
+          "type": "zh-to-en",
+          "toeicPart": null,
+          "passageId": null,
+          "audio": null,
+          "image": null,
+          "question": "Translate into English using 'allocate' and 'streamline': 如果你们能先划拨一笔预付款，我们就能精简清关流程。",
+          "questionZh": "请使用 allocate 和 streamline 进行中译英练习（开放题自评）。",
+          "correctAnswer": null,
+          "referenceAnswer": "If you allocate an early deposit, we can streamline customs clearance.",
+          "referenceAnswerZh": "如果贵方能先划拨一笔预付款，我们就能精简清关流程。",
+          "evaluationChecklist": [
+            "Uses 'allocate' naturally with deposit/budget.",
+            "Uses 'streamline' with customs clearance/process."
+          ],
+          "explanationEn": "Review your phrasing against the reference sentence and checklist.",
+          "explanationZh": "对照参考译文检查用词准确度与时态。",
+          "targetWordIds": ["w-allocate", "w-streamline"],
+          "relatedSegmentIds": ["s3-seg-02"]
+        }
+      ],
+      "targetWordIds": [
+        "w-negotiate", "w-streamline", "w-allocate", "w-resilient",
+        "w-scrutinize", "w-consensus", "w-mitigate", "w-benchmark",
+        "w-incentive", "w-collaborate", "w-contingency", "w-feasible"
+      ]
+    },
+    {
+      "id": "scene-04-scifi",
+      "order": 4,
+      "type": "sci-fi-dispatch",
+      "typeLabel": "Sci-Fi Dispatch",
+      "typeLabelZh": "科幻太空通讯",
+      "isToeicExam": false,
+      "title": "Orbital Station Aurora-7",
+      "titleZh": "奥罗拉七号轨道空间站危机",
+      "description": "Commander Kira (en-AU) and chief engineer Mateo (en-US) protect an orbital relay station during an unexpected solar flare.",
+      "descriptionZh": "指挥官凯拉与首席工程师马特奥在突如其来的太阳耀斑中抢修轨道中继站。",
+      "coverImage": {
+        "src": "images/scene-04-scifi.svg",
+        "alt": "Orbital Station Aurora-7",
+        "isPlaceholder": true,
+        "placeholderLabel": "Scene 4 Schematic"
+      },
+      "estimatedDurationSeconds": 240,
+      "speakers": [
+        { "id": "kira", "name": "Commander Kira", "nameZh": "凯拉指挥官", "role": "Station Commander", "accent": "en-AU", "gender": "female" },
+        { "id": "mateo", "name": "Mateo Silva", "nameZh": "马特奥", "role": "Chief Engineer", "accent": "en-US", "gender": "male" }
+      ],
+      "segments": [
+        {
+          "id": "s4-seg-01",
+          "paragraphIndex": 0,
+          "speakerId": "kira",
+          "textEn": "Aurora-7 log: radiation telemetry exceeded our safety benchmark. Mateo, activate the solar-flare contingency immediately to mitigate hull interference.",
+          "textZh": "奥罗拉七号日志：辐射遥测值已超过安全基准。马特奥，立即启动太阳耀斑应急预案，减轻对船体的干扰。",
+          "image": { "src": "images/scene-04-scifi.svg", "alt": "Orbital relay in solar storm", "isPlaceholder": true, "placeholderLabel": "Aurora-7" },
+          "audio": null,
+          "durationSeconds": 10,
+          "targetWordIds": ["w-benchmark", "w-contingency", "w-mitigate"]
+        },
+        {
+          "id": "s4-seg-02",
+          "paragraphIndex": 0,
+          "speakerId": "mateo",
+          "textEn": "Already on it. I am scrutinizing reactor heat and re-allocating power so our magnetic shields remain resilient.",
+          "textZh": "正在执行。我正在严密监测反应堆热量并重新分配电力，以确保磁力护盾保持稳定抗压。",
+          "image": null,
+          "audio": null,
+          "durationSeconds": 8,
+          "targetWordIds": ["w-scrutinize", "w-allocate", "w-resilient"]
+        },
+        {
+          "id": "s4-seg-03",
+          "paragraphIndex": 1,
+          "speakerId": "kira",
+          "textEn": "Mission control wants consensus before we streamline telemetry packets. Is a manual relay switchover feasible while we collaborate with Lunar Base?",
+          "textZh": "地面控制中心希望我们在精简遥测数据包前先达成一致意见。在我们与月球基地协作的同时，手动切换中继是否可行？",
+          "image": null,
+          "audio": null,
+          "durationSeconds": 10,
+          "targetWordIds": ["w-consensus", "w-streamline", "w-feasible", "w-collaborate"]
+        },
+        {
+          "id": "s4-seg-04",
+          "paragraphIndex": 1,
+          "speakerId": "mateo",
+          "textEn": "Yes, if we negotiate priority bandwidth now—and honestly, staying alive is all the incentive my crew needs!",
+          "textZh": "可行，只要我们现在就协商拿到优先带宽——说实话，保住全员安全就是团队最大的动力了！",
+          "image": null,
+          "audio": null,
+          "durationSeconds": 8,
+          "targetWordIds": ["w-negotiate", "w-incentive"]
+        }
+      ],
+      "passages": [
+        {
+          "id": "s4-p1",
+          "title": "Aurora-7 Emergency Telemetry Bulletin",
+          "format": "notice",
+          "textEn": "ALERT: Solar storm Class-X detected. Crew must scrutinize thermal sensors, allocate 40% reserve energy to resilient shield coils, and maintain contingency communications with Lunar Base.",
+          "textZh": "警报：检测到 X 级太阳风暴。机组必须严密监控热传感器，将 40% 备用电力分配至抗压护盾线圈，并与月球基地维持应急通讯。",
+          "targetWordIds": ["w-scrutinize", "w-allocate", "w-resilient", "w-contingency"]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "s4-q1",
+          "type": "reading-comprehension",
+          "toeicPart": null,
+          "passageId": "s4-p1",
+          "audio": null,
+          "image": null,
+          "question": "According to the Emergency Telemetry Bulletin, what percentage of reserve energy must be allocated to shield coils?",
+          "questionZh": "根据紧急遥测通告，必须将多少比例的备用电力分配给护盾线圈？",
+          "options": [
+            { "id": "A", "textEn": "15%" },
+            { "id": "B", "textEn": "40%" },
+            { "id": "C", "textEn": "65%" },
+            { "id": "D", "textEn": "90%" }
+          ],
+          "correctAnswer": "B",
+          "explanationEn": "The bulletin directs the crew to allocate 40% reserve energy to the resilient shield coils.",
+          "explanationZh": "通告明确要求将 40% 的备用能源分配给护盾线圈。",
+          "targetWordIds": ["w-allocate", "w-resilient"],
+          "relatedSegmentIds": ["s4-seg-02"]
+        },
+        {
+          "id": "s4-q2",
+          "type": "listening-comprehension",
+          "toeicPart": null,
+          "passageId": null,
+          "audio": null,
+          "audioTextEn": "Mission control wants consensus before we streamline telemetry packets and negotiate priority bandwidth with Lunar Base.",
+          "image": null,
+          "question": "Listen to the dispatch clip. What does Mission Control require before streamlining telemetry packets?",
+          "questionZh": "听通讯片段：在精简遥测数据包之前，任务控制中心要求先完成什么？",
+          "options": [
+            { "id": "A", "textEn": "Consensus among the team" },
+            { "id": "B", "textEn": "Shutting down Lunar Base" },
+            { "id": "C", "textEn": "Canceling priority bandwidth" },
+            { "id": "D", "textEn": "Ignoring safety benchmarks" }
+          ],
+          "correctAnswer": "A",
+          "explanationEn": "Commander Kira states that Mission Control wants consensus before streamlining telemetry packets.",
+          "explanationZh": "凯拉指挥官提到地面控制中心要求在精简遥测包前先达成共识。",
+          "targetWordIds": ["w-consensus", "w-streamline", "w-negotiate"],
+          "relatedSegmentIds": ["s4-seg-03"]
+        }
+      ],
+      "targetWordIds": [
+        "w-negotiate", "w-streamline", "w-allocate", "w-resilient",
+        "w-scrutinize", "w-consensus", "w-mitigate", "w-benchmark",
+        "w-incentive", "w-collaborate", "w-contingency", "w-feasible"
+      ]
+    },
+    {
+      "id": "scene-05-documentary",
+      "order": 5,
+      "type": "urban-documentary",
+      "typeLabel": "Urban Documentary",
+      "typeLabelZh": "城市纪录片",
+      "isToeicExam": false,
+      "title": "Rebuilding the Riverfront Transit Line",
+      "titleZh": "重塑滨河轻轨：可持续城市更新纪实",
+      "description": "A documentary narrator (en-GB) and urban planner Dr. Hannah Lin (en-US) examine how a flooded commuter bridge became a climate-ready transit model.",
+      "descriptionZh": "纪录片旁白与城市规划专家林博士共同回顾受损通勤桥如何蜕变为气候韧性交通标杆。",
+      "coverImage": {
+        "src": "images/scene-05-documentary.svg",
+        "alt": "Riverfront Transit Bridge Documentary",
+        "isPlaceholder": true,
+        "placeholderLabel": "Scene 5 Schematic"
+      },
+      "estimatedDurationSeconds": 240,
+      "speakers": [
+        { "id": "narrator", "name": "Arthur Wells", "nameZh": "旁白", "role": "Narrator", "accent": "en-GB", "gender": "male" },
+        { "id": "hannah", "name": "Dr. Hannah Lin", "nameZh": "林博士", "role": "Urban Planner", "accent": "en-US", "gender": "female" }
+      ],
+      "segments": [
+        {
+          "id": "s5-seg-01",
+          "paragraphIndex": 0,
+          "speakerId": "narrator",
+          "textEn": "After the 2023 floods, civic engineers collaborated with hydrologists to scrutinize every bridge pier and build a truly resilient transit corridor.",
+          "textZh": "2023 年洪水过后，市政工程师与水文学家紧密协作，逐一详查每一座桥墩，以打造真正具有抗灾韧性的交通走廊。",
+          "image": { "src": "images/scene-05-documentary.svg", "alt": "Riverfront bridge arch", "isPlaceholder": true, "placeholderLabel": "Transit Bridge" },
+          "audio": null,
+          "durationSeconds": 9,
+          "targetWordIds": ["w-collaborate", "w-scrutinize", "w-resilient"]
+        },
+        {
+          "id": "s5-seg-02",
+          "paragraphIndex": 0,
+          "speakerId": "hannah",
+          "textEn": "Our first hurdle was building public consensus to allocate municipal bonds while negotiating land rights with riverside warehouses.",
+          "textZh": "我们的第一个难关是凝聚公众共识以划拨市政债券，同时与河岸仓库业主协商土地使用权。",
+          "image": null,
+          "audio": null,
+          "durationSeconds": 9,
+          "targetWordIds": ["w-consensus", "w-allocate", "w-negotiate"]
+        },
+        {
+          "id": "s5-seg-03",
+          "paragraphIndex": 1,
+          "speakerId": "narrator",
+          "textEn": "By streamlining ticketing and adding off-peak commuter incentives, the agency mitigated highway emissions and surpassed its ridership benchmark.",
+          "textZh": "通过精简票务流程并推出非高峰通勤激励政策，交通局有效缓解了高速路排放，并超越了客流基准目标。",
+          "image": null,
+          "audio": null,
+          "durationSeconds": 9,
+          "targetWordIds": ["w-streamline", "w-incentive", "w-mitigate", "w-benchmark"]
+        },
+        {
+          "id": "s5-seg-04",
+          "paragraphIndex": 1,
+          "speakerId": "hannah",
+          "textEn": "Even our floodgate contingency sensors proved economically feasible, inspiring neighboring cities to replicate the blueprint.",
+          "textZh": "就连我们的防洪闸应急传感器在经济上也被证明切实可行，激励了周边城市复制这一蓝图。",
+          "image": null,
+          "audio": null,
+          "durationSeconds": 8,
+          "targetWordIds": ["w-contingency", "w-feasible"]
+        }
+      ],
+      "passages": [],
+      "quizzes": [
+        {
+          "id": "s5-q1",
+          "type": "single-choice",
+          "toeicPart": null,
+          "passageId": null,
+          "audio": null,
+          "image": null,
+          "question": "How did the transit agency surpass its ridership benchmark?",
+          "questionZh": "交通局是如何超越客流基准目标的？",
+          "options": [
+            { "id": "A", "textEn": "By streamlining ticketing and adding off-peak commuter incentives" },
+            { "id": "B", "textEn": "By closing riverside stations during rainstorms" },
+            { "id": "C", "textEn": "By eliminating municipal bond allocations" },
+            { "id": "D", "textEn": "By increasing highway tolls without notice" }
+          ],
+          "correctAnswer": "A",
+          "explanationEn": "The narrator explains that streamlined ticketing and off-peak commuter incentives mitigated emissions and surpassed ridership benchmarks.",
+          "explanationZh": "旁白提到精简票务和非高峰通勤激励政策共同推动了客流超标完成。",
+          "targetWordIds": ["w-streamline", "w-incentive", "w-benchmark"],
+          "relatedSegmentIds": ["s5-seg-03"]
+        },
+        {
+          "id": "s5-q2",
+          "type": "fill-in-blank",
+          "toeicPart": null,
+          "passageId": null,
+          "audio": null,
+          "image": null,
+          "question": "Municipal engineers had to build public ________ before issuing bonds for the new bridge.",
+          "questionZh": "市政工程师在发行新桥债券前必须先凝聚公众____。",
+          "correctAnswer": "consensus",
+          "acceptableAnswers": ["consensus"],
+          "explanationEn": "'Consensus' refers to broad public agreement.",
+          "explanationZh": "consensus 意为共识、一致意见。",
+          "targetWordIds": ["w-consensus"],
+          "relatedSegmentIds": ["s5-seg-02"]
+        }
+      ],
+      "targetWordIds": [
+        "w-negotiate", "w-streamline", "w-allocate", "w-resilient",
+        "w-scrutinize", "w-consensus", "w-mitigate", "w-benchmark",
+        "w-incentive", "w-collaborate", "w-contingency", "w-feasible"
+      ]
+    },
+    {
+      "id": "scene-06-interview",
+      "order": 6,
+      "type": "career-interview",
+      "typeLabel": "Executive Interview",
+      "typeLabelZh": "高管面试",
+      "isToeicExam": false,
+      "title": "Final Round: Operations Lead Interview",
+      "titleZh": "终面现场：运营负责人实战问答",
+      "description": "Hiring Director Rachel (en-US) interviews candidate Daniel (en-GB) about leading a global fulfillment turnaround.",
+      "descriptionZh": "招聘总监雷切尔向候选人丹尼尔提问如何主导全球履约中心的扭亏为盈项目。",
+      "coverImage": {
+        "src": "images/scene-06-interview.svg",
+        "alt": "Leadership Panel Interview",
+        "isPlaceholder": true,
+        "placeholderLabel": "Scene 6 Schematic"
+      },
+      "estimatedDurationSeconds": 240,
+      "speakers": [
+        { "id": "rachel", "name": "Rachel Alvarez", "nameZh": "雷切尔", "role": "Hiring Director", "accent": "en-US", "gender": "female" },
+        { "id": "daniel", "name": "Daniel Grant", "nameZh": "丹尼尔", "role": "Candidate", "accent": "en-GB", "gender": "male" }
+      ],
+      "segments": [
+        {
+          "id": "s6-seg-01",
+          "paragraphIndex": 0,
+          "speakerId": "rachel",
+          "textEn": "Daniel, tell me about a time you had to scrutinize a failing process and negotiate cross-department consensus under pressure.",
+          "textZh": "丹尼尔，请谈谈你曾在高压下详查一个失灵的流程，并协商达成跨部门共识的经历。",
+          "image": { "src": "images/scene-06-interview.svg", "alt": "Interview studio", "isPlaceholder": true, "placeholderLabel": "Panel Interview" },
+          "audio": null,
+          "durationSeconds": 8,
+          "targetWordIds": ["w-scrutinize", "w-negotiate", "w-consensus"]
+        },
+        {
+          "id": "s6-seg-02",
+          "paragraphIndex": 0,
+          "speakerId": "daniel",
+          "textEn": "Last year our European hub missed its shipping benchmark. I collaborated with warehouse leads to streamline packing and re-allocate weekend shifts.",
+          "textZh": "去年我们的欧洲中心未能达到发货基准。我与仓储主管协作精简了打包流程，并重新分配了周末班次。",
+          "image": null,
+          "audio": null,
+          "durationSeconds": 9,
+          "targetWordIds": ["w-benchmark", "w-collaborate", "w-streamline", "w-allocate"]
+        },
+        {
+          "id": "s6-seg-03",
+          "paragraphIndex": 1,
+          "speakerId": "rachel",
+          "textEn": "Impressive. How did you mitigate burnout and ensure the turnaround stayed feasible during peak holidays?",
+          "textZh": "令人印象深刻。你是如何缓解员工倦怠，并确保这套改革在旺季依然切实可行的？",
+          "image": null,
+          "audio": null,
+          "durationSeconds": 7,
+          "targetWordIds": ["w-mitigate", "w-feasible"]
+        },
+        {
+          "id": "s6-seg-04",
+          "paragraphIndex": 1,
+          "speakerId": "daniel",
+          "textEn": "We paired transparent overtime incentives with a temporary-staff contingency roster, creating a resilient team that cut delays by forty percent.",
+          "textZh": "我们将透明的加班激励与临时人力应急名单结合起来，打造出一支极具韧性的团队，把延误率降低了 40%。",
+          "image": null,
+          "audio": null,
+          "durationSeconds": 9,
+          "targetWordIds": ["w-incentive", "w-contingency", "w-resilient"]
+        }
+      ],
+      "passages": [],
+      "quizzes": [
+        {
+          "id": "s6-q1",
+          "type": "single-choice",
+          "toeicPart": null,
+          "passageId": null,
+          "audio": null,
+          "image": null,
+          "question": "What two measures helped Daniel build a resilient fulfillment team?",
+          "questionZh": "哪两项举措帮助丹尼尔打造了一支极具韧性的履约团队？",
+          "options": [
+            { "id": "A", "textEn": "Transparent overtime incentives and a temporary-staff contingency roster" },
+            { "id": "B", "textEn": "Canceling weekend shifts and removing safety benchmarks" },
+            { "id": "C", "textEn": "Outsourcing all packing without consulting warehouse leads" },
+            { "id": "D", "textEn": "Suspending holiday orders for forty days" }
+          ],
+          "correctAnswer": "A",
+          "explanationEn": "Daniel combined transparent overtime incentives with a temporary-staff contingency roster.",
+          "explanationZh": "丹尼尔结合了透明的加班激励与临时人力应急名单。",
+          "targetWordIds": ["w-incentive", "w-contingency", "w-resilient"],
+          "relatedSegmentIds": ["s6-seg-04"]
+        },
+        {
+          "id": "s6-q2",
+          "type": "free-sentence",
+          "toeicPart": null,
+          "passageId": null,
+          "audio": null,
+          "image": null,
+          "question": "In an interview answer, write one sentence explaining how you would use 'collaborate' and 'mitigate' to solve a project delay.",
+          "questionZh": "模拟面试作答：用 collaborate 和 mitigate 写一句解决项目延期的英文回答。",
+          "correctAnswer": null,
+          "referenceAnswer": "I would collaborate with engineering and design early to mitigate critical bottlenecks before launch.",
+          "referenceAnswerZh": "我会尽早与研发和设计团队协作，在上线前缓解关键瓶颈风险。",
+          "evaluationChecklist": [
+            "Uses 'collaborate with ...' properly.",
+            "Uses 'mitigate' with a risk, delay, or negative impact."
+          ],
+          "explanationEn": "Use the reference answer and checklist to evaluate your interview phrasing.",
+          "explanationZh": "对照参考回答与检查项完成自我评价。",
+          "targetWordIds": ["w-collaborate", "w-mitigate"],
+          "relatedSegmentIds": ["s6-seg-02", "s6-seg-03"]
+        }
+      ],
+      "targetWordIds": [
+        "w-negotiate", "w-streamline", "w-allocate", "w-resilient",
+        "w-scrutinize", "w-consensus", "w-mitigate", "w-benchmark",
+        "w-incentive", "w-collaborate", "w-contingency", "w-feasible"
+      ]
+    },
+    {
+      "id": "scene-07-toeic",
+      "order": 7,
+      "type": "toeic-mock-exam",
+      "typeLabel": "TOEIC Mock Exam",
+      "typeLabelZh": "TOEIC 模拟考试",
+      "isToeicExam": true,
+      "title": "TOEIC L&R Full-Part Mock Practice",
+      "titleZh": "TOEIC 听力与阅读全题型模拟实战（Part 1–7）",
+      "description": "A comprehensive TOEIC Listening & Reading practice scene spanning Parts 1 through 7 with photograph audio, multi-speaker conversation, announcement talk, incomplete sentences, text completion memo, and multi-passage email/table/chat reading.",
+      "descriptionZh": "涵盖 TOEIC 听力与阅读全部七大题型（Part 1 图片、Part 2 应答、Part 3 对话、Part 4 独白、Part 5 单句填空、Part 6 短文填空、Part 7 多篇关联邮件/表格/聊天阅读），支持学习模式与正式考试模式。",
+      "coverImage": {
+        "src": "images/scene-07-toeic-cover.svg",
+        "alt": "TOEIC L&R Mock Exam Cover",
+        "isPlaceholder": true,
+        "placeholderLabel": "TOEIC Mock"
+      },
+      "estimatedDurationSeconds": 660,
+      "toeicConfig": {
+        "timeLimitMinutes": 20,
+        "listeningPlayLimit": 1,
+        "partsIncluded": [1, 2, 3, 4, 5, 6, 7],
+        "instructionsEn": "Formal Exam Mode hides transcripts, translations, and answers, enforces 1 audio playback per listening item, and runs a 20-minute countdown. Accuracy is for self-practice only and is not an official ETS scaled score.",
+        "instructionsZh": "正式考试模式将隐藏听力原文、中文翻译和即时答案，每道听力仅限播放 1 次，并开启 20 分钟倒计时。所得正确率仅供自我检测，不等同于官方 TOEIC 换算分数。"
+      },
+      "speakers": [
+        { "id": "sp-woman", "name": "Sophie (US)", "nameZh": "索菲", "role": "Operations Manager", "accent": "en-US", "gender": "female" },
+        { "id": "sp-man", "name": "Marcus (UK)", "nameZh": "马库斯", "role": "Logistics Lead", "accent": "en-GB", "gender": "male" },
+        { "id": "sp-announcer", "name": "Claire (AU)", "nameZh": "广播员", "role": "Announcer", "accent": "en-AU", "gender": "female" }
+      ],
+      "segments": [
+        {
+          "id": "t-seg-p3-1",
+          "paragraphIndex": 0,
+          "speakerId": "sp-woman",
+          "passageId": "p-toeic-part3-conv",
+          "textEn": "Marcus, did finance approve our request to allocate extra funds for the Q4 customs software?",
+          "textZh": "马库斯，财务部批准我们为第四季度清关软件划拨额外资金的申请了吗？",
+          "audio": null,
+          "durationSeconds": 6,
+          "targetWordIds": ["w-allocate"]
+        },
+        {
+          "id": "t-seg-p3-2",
+          "paragraphIndex": 0,
+          "speakerId": "sp-man",
+          "passageId": "p-toeic-part3-conv",
+          "textEn": "Not yet. They want to scrutinize the vendor's maintenance fees first, so we need to negotiate a lower annual renewal rate by Friday.",
+          "textZh": "还没有。他们想先仔细审查供应商的维护费用，所以我们必须在周五前协商降低年度续约费率。",
+          "audio": null,
+          "durationSeconds": 8,
+          "targetWordIds": ["w-scrutinize", "w-negotiate"]
+        },
+        {
+          "id": "t-seg-p3-3",
+          "paragraphIndex": 0,
+          "speakerId": "sp-woman",
+          "passageId": "p-toeic-part3-conv",
+          "textEn": "Understood. Let's collaborate with the legal team this afternoon so the rollout stays feasible before holiday shipping peaks.",
+          "textZh": "明白。今天下午我们和法务团队协作一下，确保上线计划在假日货运高峰前切实可行。",
+          "audio": null,
+          "durationSeconds": 7,
+          "targetWordIds": ["w-collaborate", "w-feasible"]
+        },
+        {
+          "id": "t-seg-p4-1",
+          "paragraphIndex": 1,
+          "speakerId": "sp-announcer",
+          "passageId": "p-toeic-part4-talk",
+          "textEn": "Attention all Meridian Warehouse staff. To mitigate winter delivery delays and maintain our 99 percent on-time benchmark, we are activating our seasonal contingency schedule next Monday.",
+          "textZh": "各位子午线仓库员工请注意。为缓解冬季配送延误并维持 99% 的准点基准，我们将于下周一启动季节性应急排班表。",
+          "audio": null,
+          "durationSeconds": 10,
+          "targetWordIds": ["w-mitigate", "w-benchmark", "w-contingency"]
+        },
+        {
+          "id": "t-seg-p4-2",
+          "paragraphIndex": 1,
+          "speakerId": "sp-announcer",
+          "passageId": "p-toeic-part4-talk",
+          "textEn": "Employees who join the streamlined morning loading shift will receive a ten-percent attendance incentive. Thank you for keeping our network resilient.",
+          "textZh": "加入精简早班装车班次的员工将获得 10% 的出勤激励奖金。感谢大家让我们的配送网络保持韧性。",
+          "audio": null,
+          "durationSeconds": 9,
+          "targetWordIds": ["w-streamline", "w-incentive", "w-resilient"]
+        }
+      ],
+      "passages": [
+        {
+          "id": "p-toeic-part3-conv",
+          "title": "Part 3 Conversation: Q4 Customs Software Budget",
+          "format": "listening-script",
+          "textEn": "Sophie: Marcus, did finance approve our request to allocate extra funds for the Q4 customs software?\nMarcus: Not yet. They want to scrutinize the vendor's maintenance fees first, so we need to negotiate a lower annual renewal rate by Friday.\nSophie: Understood. Let's collaborate with the legal team this afternoon so the rollout stays feasible before holiday shipping peaks.",
+          "textZh": "索菲：马库斯，财务部批准我们为第四季度清关软件划拨额外资金的申请了吗？\n马库斯：还没有。他们想先仔细审查供应商的维护费用，所以我们必须在周五前协商降低年度续约费率。\n索菲：明白。今天下午我们和法务团队协作一下，确保上线计划在假日货运高峰前切实可行。",
+          "segmentIds": ["t-seg-p3-1", "t-seg-p3-2", "t-seg-p3-3"],
+          "targetWordIds": ["w-allocate", "w-scrutinize", "w-negotiate", "w-collaborate", "w-feasible"]
+        },
+        {
+          "id": "p-toeic-part4-talk",
+          "title": "Part 4 Talk: Warehouse Winter Announcement",
+          "format": "listening-script",
+          "textEn": "Attention all Meridian Warehouse staff. To mitigate winter delivery delays and maintain our 99 percent on-time benchmark, we are activating our seasonal contingency schedule next Monday. Employees who join the streamlined morning loading shift will receive a ten-percent attendance incentive. Thank you for keeping our network resilient.",
+          "textZh": "各位子午线仓库员工请注意。为缓解冬季配送延误并维持 99% 的准点基准，我们将于下周一启动季节性应急排班表。加入精简早班装车班次的员工将获得 10% 的出勤激励奖金。感谢大家让我们的配送网络保持韧性。",
+          "segmentIds": ["t-seg-p4-1", "t-seg-p4-2"],
+          "targetWordIds": ["w-mitigate", "w-benchmark", "w-contingency", "w-streamline", "w-incentive", "w-resilient"]
+        },
+        {
+          "id": "p-toeic-part6-memo",
+          "title": "Internal Memo: Vendor Onboarding Update",
+          "format": "memo",
+          "headerMeta": {
+            "To": "All Regional Buyers",
+            "From": "Procurement Office",
+            "Date": "November 14",
+            "Subject": "Updated Supplier Review Policy"
+          },
+          "textEn": "Beginning December 1, our department will [1] ______ the supplier onboarding workflow by replacing paper approvals with a single digital portal. After reaching broad [2] ______ among regional directors, we will also require every new carrier to submit a written disaster contingency plan before signing.",
+          "textZh": "自 12 月 1 日起，我部门将通过单一数字化门户取代纸质审批，以[1]精简供应商入驻流程。在各区域总监达成广泛[2]共识后，我们还将要求所有新承运商在签约前提交书面灾难应急预案。",
+          "targetWordIds": ["w-streamline", "w-consensus", "w-contingency"]
+        },
+        {
+          "id": "p-toeic-part7-email",
+          "title": "Document 1: Regional Expansion E-mail",
+          "format": "email",
+          "groupId": "p7-multi-01",
+          "headerMeta": {
+            "From": "h.tanaka@veridianfreight.com",
+            "To": "ops-committee@veridianfreight.com",
+            "Date": "November 28",
+            "Subject": "Q1 Pacific Hub Allocation & Benchmarks"
+          },
+          "textEn": "Dear Committee Members,\n\nFollowing last week's leadership consensus, we are ready to allocate $2.4 million across three Pacific distribution hubs. Each site director must scrutinize local cold-storage energy costs and propose a feasible plan to mitigate storm disruptions. Sites exceeding the quarterly dispatch benchmark will qualify for a team equipment incentive.",
+          "textZh": "各位委员会成员：\n继上周领导层达成共识后，我们准备向三个太平洋分拨中心划拨 240 万美元。各站点主管须仔细审查当地冷链能耗成本，并提交可行的方案以缓解风暴中断风险。超出季度发运基准的站点将获得团队设备激励。",
+          "targetWordIds": ["w-consensus", "w-allocate", "w-scrutinize", "w-feasible", "w-mitigate", "w-benchmark", "w-incentive"]
+        },
+        {
+          "id": "p-toeic-part7-table",
+          "title": "Document 2: Hub Allocation Schedule",
+          "format": "table",
+          "groupId": "p7-multi-01",
+          "textEn": "Approved Q1 Infrastructure Allocation & Resilience Targets:",
+          "textZh": "已批准第一季度基础设施划拨及韧性目标表：",
+          "tableData": {
+            "headers": ["Hub Location", "Allocated Budget", "Dispatch Benchmark", "Primary Contingency Focus"],
+            "rows": [
+              ["Osaka Terminal", "$900,000", "98.5% on-time", "Backup cold-chain generators"],
+              ["Busan Pier", "$850,000", "97.8% on-time", "Automated crane sensors"],
+              ["Seattle Annex", "$650,000", "98.0% on-time", "Winter rail rerouting"]
+            ]
+          },
+          "targetWordIds": ["w-allocate", "w-benchmark", "w-contingency"]
+        },
+        {
+          "id": "p-toeic-part7-chat",
+          "title": "Document 3: Operations Team Chat Log",
+          "format": "chat",
+          "groupId": "p7-multi-01",
+          "textEn": "",
+          "chatMessages": [
+            {
+              "sender": "Kenji Sato (Osaka)",
+              "time": "09:12",
+              "textEn": "Our engineering team finished negotiating the backup generator warranty this morning.",
+              "textZh": "我们工程团队今早完成了备用发电机保修条款的谈判。"
+            },
+            {
+              "sender": "Grace Kim (Busan)",
+              "time": "09:15",
+              "textEn": "Great news! Let's collaborate on streamlining our customs EDI templates before Q1 begins so both hubs stay resilient.",
+              "textZh": "好消息！第一季度开始前我们一起协作精简海关电子数据模板，让两个枢纽都保持强韧性。"
+            }
+          ],
+          "targetWordIds": ["w-negotiate", "w-collaborate", "w-streamline", "w-resilient"]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "toeic-q1-p1",
+          "type": "listening-comprehension",
+          "toeicPart": 1,
+          "passageId": null,
+          "audio": null,
+          "audioTextEn": "Look at the photograph. A: Two colleagues are scrutinizing printed logistics blueprints at a conference table. B: A warehouse worker is loading boxes onto a truck. C: Several passengers are waiting beside a train platform. D: The conference table is completely empty.",
+          "image": { "src": "images/toeic-part1-photo.svg", "alt": "Two colleagues reviewing blueprints at a conference table", "isPlaceholder": true, "placeholderLabel": "Part 1 Schematic" },
+          "question": "Part 1 (Photograph): Listen to the four statements and select the one that best describes the picture.",
+          "questionZh": "Part 1（图片描述）：听四句描述，选出最符合图片内容的一项。",
+          "options": [
+            { "id": "A", "textEn": "Two colleagues are scrutinizing printed logistics blueprints at a conference table.", "textZh": "两位同事正在会议桌旁仔细查看打印出来的物流蓝图。" },
+            { "id": "B", "textEn": "A warehouse worker is loading boxes onto a truck.", "textZh": "一名仓库工人正在往卡车上装箱子。" },
+            { "id": "C", "textEn": "Several passengers are waiting beside a train platform.", "textZh": "几位乘客正在火车站台旁等候。" },
+            { "id": "D", "textEn": "The conference table is completely empty.", "textZh": "会议桌完全是空的。" }
+          ],
+          "correctAnswer": "A",
+          "explanationEn": "The diagram shows two colleagues gathered at a conference table inspecting blueprints beside a laptop.",
+          "explanationZh": "示意图描绘两位同事在会议桌旁对照笔记本电脑仔细审阅蓝图。",
+          "maxAudioPlaysInExam": 1,
+          "targetWordIds": ["w-scrutinize"],
+          "relatedSegmentIds": []
+        },
+        {
+          "id": "toeic-q2-p2",
+          "type": "listening-comprehension",
+          "toeicPart": 2,
+          "passageId": null,
+          "audio": null,
+          "audioTextEn": "Question: Is it feasible to streamline our shipping labels before the holiday rush? A: Yes, IT already tested the automated template. B: On the third floor near the elevator. C: About forty-five kilograms.",
+          "image": null,
+          "question": "Part 2 (Question-Response): Listen to the question and choose the most appropriate response.",
+          "questionZh": "Part 2（应答问题）：听问题和三个回答，选择最恰当的回应。",
+          "options": [
+            { "id": "A", "textEn": "Yes, IT already tested the automated template.", "textZh": "可行，IT 部门已经测试了自动化模板。" },
+            { "id": "B", "textEn": "On the third floor near the elevator.", "textZh": "在三楼电梯附近。" },
+            { "id": "C", "textEn": "About forty-five kilograms.", "textZh": "大约四十五公斤。" }
+          ],
+          "correctAnswer": "A",
+          "explanationEn": "A yes/no feasibility question ('Is it feasible to...?') is properly answered by confirming IT has tested the solution.",
+          "explanationZh": "针对是否可行（Is it feasible）的一般疑问句，A 项直接回应可行并给出依据。",
+          "maxAudioPlaysInExam": 1,
+          "targetWordIds": ["w-feasible", "w-streamline"],
+          "relatedSegmentIds": []
+        },
+        {
+          "id": "toeic-q3-p3",
+          "type": "listening-comprehension",
+          "toeicPart": 3,
+          "passageId": "p-toeic-part3-conv",
+          "audio": null,
+          "image": null,
+          "question": "Why has the finance department NOT yet approved the Q4 software budget?",
+          "questionZh": "财务部为什么尚未批准第四季度的软件预算？",
+          "options": [
+            { "id": "A", "textEn": "They want to scrutinize the vendor's maintenance fees first.", "textZh": "他们想先仔细审查供应商的维护费用。" },
+            { "id": "B", "textEn": "The legal team canceled the rollout.", "textZh": "法务团队取消了上线计划。" },
+            { "id": "C", "textEn": "Holiday shipping has already ended.", "textZh": "假日货运已经结束。" },
+            { "id": "D", "textEn": "The software vendor went out of business.", "textZh": "软件供应商倒闭了。" }
+          ],
+          "correctAnswer": "A",
+          "explanationEn": "Marcus explains finance wants to scrutinize maintenance fees and negotiate a lower renewal rate.",
+          "explanationZh": "马库斯说明财务部想先详查维护费，并要求在周五前协商降低续约费率。",
+          "maxAudioPlaysInExam": 1,
+          "targetWordIds": ["w-scrutinize", "w-negotiate", "w-allocate"],
+          "relatedSegmentIds": ["t-seg-p3-1", "t-seg-p3-2"]
+        },
+        {
+          "id": "toeic-q4-p3",
+          "type": "listening-comprehension",
+          "toeicPart": 3,
+          "passageId": "p-toeic-part3-conv",
+          "audio": null,
+          "image": null,
+          "question": "What does Sophie suggest doing this afternoon?",
+          "questionZh": "索菲建议今天下午做什么？",
+          "options": [
+            { "id": "A", "textEn": "Postponing the rollout until next summer" },
+            { "id": "B", "textEn": "Collaborating with the legal team" },
+            { "id": "C", "textEn": "Hiring a new customs broker" },
+            { "id": "D", "textEn": "Canceling Friday's deadline" }
+          ],
+          "correctAnswer": "B",
+          "explanationEn": "Sophie says, 'Let's collaborate with the legal team this afternoon so the rollout stays feasible.'",
+          "explanationZh": "索菲提议下午与法务团队协作以确保上线计划可行。",
+          "maxAudioPlaysInExam": 1,
+          "targetWordIds": ["w-collaborate", "w-feasible"],
+          "relatedSegmentIds": ["t-seg-p3-3"]
+        },
+        {
+          "id": "toeic-q5-p4",
+          "type": "listening-comprehension",
+          "toeicPart": 4,
+          "passageId": "p-toeic-part4-talk",
+          "audio": null,
+          "image": null,
+          "question": "What is the main purpose of activating the seasonal contingency schedule?",
+          "questionZh": "启动季节性应急排班表的主要目的是什么？",
+          "options": [
+            { "id": "A", "textEn": "To mitigate winter delivery delays and maintain the on-time benchmark" },
+            { "id": "B", "textEn": "To close Meridian Warehouse during December" },
+            { "id": "C", "textEn": "To reduce staff attendance incentives" },
+            { "id": "D", "textEn": "To renovate the customer parking lot" }
+          ],
+          "correctAnswer": "A",
+          "explanationEn": "The announcer states the schedule is activated to mitigate winter delays and keep the 99% on-time benchmark.",
+          "explanationZh": "广播明确说明启动应急排班是为了缓解冬季配送延误并维持 99% 准点基准。",
+          "maxAudioPlaysInExam": 1,
+          "targetWordIds": ["w-mitigate", "w-benchmark", "w-contingency"],
+          "relatedSegmentIds": ["t-seg-p4-1"]
+        },
+        {
+          "id": "toeic-q6-p4",
+          "type": "listening-comprehension",
+          "toeicPart": 4,
+          "passageId": "p-toeic-part4-talk",
+          "audio": null,
+          "image": null,
+          "question": "What reward is offered to employees who join the streamlined morning loading shift?",
+          "questionZh": "加入精简早班装车班次的员工可获得什么奖励？",
+          "options": [
+            { "id": "A", "textEn": "A ten-percent attendance incentive" },
+            { "id": "B", "textEn": "Two extra weeks of unpaid leave" },
+            { "id": "C", "textEn": "Free international airfare" },
+            { "id": "D", "textEn": "A relocation bonus to Osaka" }
+          ],
+          "correctAnswer": "A",
+          "explanationEn": "Morning shift volunteers receive a 10% attendance incentive.",
+          "explanationZh": "早班装车班次员工可获得 10% 的出勤激励奖金。",
+          "maxAudioPlaysInExam": 1,
+          "targetWordIds": ["w-streamline", "w-incentive", "w-resilient"],
+          "relatedSegmentIds": ["t-seg-p4-2"]
+        },
+        {
+          "id": "toeic-q7-p5",
+          "type": "single-choice",
+          "toeicPart": 5,
+          "passageId": null,
+          "audio": null,
+          "image": null,
+          "question": "Because energy costs rose unexpectedly, the board decided to ______ additional emergency funds to coastal power stations.",
+          "questionZh": "由于能源成本意外上涨，董事会决定向沿海电站____额外应急资金。",
+          "options": [
+            { "id": "A", "textEn": "allocate" },
+            { "id": "B", "textEn": "allocation" },
+            { "id": "C", "textEn": "allocated" },
+            { "id": "D", "textEn": "allocating" }
+          ],
+          "correctAnswer": "A",
+          "explanationEn": "After 'decided to', the base infinitive verb 'allocate' is grammatically required.",
+          "explanationZh": "decide to 后接动词原形 allocate。",
+          "targetWordIds": ["w-allocate"],
+          "relatedSegmentIds": []
+        },
+        {
+          "id": "toeic-q8-p5",
+          "type": "single-choice",
+          "toeicPart": 5,
+          "passageId": null,
+          "audio": null,
+          "image": null,
+          "question": "Diversifying regional suppliers has made our manufacturing pipeline far more ______ during extreme weather events.",
+          "questionZh": "区域供应商多元化让我们的制造链条在极端天气下变得更具____。",
+          "options": [
+            { "id": "A", "textEn": "resilience" },
+            { "id": "B", "textEn": "resilient" },
+            { "id": "C", "textEn": "mitigate" },
+            { "id": "D", "textEn": "scrutinize" }
+          ],
+          "correctAnswer": "B",
+          "explanationEn": "'Made our pipeline far more + adjective' requires the adjective 'resilient'.",
+          "explanationZh": "make + 宾语 + more + 形容词，此处需填形容词 resilient（有韧性的）。",
+          "targetWordIds": ["w-resilient"],
+          "relatedSegmentIds": []
+        },
+        {
+          "id": "toeic-q9-p6",
+          "type": "reading-comprehension",
+          "toeicPart": 6,
+          "passageId": "p-toeic-part6-memo",
+          "audio": null,
+          "image": null,
+          "question": "Refer to blank [1] in the internal memo: 'our department will [1] ______ the supplier onboarding workflow...'",
+          "questionZh": "参考备忘录第 [1] 处空格，选择最恰当的动词。",
+          "options": [
+            { "id": "A", "textEn": "streamline" },
+            { "id": "B", "textEn": "scrutinize" },
+            { "id": "C", "textEn": "mitigate" },
+            { "id": "D", "textEn": "incentive" }
+          ],
+          "correctAnswer": "A",
+          "explanationEn": "Replacing paper approvals with a single digital portal directly describes streamlining a workflow.",
+          "explanationZh": "用单一数字门户取代纸质审批，最契合 streamline（精简流程）。",
+          "targetWordIds": ["w-streamline"],
+          "relatedSegmentIds": []
+        },
+        {
+          "id": "toeic-q10-p6",
+          "type": "reading-comprehension",
+          "toeicPart": 6,
+          "passageId": "p-toeic-part6-memo",
+          "audio": null,
+          "image": null,
+          "question": "Refer to blank [2] in the internal memo: 'After reaching broad [2] ______ among regional directors...'",
+          "questionZh": "参考备忘录第 [2] 处空格，选择最恰当的名词。",
+          "options": [
+            { "id": "A", "textEn": "consensus" },
+            { "id": "B", "textEn": "feasible" },
+            { "id": "C", "textEn": "collaborate" },
+            { "id": "D", "textEn": "negotiate" }
+          ],
+          "correctAnswer": "A",
+          "explanationEn": "'Reach broad consensus' is a standard business collocation meaning achieving widespread agreement.",
+          "explanationZh": "reach broad consensus 为高频商务搭配，意为达成广泛共识。",
+          "targetWordIds": ["w-consensus"],
+          "relatedSegmentIds": []
+        },
+        {
+          "id": "toeic-q11-p7",
+          "type": "reading-comprehension",
+          "toeicPart": 7,
+          "passageId": "p-toeic-part7-email",
+          "passageIds": ["p-toeic-part7-email", "p-toeic-part7-table", "p-toeic-part7-chat"],
+          "audio": null,
+          "image": null,
+          "question": "Based on the e-mail and table, which hub receives the largest Q1 budget allocation and what is its dispatch benchmark?",
+          "questionZh": "综合邮件与表格信息，哪个分拨中心获得最多的第一季度预算？其发运基准是多少？",
+          "options": [
+            { "id": "A", "textEn": "Osaka Terminal — $900,000 and 98.5% on-time" },
+            { "id": "B", "textEn": "Busan Pier — $850,000 and 97.8% on-time" },
+            { "id": "C", "textEn": "Seattle Annex — $650,000 and 98.0% on-time" },
+            { "id": "D", "textEn": "Osaka Terminal — $650,000 and 97.8% on-time" }
+          ],
+          "correctAnswer": "A",
+          "explanationEn": "The Hub Allocation Schedule shows Osaka Terminal receives $900,000 with a 98.5% on-time dispatch benchmark.",
+          "explanationZh": "表格显示大阪枢纽获批 90 万美元（最高），发运基准为 98.5% 准点率。",
+          "targetWordIds": ["w-allocate", "w-benchmark"],
+          "relatedSegmentIds": []
+        },
+        {
+          "id": "toeic-q12-p7",
+          "type": "reading-comprehension",
+          "toeicPart": 7,
+          "passageId": "p-toeic-part7-email",
+          "passageIds": ["p-toeic-part7-email", "p-toeic-part7-table", "p-toeic-part7-chat"],
+          "audio": null,
+          "image": null,
+          "question": "Cross-referencing the table and the team chat log, what contingency asset did Kenji Sato just finish negotiating?",
+          "questionZh": "结合表格与团队聊天记录，Kenji Sato 刚刚完成哪项应急资产的谈判？",
+          "options": [
+            { "id": "A", "textEn": "Winter rail rerouting permits for Seattle" },
+            { "id": "B", "textEn": "Backup cold-chain generator warranty terms for Osaka" },
+            { "id": "C", "textEn": "Automated crane sensors for Busan" },
+            { "id": "D", "textEn": "Quarterly equipment incentives for all sites" }
+          ],
+          "correctAnswer": "B",
+          "explanationEn": "Kenji Sato is based in Osaka (whose table row lists backup cold-chain generators) and reports finishing warranty negotiations for the backup generator.",
+          "explanationZh": "Kenji 位于大阪枢纽（对应表格的冷链备用发电机），他在聊天中提到刚谈妥备用发电机保修条款。",
+          "targetWordIds": ["w-negotiate", "w-contingency", "w-collaborate", "w-resilient"],
+          "relatedSegmentIds": []
+        }
+      ],
+      "targetWordIds": [
+        "w-negotiate", "w-streamline", "w-allocate", "w-resilient",
+        "w-scrutinize", "w-consensus", "w-mitigate", "w-benchmark",
+        "w-incentive", "w-collaborate", "w-contingency", "w-feasible"
+      ]
+    }
+  ],
+  "metadata": {
+    "author": "VocabVerse AI",
+    "generator": "VocabVerse AI Demo Seed",
+    "languagePair": "en-zh",
+    "tags": ["TOEIC 800-900", "Business Operations", "Multi-Scene Demo"],
+    "courseRevision": 1,
+    "declaredCoverageRate": 1.0,
+    "license": "MIT"
+  }
+}
