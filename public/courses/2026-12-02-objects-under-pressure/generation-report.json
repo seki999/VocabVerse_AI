@@ -1,0 +1,859 @@
+{
+  "courseId": "2026-12-02-objects-under-pressure",
+  "title": "Objects Under Pressure",
+  "titleZh": "物件里的线索",
+  "courseDirectory": "public/courses/2026-12-02-objects-under-pressure",
+  "difficultyTarget": "TOEIC 800–900",
+  "subtitleLanguages": [
+    "en",
+    "zh-Hans"
+  ],
+  "targetWordCount": 50,
+  "duplicatedWords": [],
+  "sceneCount": 7,
+  "englishPlaybackSeconds": 2200,
+  "spokenEnglishWordCount": 4469,
+  "quizQuestionAndOptionWordCount": 1203,
+  "imageCount": 28,
+  "audioFileCount": 234,
+  "quizCount": 45,
+  "toeicQuestionCount": 15,
+  "toeicParts": [
+    3,
+    4,
+    5,
+    7
+  ],
+  "imageMethod": "Codex built-in ImageGen. Seven covers and seven themed triptychs, with three panels per triptych. FFmpeg cropped and encoded 28 16:9 WebP files.",
+  "imagePrompts": {
+    "museum": {
+      "cover": "Wide 16:9 editorial educational illustration, realistic soft painted textures, coherent navy and amber accents, no text or lettering. museum conservator in green apron inspecting a wooden stool in a flooded archive; close-ups of ceramic mould and restored stool. Clear objects and cinematic lighting.",
+      "triptych": "Create ONE vertically stacked triptych, three equally tall landscape panels, exact divisions at one third and two thirds of canvas height, no gaps or borders, no lettering. Each panel standalone illustration cropped on exact grid. Output portrait. Consistent realistic editorial painted textbook art, restrained navy and amber accents. Top: a flooded archive with a wooden stool on a tall shelf. Middle: a crescent maker's mark under a stool beside a ceramic mould. Bottom: a museum registrar photographing the serial number on the underside of a wooden stool."
+    },
+    "marsh": {
+      "cover": "Wide 16:9 editorial educational illustration, realistic soft painted textures, coherent navy and amber accents, no text or lettering. wildlife reporter visiting terraced rice paddies and wetland; frosty ridge and observers on boardwalk. Clear objects and cinematic lighting.",
+      "triptych": "Create ONE vertically stacked triptych, three equally tall landscape panels, exact divisions at one third and two thirds of canvas height, no gaps or borders, no lettering. Each panel standalone illustration cropped on exact grid. Output portrait. Consistent realistic editorial painted textbook art, restrained navy and amber accents. Top: frost on a grassy ridge above terraced rice paddies. Middle: a damaged boardwalk plank with a loose bolt and reeds underneath. Bottom: an ecologist comparing a wet rice paddy with a dry neighbouring field."
+    },
+    "theatre": {
+      "cover": "Wide 16:9 editorial educational illustration, realistic soft painted textures, coherent navy and amber accents, no text or lettering. backstage prop comedy, blue workbench, fake axe, barrel, sewing table and stage spotlight. Clear objects and cinematic lighting.",
+      "triptych": "Create ONE vertically stacked triptych, three equally tall landscape panels, exact divisions at one third and two thirds of canvas height, no gaps or borders, no lettering. Each panel standalone illustration cropped on exact grid. Output portrait. Consistent realistic editorial painted textbook art, restrained navy and amber accents. Top: a blue props table with an empty glass dessert dish and theatre curtains. Middle: a foam axe with a metal bolt on a workbench beside soft caps. Bottom: a stage manager giving a cue as an apprentice hands over a small iced cake."
+    },
+    "space": {
+      "cover": "Wide 16:9 editorial educational illustration, realistic soft painted textures, coherent navy and amber accents, no text or lettering. family archive on orbital station, frost on a dome, seed vault and small greenhouse. Clear objects and cinematic lighting.",
+      "triptych": "Create ONE vertically stacked triptych, three equally tall landscape panels, exact divisions at one third and two thirds of canvas height, no gaps or borders, no lettering. Each panel standalone illustration cropped on exact grid. Output portrait. Consistent realistic editorial painted textbook art, restrained navy and amber accents. Top: a band of frost on an orbital dome seen from the inside. Middle: ash seedlings and tagged seed sample trays in a greenhouse. Bottom: a flight engineer carrying a medical sample rack to a compact insulated cooler."
+    },
+    "hearing": {
+      "cover": "Wide 16:9 editorial educational illustration, realistic soft painted textures, coherent navy and amber accents, no text or lettering. civic hearing in wood-panel hall, engineer at model of rain garden and flood plain. Clear objects and cinematic lighting.",
+      "triptych": "Create ONE vertically stacked triptych, three equally tall landscape panels, exact divisions at one third and two thirds of canvas height, no gaps or borders, no lettering. Each panel standalone illustration cropped on exact grid. Output portrait. Consistent realistic editorial painted textbook art, restrained navy and amber accents. Top: a public hearing about wetland flood risk with residents in a wooden chamber. Middle: a tabletop clay drainage model with two bends and a raised path. Bottom: a riverside raised path near an old mill and wetland reeds."
+    },
+    "bakery": {
+      "cover": "Wide 16:9 editorial educational illustration, realistic soft painted textures, coherent navy and amber accents, no text or lettering. historic bakery workshop, millstone and oven, apprentice in apricot apron and bakery opening. Clear objects and cinematic lighting.",
+      "triptych": "Create ONE vertically stacked triptych, three equally tall landscape panels, exact divisions at one third and two thirds of canvas height, no gaps or borders, no lettering. Each panel standalone illustration cropped on exact grid. Output portrait. Consistent realistic editorial painted textbook art, restrained navy and amber accents. Top: historic bakery loading door with a cracked wooden frame on a frosty morning. Middle: an apprentice comparing two old weighing scales by a flour barrel. Bottom: first fresh loaves being carried out to customers through a stone mill's side door."
+    },
+    "exam": {
+      "cover": "Wide 16:9 editorial educational illustration, realistic soft painted textures, coherent navy and amber accents, no text or lettering. documentary photo of two staff at equipment depot standing near a barrel and a stool, one holding a mop. Clear objects and cinematic lighting.",
+      "triptych": "Create ONE vertically stacked triptych, three equally tall landscape panels, exact divisions at one third and two thirds of canvas height, no gaps or borders, no lettering. Each panel standalone illustration cropped on exact grid. Output portrait. Consistent realistic editorial painted textbook art, restrained navy and amber accents. Top: staff discussing repairs at a field equipment depot. Middle: a humid archive packing area with monitoring equipment and a ceramic mould. Bottom: quiet wetland visitor centre by a raised boardwalk and frosty reed beds."
+    }
+  },
+  "audioMethod": "On-device Microsoft Windows System.Speech (Zira Desktop and David Desktop), American English. MP3 conversion, duration measurement, and group audio assembly by FFmpeg/FFprobe.",
+  "coverage": {
+    "coveredSlots": 350,
+    "possibleSlots": 350,
+    "overallRate": 1,
+    "undercoveredWords": [],
+    "method": "Case-insensitive, whole-form matching against each submitted lemma and its declared forms. Body, shared test materials and stems/options scanned separately. Glossary, titles, explanations and reference answers excluded from effective coverage. Shared exam passages are also represented in spoken segments; English length counts segments once.",
+    "byWord": {
+      "stool": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "naked": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "infant": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "ancestor": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "extinguish": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "heir": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "vanish": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "scout": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "boredom": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "tame": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "tedious": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "supreme": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "coronary": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "decisive": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "ash": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "mop": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "petty": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "trifle": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "vacuum": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "soak": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "chew": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "axe": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "barrel": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "blade": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "bolt": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "glue": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "grind": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "harness": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "spade": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "mould": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "render": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "loophole": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "cornerstone": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "forestry": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "paddy": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "rotten": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "sew": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "federation": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "imperial": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "hormone": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "haunt": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "notion": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "wit": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "fraction": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "crude": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "decay": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "frost": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "habitat": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "marsh": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      },
+      "ridge": {
+        "sceneCount": 7,
+        "scenes": [
+          "museum",
+          "marsh",
+          "theatre",
+          "space",
+          "hearing",
+          "bakery",
+          "exam"
+        ]
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": "museum",
+      "title": "The Stool Below the Waterline",
+      "titleZh": "水线下的木凳",
+      "type": "museum-mystery",
+      "typeLabelZh": "博物馆悬疑",
+      "estimatedPlaybackSeconds": 317,
+      "spokenEnglishWordCount": 660,
+      "quizQuestionAndOptionWordCount": 101,
+      "quizCount": 5,
+      "bodyCoverage": 50,
+      "sharedMaterialsCoverage": null,
+      "examListeningMaterialsCoverage": null,
+      "examReadingMaterialsCoverage": null,
+      "quizStemsAndOptionsCoverage": 5,
+      "explanationOnlyWords": [],
+      "coveredWords": 50,
+      "totalTargetWords": 50,
+      "coverageRate": 1,
+      "missing": []
+    },
+    {
+      "id": "marsh",
+      "title": "After the First Frost",
+      "titleZh": "初霜之后",
+      "type": "field-documentary",
+      "typeLabelZh": "野外纪录片",
+      "estimatedPlaybackSeconds": 318,
+      "spokenEnglishWordCount": 660,
+      "quizQuestionAndOptionWordCount": 116,
+      "quizCount": 5,
+      "bodyCoverage": 50,
+      "sharedMaterialsCoverage": null,
+      "examListeningMaterialsCoverage": null,
+      "examReadingMaterialsCoverage": null,
+      "quizStemsAndOptionsCoverage": 3,
+      "explanationOnlyWords": [],
+      "coveredWords": 50,
+      "totalTargetWords": 50,
+      "coverageRate": 1,
+      "missing": []
+    },
+    {
+      "id": "theatre",
+      "title": "The Emperor's Missing Dessert",
+      "titleZh": "皇帝消失的甜点",
+      "type": "backstage-comedy",
+      "typeLabelZh": "后台喜剧",
+      "estimatedPlaybackSeconds": 310,
+      "spokenEnglishWordCount": 612,
+      "quizQuestionAndOptionWordCount": 128,
+      "quizCount": 5,
+      "bodyCoverage": 50,
+      "sharedMaterialsCoverage": null,
+      "examListeningMaterialsCoverage": null,
+      "examReadingMaterialsCoverage": null,
+      "quizStemsAndOptionsCoverage": 2,
+      "explanationOnlyWords": [],
+      "coveredWords": 50,
+      "totalTargetWords": 50,
+      "coverageRate": 1,
+      "missing": []
+    },
+    {
+      "id": "space",
+      "title": "The Seed Bell",
+      "titleZh": "种子钟",
+      "type": "orbital-dispatch",
+      "typeLabelZh": "科幻通讯",
+      "estimatedPlaybackSeconds": 304,
+      "spokenEnglishWordCount": 608,
+      "quizQuestionAndOptionWordCount": 121,
+      "quizCount": 5,
+      "bodyCoverage": 50,
+      "sharedMaterialsCoverage": null,
+      "examListeningMaterialsCoverage": null,
+      "examReadingMaterialsCoverage": null,
+      "quizStemsAndOptionsCoverage": 2,
+      "explanationOnlyWords": [],
+      "coveredWords": 50,
+      "totalTargetWords": 50,
+      "coverageRate": 1,
+      "missing": []
+    },
+    {
+      "id": "hearing",
+      "title": "Who Pays for the Water?",
+      "titleZh": "谁为积水买单？",
+      "type": "public-hearing",
+      "typeLabelZh": "公共听证会",
+      "estimatedPlaybackSeconds": 305,
+      "spokenEnglishWordCount": 614,
+      "quizQuestionAndOptionWordCount": 125,
+      "quizCount": 5,
+      "bodyCoverage": 50,
+      "sharedMaterialsCoverage": null,
+      "examListeningMaterialsCoverage": null,
+      "examReadingMaterialsCoverage": null,
+      "quizStemsAndOptionsCoverage": 4,
+      "explanationOnlyWords": [],
+      "coveredWords": 50,
+      "totalTargetWords": 50,
+      "coverageRate": 1,
+      "missing": []
+    },
+    {
+      "id": "bakery",
+      "title": "The Mill That Opened at Noon",
+      "titleZh": "正午开门的磨坊",
+      "type": "culinary-oral-history",
+      "typeLabelZh": "饮食口述史",
+      "estimatedPlaybackSeconds": 309,
+      "spokenEnglishWordCount": 640,
+      "quizQuestionAndOptionWordCount": 138,
+      "quizCount": 5,
+      "bodyCoverage": 50,
+      "sharedMaterialsCoverage": null,
+      "examListeningMaterialsCoverage": null,
+      "examReadingMaterialsCoverage": null,
+      "quizStemsAndOptionsCoverage": 2,
+      "explanationOnlyWords": [],
+      "coveredWords": 50,
+      "totalTargetWords": 50,
+      "coverageRate": 1,
+      "missing": []
+    },
+    {
+      "id": "exam",
+      "title": "The Northbank Opening",
+      "titleZh": "北岸园区开放日",
+      "type": "toeic-mock-exam",
+      "typeLabelZh": "TOEIC 听力与阅读",
+      "estimatedPlaybackSeconds": 337,
+      "spokenEnglishWordCount": 675,
+      "quizQuestionAndOptionWordCount": 474,
+      "quizCount": 15,
+      "bodyCoverage": 50,
+      "sharedMaterialsCoverage": 50,
+      "examListeningMaterialsCoverage": 42,
+      "examReadingMaterialsCoverage": 8,
+      "quizStemsAndOptionsCoverage": 12,
+      "explanationOnlyWords": [],
+      "coveredWords": 50,
+      "totalTargetWords": 50,
+      "coverageRate": 1,
+      "missing": []
+    }
+  ],
+  "validation": {
+    "schema": "PASS",
+    "assetReferencesAndBasicFileSignatures": "PASS",
+    "internalReferences": "PASS",
+    "bilingualFieldsAndAnswerKeys": "PASS",
+    "distractorReview": "Authored and reviewed against the source material and grammar.",
+    "warnings": [],
+    "repositoryScripts": [
+      "npm run validate:course",
+      "npm run build:course-index",
+      "npm run validate:courses"
+    ],
+    "website": {
+      "result": "PASS",
+      "browser": "Chromium / Playwright",
+      "checks": [
+        "Homepage and course index discovery",
+        "Seven scene cards and 350/350 coverage matrix",
+        "Initial WebP display and MP3 playback on all seven scene player routes",
+        "Museum image decode, MP3 decoding and playback, bilingual/blind subtitles and reader",
+        "Museum quiz playback, objective grading and self-evaluation",
+        "TOEIC study and formal modes, hidden transcript, single playback, timed submission and 15/15 scoring",
+        "No JavaScript page exceptions during tested flows"
+      ]
+    },
+    "fullMp3Decoding": {
+      "result": "PASS",
+      "files": 234,
+      "tool": "FFmpeg -xerror"
+    },
+    "contentReview": {
+      "grammaticalAndBilingualReview": "Editorial review during authoring",
+      "answerUniqueness": "Exactly one keyed option per objective item and each key reviewed in context. Open-ended items have bilingual reference answers and checklists."
+    }
+  },
+  "limitations": [
+    "Both installed voices use US English. British and Australian voices were not available in the Windows speech engine used.",
+    "Some subtitle units contain a short paragraph to preserve bilingual alignment.",
+    "TOEIC 800–900 is an editorial difficulty target; no official score conversion or psychometric calibration.",
+    "Browser tests sampled playback and quiz flows; they did not listen through every audio clip."
+  ],
+  "englishWordCountIncludingQuizStemsAndOptions": 5672
+}

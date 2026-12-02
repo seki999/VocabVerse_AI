@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-02T12:05:49.450Z",
+  "generatedAt": "2026-12-02T12:29:15.324Z",
   "schemaVersion": "1.0.0",
   "courses": [
+    {
+      "courseId": "2026-12-02-objects-under-pressure",
+      "path": "2026-12-02-objects-under-pressure/course.json",
+      "baseDir": "2026-12-02-objects-under-pressure",
+      "title": "Objects Under Pressure",
+      "titleZh": "物件里的线索",
+      "wordCount": 50,
+      "sceneCount": 7,
+      "difficulty": {
+        "label": "TOEIC 800–900",
+        "labelZh": "TOEIC 800–900 分水平",
+        "toeicRange": "800-900",
+        "level": 4
+      },
+      "updatedAt": "2026-12-02T12:00:00Z"
+    },
     {
       "courseId": "demo-course",
       "path": "demo-course/course.json",
