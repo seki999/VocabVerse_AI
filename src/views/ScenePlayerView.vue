@@ -35,7 +35,7 @@ import { useSettingsStore } from '@/stores/settings'
 import { useToastStore } from '@/stores/toast'
 import { audioEngine } from '@/services/audioEngine'
 import { resolveAudioUrl } from '@/services/assetResolver'
-import { getSceneTypeLabel, isToeicScene } from '@/utils/format'
+import { formatClock, getSceneTypeLabel, isToeicScene } from '@/utils/format'
 import MediaImage from '@/components/common/MediaImage.vue'
 import ImageLightbox from '@/components/common/ImageLightbox.vue'
 import WordHighlighter from '@/components/common/WordHighlighter.vue'
@@ -697,12 +697,15 @@ onUnmounted(() => {
                   :style="{ width: `${progressPercent}%` }"
                 />
               </div>
-              <div class="flex items-center justify-between text-[11px] text-slate-400">
+              <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[11px] text-slate-400">
                 <span>
                   {{ isZh ? `第 ${currentIndex + 1} / ${segments.length} 句` : `Line ${currentIndex + 1} / ${segments.length}` }}
                   · P{{ getParagraphOf(currentIndex) + 1 }}
                 </span>
-                <span>{{ progressPercent }}%</span>
+                <span class="flex items-center gap-3 tabular-nums">
+                  <span>{{ isZh ? '预计播放时长（英文 1×）' : 'Estimated duration (English, 1×)' }} {{ formatClock(scene.estimatedDurationSeconds) }}</span>
+                  <span>{{ progressPercent }}%</span>
+                </span>
               </div>
             </div>
 
