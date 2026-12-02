@@ -1,5 +1,5 @@
 import { defineStore } from 'pinia'
-import { computed, ref } from 'vue'
+import { computed, onScopeDispose, ref } from 'vue'
 import { DEFAULT_USER_SETTINGS, type UserSettings } from '@/types'
 import { getDb, toPlain } from '@/services/db'
 import { getMessages } from '@/utils/i18n'
@@ -10,18 +10,24 @@ export const useSettingsStore = defineStore('settings', () => {
 
   const t = computed(() => getMessages(settings.value.locale))
 
+  const colorScheme = typeof window !== 'undefined' ? window.matchMedia?.('(prefers-color-scheme: dark)') : undefined
+  const prefersDark = ref(colorScheme?.matches ?? false)
+  const isDark = computed(() =>
+    settings.value.theme === 'dark' || (settings.value.theme === 'system' && prefersDark.value)
+  )
+
+  function onColorSchemeChange(event: MediaQueryListEvent) {
+    prefersDark.value = event.matches
+    if (settings.value.theme === 'system') applyAppearance()
+  }
+
+  colorScheme?.addEventListener?.('change', onColorSchemeChange)
+  onScopeDispose(() => colorScheme?.removeEventListener?.('change', onColorSchemeChange))
+
   function applyAppearance() {
     if (typeof document === 'undefined') return
     const html = document.documentElement
-    const prefersDark =
-      typeof window !== 'undefined' &&
-      window.matchMedia &&
-      window.matchMedia('(prefers-color-scheme: dark)').matches
-
-    const shouldBeDark =
-      settings.value.theme === 'dark' || (settings.value.theme === 'system' && prefersDark)
-
-    html.classList.toggle('dark', shouldBeDark)
+    html.classList.toggle('dark', isDark.value)
     html.lang = settings.value.locale === 'zh' ? 'zh-CN' : 'en'
     html.style.fontSize = `${Math.round(16 * settings.value.fontSizeScale)}px`
   }
@@ -54,7 +60,7 @@ export const useSettingsStore = defineStore('settings', () => {
   }
 
   function toggleTheme() {
-    const next = settings.value.theme === 'dark' ? 'light' : 'dark'
+    const next = isDark.value ? 'light' : 'dark'
     return updateSettings({ theme: next })
   }
 
@@ -66,6 +72,7 @@ export const useSettingsStore = defineStore('settings', () => {
   return {
     settings,
     initialized,
+    isDark,
     t,
     init,
     updateSettings,

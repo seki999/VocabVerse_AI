@@ -26,7 +26,7 @@ const vocabStore = useVocabularyStore()
 
 const mobileMenuOpen = ref(false)
 const t = computed(() => settingsStore.t)
-const isDark = computed(() => settingsStore.settings.theme === 'dark')
+const isDark = computed(() => settingsStore.isDark)
 
 const navItems = computed(() => [
   { to: '/', label: t.value.nav.dashboard, icon: Home, match: (p: string) => p === '/' },

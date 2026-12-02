@@ -101,6 +101,12 @@ test.describe('VocabVerse AI End-to-End Flows', () => {
     // 3. Settings & EN/ZH + Theme Switch
     await page.goto('/#/settings')
     await expect(page.getByText('设置、离线缓存与数据备份')).toBeVisible()
+    await expect(page.getByLabel('主题模式')).toHaveValue('system')
+    await page.emulateMedia({ colorScheme: 'dark' })
+    await expect(page.locator('html')).toHaveClass(/\bdark\b/)
+    await page.getByRole('button', { name: 'Switch to light mode' }).click()
+    await expect(page.getByLabel('主题模式')).toHaveValue('light')
+    await expect(page.locator('html')).not.toHaveClass(/\bdark\b/)
     await page.getByRole('button', { name: 'Switch to English' }).click()
     await expect(page.getByText('Settings, Offline Cache & Backup')).toBeVisible()
   })
@@ -116,7 +122,10 @@ test.describe('VocabVerse AI End-to-End Flows', () => {
     expect(naturalWidth).toBeGreaterThan(0)
 
     // Favorite toggle
-    await page.getByRole('button', { name: 'Add favorite' }).first().click()
+    const demoCard = page.locator('article').filter({
+      hasText: '全球运营与战略协作实战（示例课程）'
+    })
+    await demoCard.getByRole('button', { name: 'Add favorite' }).click()
     await page.getByRole('button', { name: '仅看收藏' }).click()
     await expect(page.getByText('全球运营与战略协作实战（示例课程）')).toBeVisible()
 

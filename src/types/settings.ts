@@ -23,7 +23,7 @@ export interface UserSettings {
 }
 
 export const DEFAULT_USER_SETTINGS: UserSettings = {
-  theme: 'dark',
+  theme: 'system',
   locale: 'zh',
   fontSizeScale: 1,
   subtitleFontSize: 20,
