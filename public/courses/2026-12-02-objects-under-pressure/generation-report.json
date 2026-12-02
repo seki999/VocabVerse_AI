@@ -14,7 +14,7 @@
   "englishPlaybackSeconds": 2200,
   "spokenEnglishWordCount": 4469,
   "quizQuestionAndOptionWordCount": 1203,
-  "imageCount": 28,
+  "imageCount": 112,
   "audioFileCount": 234,
   "quizCount": 45,
   "toeicQuestionCount": 15,
@@ -24,7 +24,7 @@
     5,
     7
   ],
-  "imageMethod": "Codex built-in ImageGen. Seven covers and seven themed triptychs, with three panels per triptych. FFmpeg cropped and encoded 28 16:9 WebP files.",
+  "imageMethod": "Codex built-in ImageGen. Original covers and illustrations plus separately composed photographic close-ups for each scene, exported as 16:9 WebP.",
   "imagePrompts": {
     "museum": {
       "cover": "Wide 16:9 editorial educational illustration, realistic soft painted textures, coherent navy and amber accents, no text or lettering. museum conservator in green apron inspecting a wooden stool in a flooded archive; close-ups of ceramic mould and restored stool. Clear objects and cinematic lighting.",
@@ -685,7 +685,9 @@
       "coveredWords": 50,
       "totalTargetWords": 50,
       "coverageRate": 1,
-      "missing": []
+      "missing": [],
+      "imageCount": 16,
+      "detailPhotoCount": 12
     },
     {
       "id": "marsh",
@@ -706,7 +708,9 @@
       "coveredWords": 50,
       "totalTargetWords": 50,
       "coverageRate": 1,
-      "missing": []
+      "missing": [],
+      "imageCount": 16,
+      "detailPhotoCount": 12
     },
     {
       "id": "theatre",
@@ -727,7 +731,9 @@
       "coveredWords": 50,
       "totalTargetWords": 50,
       "coverageRate": 1,
-      "missing": []
+      "missing": [],
+      "imageCount": 16,
+      "detailPhotoCount": 12
     },
     {
       "id": "space",
@@ -748,7 +754,9 @@
       "coveredWords": 50,
       "totalTargetWords": 50,
       "coverageRate": 1,
-      "missing": []
+      "missing": [],
+      "imageCount": 16,
+      "detailPhotoCount": 12
     },
     {
       "id": "hearing",
@@ -769,7 +777,9 @@
       "coveredWords": 50,
       "totalTargetWords": 50,
       "coverageRate": 1,
-      "missing": []
+      "missing": [],
+      "imageCount": 16,
+      "detailPhotoCount": 12
     },
     {
       "id": "bakery",
@@ -790,7 +800,9 @@
       "coveredWords": 50,
       "totalTargetWords": 50,
       "coverageRate": 1,
-      "missing": []
+      "missing": [],
+      "imageCount": 16,
+      "detailPhotoCount": 12
     },
     {
       "id": "exam",
@@ -811,7 +823,9 @@
       "coveredWords": 50,
       "totalTargetWords": 50,
       "coverageRate": 1,
-      "missing": []
+      "missing": [],
+      "imageCount": 16,
+      "detailPhotoCount": 12
     }
   ],
   "validation": {
@@ -847,6 +861,12 @@
     "contentReview": {
       "grammaticalAndBilingualReview": "Editorial review during authoring",
       "answerUniqueness": "Exactly one keyed option per objective item and each key reviewed in context. Open-ended items have bilingual reference answers and checklists."
+    },
+    "imageRevision": {
+      "minimumDistinctImagesPerScene": 15,
+      "uniqueWebpAssets": 112,
+      "result": "PASS",
+      "browserChecks": "All 84 new player images decoded and displayed at their corresponding test segment in Chromium."
     }
   },
   "limitations": [
@@ -855,5 +875,15 @@
     "TOEIC 800–900 is an editorial difficulty target; no official score conversion or psychometric calibration.",
     "Browser tests sampled playback and quiz flows; they did not listen through every audio clip."
   ],
-  "englishWordCountIncludingQuizStemsAndOptions": 5672
+  "englishWordCountIncludingQuizStemsAndOptions": 5672,
+  "detailPhotoPrompts": {
+    "museum": "One full-bleed contact sheet intended to be cut on a precise 3-column by 4-row grid, with 12 distinctly different PHOTO frames. Overall landscape, preferably 4:3. Exact grid geometry: vertical boundaries x=33.33%, x=66.67%, horizontal boundaries y=25%, y=50%, y=75%. No borders, no gutters, no captions, no number labels or text overlays. Every cell must show its own independent image, each with a clear centered subject, no object crossing boundaries. No duplicate imagery. For an illustrated advanced English course on museum, use realistic editorial photography, authentic textures, coherent slightly warm neutral color grade and crisp focal detail. Prefer tight close-ups, use natural perspective. TOP ROW left to right: Water droplets beading along a soaked archive shelf / Frost-split copper pipe dripping into a drain surrounded by wet paper labels / Fine white conservation tissue tightly wrapped around a stool foot. SECOND ROW left to right: Old mop leaning beside an overflowing collection barrel in a museum corridor / Antique infant feeding chair with a small wooden tray / Underside of a pale ash stool with a straight groove catching a loose bolt. THIRD ROW left to right: Coarse halftone printing in an old municipal catalogue open at a tool illustration / Crumbly brown wood fibres exposed on the decaying corner of a shelf / Hand-cranked mill with powdered ochre beside a bag of hide glue. BOTTOM ROW left to right: Antique wetland survey showing rice paddy grid next to reed beds / Hand-sewn square pocket on a faded green conservator's apron / New archival label and a printed object photograph sliding into a file sleeve.",
+    "marsh": "One full-bleed contact sheet intended to be cut on a precise 3-column by 4-row grid, with 12 distinctly different PHOTO frames. Overall landscape, preferably 4:3. Exact grid geometry: vertical boundaries x=33.33%, x=66.67%, horizontal boundaries y=25%, y=50%, y=75%. No borders, no gutters, no captions, no number labels or text overlays. Every cell must show its own independent image, each with a clear centered subject, no object crossing boundaries. No duplicate imagery. For an illustrated advanced English course on marsh, use realistic editorial photography, authentic textures, coherent slightly warm neutral color grade and crisp focal detail. Prefer tight close-ups, use natural perspective. TOP ROW left to right: Extreme close-up of ice crystals on individual grass blades / Still floodwater reflecting dawn in a terraced rice paddy / Fine mud rims around fresh shorebird holes beside a ruler. SECOND ROW left to right: Corner of a square sampling frame on moist wetland soil / Open paper map, compact folding stool and short spade beside field gate / Weathered survey scale showing old yard divisions, laid on an outdoor worktable. THIRD ROW left to right: Weathered pumping-shed cornerstone above a concrete drainage channel / Close detail of the handwheel on a steel drainage sluice gate / Duck beside a crinkled food wrapper at the maintenance hut. BOTTOM ROW left to right: Hikers from behind, with a buckled infant-carrier strap in foreground / Identical seedling pots partially immersed in a shallow controlled flooding tray / Loose crushed rice husks beside a jar of glue and field marker.",
+    "theatre": "One full-bleed contact sheet intended to be cut on a precise 3-column by 4-row grid, with 12 distinctly different PHOTO frames. Overall landscape, preferably 4:3. Exact grid geometry: vertical boundaries x=33.33%, x=66.67%, horizontal boundaries y=25%, y=50%, y=75%. No borders, no gutters, no captions, no number labels or text overlays. Every cell must show its own independent image, each with a clear centered subject, no object crossing boundaries. No duplicate imagery. For an illustrated advanced English course on theatre, use realistic editorial photography, authentic textures, coherent slightly warm neutral color grade and crisp focal detail. Prefer tight close-ups, use natural perspective. TOP ROW left to right: Ridged dessert mould holding a few crumbs and streaks of custard / Pastry cook's hands spreading icing on a small cake in the catering tent / Macro close-up of porous grey foam against a shiny metal bolt head. SECOND ROW left to right: Soft protective cap, adhesive and a fine file on a prop work mat / Pale ash grain along the curved handle of a theatre prop / Low angle of a stage platform edge with dark tape marking the drop point. THIRD ROW left to right: Hand stitching a small cloth badge onto a concealed safety harness seam / Battery-operated candle inside a glass jar, with small concealed switch below / Inside of a fabric glove puppet showing its stitched finger pockets. BOTTOM ROW left to right: Handmade goose puppet beside rows of miniature rice on a stage set / Flaking wood and reddish rust around the hinge of a barn stage flat / Finger hovering over a cue button next to a backstage headset.",
+    "space": "One full-bleed contact sheet intended to be cut on a precise 3-column by 4-row grid, with 12 distinctly different PHOTO frames. Overall landscape, preferably 4:3. Exact grid geometry: vertical boundaries x=33.33%, x=66.67%, horizontal boundaries y=25%, y=50%, y=75%. No borders, no gutters, no captions, no number labels or text overlays. Every cell must show its own independent image, each with a clear centered subject, no object crossing boundaries. No duplicate imagery. For an illustrated advanced English course on space, use realistic editorial photography, authentic textures, coherent slightly warm neutral color grade and crisp focal detail. Prefer tight close-ups, use natural perspective. TOP ROW left to right: Pressure monitor on a brushed-metal console with a descending trace / Exterior close view of the orbital dome seal against black space / Loose pale ribbon fluttering toward a damaged airlock panel. SECOND ROW left to right: Drone inspection close-up of a loose bolt and chipped ventilation fan blade / Greenhouse cooling pump manifold and a water barrel feeding a row of roots / Small hand-sewn infant coat folded atop an ancestral wooden stool. THIRD ROW left to right: Rolled survey beside a weathered landing spade in an archive cabinet / Close view of a clinical sample rack with cold condensation / Probe tip and a basic temperature display inside an insulated galley cooler. BOTTOM ROW left to right: Stale biscuit crumbs on a crew table under a flickering status display / Work-worn portable battery connector being fitted beside a data recorder / Small brass seed bell beside glowing greenhouse lamps.",
+    "hearing": "One full-bleed contact sheet intended to be cut on a precise 3-column by 4-row grid, with 12 distinctly different PHOTO frames. Overall landscape, preferably 4:3. Exact grid geometry: vertical boundaries x=33.33%, x=66.67%, horizontal boundaries y=25%, y=50%, y=75%. No borders, no gutters, no captions, no number labels or text overlays. Every cell must show its own independent image, each with a clear centered subject, no object crossing boundaries. No duplicate imagery. For an illustrated advanced English course on hearing, use realistic editorial photography, authentic textures, coherent slightly warm neutral color grade and crisp focal detail. Prefer tight close-ups, use natural perspective. TOP ROW left to right: Wooden model gate with a single bolt, embedded in a hand-cut clay water channel / Close-up of a splintered timber railing with dark internal decay / Water slowly soaking into the surface of the model soil. SECOND ROW left to right: Small current curling around a tight bend while the raised path stays dry / Reed stems and standing marsh water seen from ground level / Loose grey ash piled right at the edge of a patch of reeds. THIRD ROW left to right: Rainwater carrying a grey trail of sediment between reeds / Calibrated survey meter, safety harness and field map lying on the riverbank / Millstone grinding surface showing its carved spiral channels. BOTTOM ROW left to right: Hands mending a ragged work glove while seated on grain sacks / Grant worksheet with a narrow highlighted row beside a calculator, no readable lettering / Cleaner’s worn mop propped beside the hearing chamber’s door.",
+    "bakery": "One full-bleed contact sheet intended to be cut on a precise 3-column by 4-row grid, with 12 distinctly different PHOTO frames. Overall landscape, preferably 4:3. Exact grid geometry: vertical boundaries x=33.33%, x=66.67%, horizontal boundaries y=25%, y=50%, y=75%. No borders, no gutters, no captions, no number labels or text overlays. Every cell must show its own independent image, each with a clear centered subject, no object crossing boundaries. No duplicate imagery. For an illustrated advanced English course on bakery, use realistic editorial photography, authentic textures, coherent slightly warm neutral color grade and crisp focal detail. Prefer tight close-ups, use natural perspective. TOP ROW left to right: Fresh flour trickling from the lip of an old stone grain mill / Fingers rubbing flour over a low wooden stool beside the mill door / Fine ridge and worn grain on the wooden seat of a miller's stool. SECOND ROW left to right: Stack of inherited grain receipts tied with faded twine / Rotten ash wood fragment broken away from an old loading door / Loose bolt beside the darkened opening in a damaged doorframe. THIRD ROW left to right: Close view of a hand trimming the dark felt strip beneath a door / Flour sacks lifted onto a rack above damp stone and a patch of mould / Old climbing harness hung next to a grain silo ladder. BOTTOM ROW left to right: A loaf with a charred crust and unset centre cut open beside the old oven / Needle stitching a small cloth label into an apricot baker’s apron / A rice grain with the first pale sprout emerging.",
+    "exam": "One full-bleed contact sheet intended to be cut on a precise 3-column by 4-row grid, with 12 distinctly different PHOTO frames. Overall landscape, preferably 4:3. Exact grid geometry: vertical boundaries x=33.33%, x=66.67%, horizontal boundaries y=25%, y=50%, y=75%. No borders, no gutters, no captions, no number labels or text overlays. Every cell must show its own independent image, each with a clear centered subject, no object crossing boundaries. No duplicate imagery. For an illustrated advanced English course on exam, use realistic editorial photography, authentic textures, coherent slightly warm neutral color grade and crisp focal detail. Prefer tight close-ups, use natural perspective. TOP ROW left to right: Repair cart tray with a flat spade, axe, and wrapped spare blade / Loose cart bolt seen near a wheel, with icy pavement behind it / Safety harness hanging inside a blue equipment cabinet. SECOND ROW left to right: Dry vacuum filter covered in pale workshop dust / Single drop of water falling into a catch barrel near the north door / Ceramic mould packed beside a pale ashwood bench corner. THIRD ROW left to right: Moisture meter pressed against a decaying wooden crate seam / Raised walkway footings keeping visitors above marsh reeds / Locked gate with chain partly hidden in dense reeds. BOTTOM ROW left to right: Trifle served in glass with clear custard and sponge layers / Old hand mill on display with whole and ground grain alongside / Discarded paper food wrapper showing a bird's ragged peck marks."
+  },
+  "imageRevisionAt": "2026-12-02T22:20:45.979Z"
 }

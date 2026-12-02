@@ -6,7 +6,7 @@
   "description": "Seven bilingual scenes connect a museum mystery, a wetland documentary, a backstage comedy, an orbital emergency, a public hearing, a bakery oral history and an original TOEIC mock exam.",
   "descriptionZh": "七个双语场景包括博物馆悬疑、湿地纪录片、后台喜剧、轨道舱意外、市政听证、磨坊口述史和原创 TOEIC 模拟考试。",
   "createdAt": "2026-12-02T12:00:00Z",
-  "updatedAt": "2026-12-02T12:00:00Z",
+  "updatedAt": "2026-12-02T22:20:45.979Z",
   "difficulty": {
     "label": "TOEIC 800–900",
     "labelZh": "TOEIC 800–900 分水平",
@@ -2457,6 +2457,12 @@
             "src": "audio/museum-1-2.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 3.584
+          },
+          "image": {
+            "src": "images/museum-detail-01.webp",
+            "alt": "Water droplets beading along a soaked archive shelf",
+            "altZh": "浸湿档案架上的水珠",
+            "isPlaceholder": false
           }
         },
         {
@@ -2480,6 +2486,12 @@
             "src": "audio/museum-1-3.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 8.52
+          },
+          "image": {
+            "src": "images/museum-detail-02.webp",
+            "alt": "Frost-split copper pipe dripping into a drain surrounded by wet paper labels",
+            "altZh": "冻裂铜管与排水口旁的湿纸标签",
+            "isPlaceholder": false
           }
         },
         {
@@ -2524,6 +2536,12 @@
             "src": "audio/museum-1-5.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 5.2
+          },
+          "image": {
+            "src": "images/museum-detail-03.webp",
+            "alt": "Fine white conservation tissue tightly wrapped around a stool foot",
+            "altZh": "包裹凳脚的修复用薄纸",
+            "isPlaceholder": false
           }
         },
         {
@@ -2571,6 +2589,12 @@
             "src": "audio/museum-2-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 32.574
+          },
+          "image": {
+            "src": "images/museum-detail-04.webp",
+            "alt": "Old mop leaning beside an overflowing collection barrel in a museum corridor",
+            "altZh": "博物馆走廊里的旧拖把和溢水桶",
+            "isPlaceholder": false
           }
         },
         {
@@ -2615,6 +2639,12 @@
             "src": "audio/museum-3-2.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 6.544
+          },
+          "image": {
+            "src": "images/museum-detail-05.webp",
+            "alt": "Antique infant feeding chair with a small wooden tray",
+            "altZh": "带小木托盘的古董婴儿餐椅",
+            "isPlaceholder": false
           }
         },
         {
@@ -2656,6 +2686,12 @@
             "src": "audio/museum-3-3.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 9.16
+          },
+          "image": {
+            "src": "images/museum-detail-06.webp",
+            "alt": "Underside of a pale ash stool with a straight groove catching a loose bolt",
+            "altZh": "白蜡木凳底的直槽和掉落螺栓",
+            "isPlaceholder": false
           }
         },
         {
@@ -2769,6 +2805,12 @@
             "src": "audio/museum-4-3.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 6.13
+          },
+          "image": {
+            "src": "images/museum-detail-07.webp",
+            "alt": "Coarse halftone printing in an old municipal catalogue open at a tool illustration",
+            "altZh": "旧市政目录上粗糙的网点印刷",
+            "isPlaceholder": false
           }
         },
         {
@@ -2900,6 +2942,12 @@
             "src": "audio/museum-5-3.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 7.99
+          },
+          "image": {
+            "src": "images/museum-detail-08.webp",
+            "alt": "Crumbly brown wood fibres exposed on the decaying corner of a shelf",
+            "altZh": "搁板角落腐朽碎裂的木纤维",
+            "isPlaceholder": false
           }
         },
         {
@@ -2935,6 +2983,12 @@
             "src": "audio/museum-5-4.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 10.9
+          },
+          "image": {
+            "src": "images/museum-detail-09.webp",
+            "alt": "Hand-cranked mill with powdered ochre beside a bag of hide glue",
+            "altZh": "旧手摇磨旁的赭石粉与皮胶袋",
+            "isPlaceholder": false
           }
         },
         {
@@ -2993,6 +3047,12 @@
             "src": "audio/museum-6-2.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 7.574
+          },
+          "image": {
+            "src": "images/museum-detail-10.webp",
+            "alt": "Antique wetland survey showing rice paddy grid next to reed beds",
+            "altZh": "标出稻田与芦苇荡的旧测绘图",
+            "isPlaceholder": false
           }
         },
         {
@@ -3114,6 +3174,12 @@
             "src": "audio/museum-7-2.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 9.35
+          },
+          "image": {
+            "src": "images/museum-detail-11.webp",
+            "alt": "Hand-sewn square pocket on a faded green conservator's apron",
+            "altZh": "褪色修复围裙上手缝的方口袋",
+            "isPlaceholder": false
           }
         },
         {
@@ -3375,6 +3441,12 @@
             "src": "audio/museum-10-4.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 7.38
+          },
+          "image": {
+            "src": "images/museum-detail-12.webp",
+            "alt": "New archival label and a printed object photograph sliding into a file sleeve",
+            "altZh": "装入档案袋的新标签和物件照片",
+            "isPlaceholder": false
           }
         },
         {
@@ -3745,6 +3817,12 @@
             "src": "audio/marsh-1-2.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 9.98
+          },
+          "image": {
+            "src": "images/marsh-detail-01.webp",
+            "alt": "Extreme close-up of ice crystals on individual grass blades",
+            "altZh": "草叶上的冰晶特写",
+            "isPlaceholder": false
           }
         },
         {
@@ -3768,6 +3846,12 @@
             "src": "audio/marsh-1-3.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 5.354
+          },
+          "image": {
+            "src": "images/marsh-detail-02.webp",
+            "alt": "Still floodwater reflecting dawn in a terraced rice paddy",
+            "altZh": "梯田积水倒映晨光",
+            "isPlaceholder": false
           }
         },
         {
@@ -3849,6 +3933,12 @@
             "src": "audio/marsh-2-2.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 8.91
+          },
+          "image": {
+            "src": "images/marsh-detail-03.webp",
+            "alt": "Fine mud rims around fresh shorebird holes beside a ruler",
+            "altZh": "水鸟新啄洞的泥缘与标尺",
+            "isPlaceholder": false
           }
         },
         {
@@ -3918,6 +4008,12 @@
             "src": "audio/marsh-2-5.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 7.144
+          },
+          "image": {
+            "src": "images/marsh-detail-04.webp",
+            "alt": "Corner of a square sampling frame on moist wetland soil",
+            "altZh": "湿地泥土上的样方框一角",
+            "isPlaceholder": false
           }
         },
         {
@@ -3947,6 +4043,12 @@
             "src": "audio/marsh-3-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 6.92
+          },
+          "image": {
+            "src": "images/marsh-detail-05.webp",
+            "alt": "Open paper map, compact folding stool and short spade beside field gate",
+            "altZh": "田间水门旁的地图、折叠凳和短铲",
+            "isPlaceholder": false
           }
         },
         {
@@ -3999,6 +4101,12 @@
             "src": "audio/marsh-3-3.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 8.12
+          },
+          "image": {
+            "src": "images/marsh-detail-06.webp",
+            "alt": "Weathered survey scale showing old yard divisions, laid on an outdoor worktable",
+            "altZh": "野外工作台上以码划分的旧测绘标尺",
+            "isPlaceholder": false
           }
         },
         {
@@ -4022,6 +4130,12 @@
             "src": "audio/marsh-3-4.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 9.374
+          },
+          "image": {
+            "src": "images/marsh-detail-07.webp",
+            "alt": "Weathered pumping-shed cornerstone above a concrete drainage channel",
+            "altZh": "排水渠旁旧泵房的奠基石",
+            "isPlaceholder": false
           }
         },
         {
@@ -4060,6 +4174,12 @@
             "src": "audio/marsh-4-2.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 5.306
+          },
+          "image": {
+            "src": "images/marsh-detail-08.webp",
+            "alt": "Close detail of the handwheel on a steel drainage sluice gate",
+            "altZh": "钢制排水闸手轮特写",
+            "isPlaceholder": false
           }
         },
         {
@@ -4265,6 +4385,12 @@
             "src": "audio/marsh-6-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 32.69
+          },
+          "image": {
+            "src": "images/marsh-detail-09.webp",
+            "alt": "Duck beside a crinkled food wrapper at the maintenance hut",
+            "altZh": "维护棚边的鸭子与皱褶食品袋",
+            "isPlaceholder": false
           }
         },
         {
@@ -4288,6 +4414,12 @@
             "src": "audio/marsh-7-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 4.374
+          },
+          "image": {
+            "src": "images/marsh-detail-10.webp",
+            "alt": "Hikers from behind, with a buckled infant-carrier strap in foreground",
+            "altZh": "从背后看徒步者和婴儿背带卡扣",
+            "isPlaceholder": false
           }
         },
         {
@@ -4418,6 +4550,12 @@
             "src": "audio/marsh-8-3.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 8.53
+          },
+          "image": {
+            "src": "images/marsh-detail-11.webp",
+            "alt": "Identical seedling pots partially immersed in a shallow controlled flooding tray",
+            "altZh": "浅水托盘中浸到同一深度的育苗盆",
+            "isPlaceholder": false
           }
         },
         {
@@ -4516,6 +4654,12 @@
             "src": "audio/marsh-9-2.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 10.17
+          },
+          "image": {
+            "src": "images/marsh-detail-12.webp",
+            "alt": "Loose crushed rice husks beside a jar of glue and field marker",
+            "altZh": "胶水罐和记号笔旁的碎稻壳",
+            "isPlaceholder": false
           }
         },
         {
@@ -5072,6 +5216,12 @@
             "src": "audio/theatre-2-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 29.581
+          },
+          "image": {
+            "src": "images/theatre-detail-01.webp",
+            "alt": "Ridged dessert mould holding a few crumbs and streaks of custard",
+            "altZh": "带凸棱的甜点模具里残留蛋糕屑和蛋奶冻",
+            "isPlaceholder": false
           }
         },
         {
@@ -5113,6 +5263,12 @@
             "src": "audio/theatre-3-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 34.425
+          },
+          "image": {
+            "src": "images/theatre-detail-02.webp",
+            "alt": "Pastry cook's hands spreading icing on a small cake in the catering tent",
+            "altZh": "餐饮帐篷里给小蛋糕抹糖霜的手",
+            "isPlaceholder": false
           }
         },
         {
@@ -5171,6 +5327,12 @@
             "src": "audio/theatre-4-2.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 5.669
+          },
+          "image": {
+            "src": "images/theatre-detail-03.webp",
+            "alt": "Macro close-up of porous grey foam against a shiny metal bolt head",
+            "altZh": "灰色泡沫和金属螺栓头的质地对比",
+            "isPlaceholder": false
           }
         },
         {
@@ -5200,6 +5362,12 @@
             "src": "audio/theatre-4-3.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 6.342
+          },
+          "image": {
+            "src": "images/theatre-detail-04.webp",
+            "alt": "Soft protective cap, adhesive and a fine file on a prop work mat",
+            "altZh": "道具工作垫上的软保护套、胶水和细锉",
+            "isPlaceholder": false
           }
         },
         {
@@ -5223,6 +5391,12 @@
             "src": "audio/theatre-4-4.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 3.508
+          },
+          "image": {
+            "src": "images/theatre-detail-05.webp",
+            "alt": "Pale ash grain along the curved handle of a theatre prop",
+            "altZh": "舞台道具弯把上的浅色白蜡木纹",
+            "isPlaceholder": false
           }
         },
         {
@@ -5246,6 +5420,12 @@
             "src": "audio/theatre-4-5.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 10.545
+          },
+          "image": {
+            "src": "images/theatre-detail-06.webp",
+            "alt": "Low angle of a stage platform edge with dark tape marking the drop point",
+            "altZh": "低角度拍摄贴有深色落点标记的舞台边缘",
+            "isPlaceholder": false
           }
         },
         {
@@ -5311,6 +5491,12 @@
             "src": "audio/theatre-5-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 30.873
+          },
+          "image": {
+            "src": "images/theatre-detail-07.webp",
+            "alt": "Hand stitching a small cloth badge onto a concealed safety harness seam",
+            "altZh": "在安全带内侧接缝手缝布徽章",
+            "isPlaceholder": false
           }
         },
         {
@@ -5346,6 +5532,12 @@
             "src": "audio/theatre-6-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 32.383
+          },
+          "image": {
+            "src": "images/theatre-detail-08.webp",
+            "alt": "Battery-operated candle inside a glass jar, with small concealed switch below",
+            "altZh": "玻璃罐里的电子蜡烛与隐藏小开关",
+            "isPlaceholder": false
           }
         },
         {
@@ -5415,6 +5607,12 @@
             "src": "audio/theatre-7-3.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 7.508
+          },
+          "image": {
+            "src": "images/theatre-detail-09.webp",
+            "alt": "Inside of a fabric glove puppet showing its stitched finger pockets",
+            "altZh": "布手套木偶内部的缝制指套",
+            "isPlaceholder": false
           }
         },
         {
@@ -5498,6 +5696,12 @@
             "src": "audio/theatre-8-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 28.727
+          },
+          "image": {
+            "src": "images/theatre-detail-10.webp",
+            "alt": "Handmade goose puppet beside rows of miniature rice on a stage set",
+            "altZh": "稻田布景旁的手工鹅木偶",
+            "isPlaceholder": false
           }
         },
         {
@@ -5567,6 +5771,12 @@
             "src": "audio/theatre-9-3.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 11.034
+          },
+          "image": {
+            "src": "images/theatre-detail-11.webp",
+            "alt": "Flaking wood and reddish rust around the hinge of a barn stage flat",
+            "altZh": "谷仓布景合页周围的剥落木屑和红锈",
+            "isPlaceholder": false
           }
         },
         {
@@ -5590,6 +5800,12 @@
             "src": "audio/theatre-9-4.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 9.763
+          },
+          "image": {
+            "src": "images/theatre-detail-12.webp",
+            "alt": "Finger hovering over a cue button next to a backstage headset",
+            "altZh": "后台耳机旁即将按下提示键的手",
+            "isPlaceholder": false
           }
         },
         {
@@ -6056,6 +6272,12 @@
             "src": "audio/space-1-3.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 5.987
+          },
+          "image": {
+            "src": "images/space-detail-01.webp",
+            "alt": "Pressure monitor on a brushed-metal console with a descending trace",
+            "altZh": "拉丝金属控制台上的下降气压曲线",
+            "isPlaceholder": false
           }
         },
         {
@@ -6079,6 +6301,12 @@
             "src": "audio/space-1-4.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 5.435
+          },
+          "image": {
+            "src": "images/space-detail-02.webp",
+            "alt": "Exterior close view of the orbital dome seal against black space",
+            "altZh": "黑色太空背景下的舱外穹顶密封接缝",
+            "isPlaceholder": false
           }
         },
         {
@@ -6094,6 +6322,12 @@
             "src": "audio/space-1-5.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 7.504
+          },
+          "image": {
+            "src": "images/space-detail-03.webp",
+            "alt": "Loose pale ribbon fluttering toward a damaged airlock panel",
+            "altZh": "朝受损气闸面板飘动的浅色丝带",
+            "isPlaceholder": false
           }
         },
         {
@@ -6147,6 +6381,12 @@
             "src": "audio/space-2-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 30.004
+          },
+          "image": {
+            "src": "images/space-detail-04.webp",
+            "alt": "Drone inspection close-up of a loose bolt and chipped ventilation fan blade",
+            "altZh": "无人机视角下松动螺栓与缺角扇叶",
+            "isPlaceholder": false
           }
         },
         {
@@ -6188,6 +6428,12 @@
             "src": "audio/space-3-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 31.716
+          },
+          "image": {
+            "src": "images/space-detail-05.webp",
+            "alt": "Greenhouse cooling pump manifold and a water barrel feeding a row of roots",
+            "altZh": "温室里的冷却泵管路与供水桶",
+            "isPlaceholder": false
           }
         },
         {
@@ -6318,6 +6564,12 @@
             "src": "audio/space-5-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 30.488
+          },
+          "image": {
+            "src": "images/space-detail-06.webp",
+            "alt": "Small hand-sewn infant coat folded atop an ancestral wooden stool",
+            "altZh": "祖传木凳上叠好的手缝婴儿外套",
+            "isPlaceholder": false
           }
         },
         {
@@ -6359,6 +6611,12 @@
             "src": "audio/space-6-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 12.847
+          },
+          "image": {
+            "src": "images/space-detail-07.webp",
+            "alt": "Rolled survey beside a weathered landing spade in an archive cabinet",
+            "altZh": "档案柜中的卷起测绘图与旧着陆铲",
+            "isPlaceholder": false
           }
         },
         {
@@ -6374,6 +6632,12 @@
             "src": "audio/space-6-2.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 4.492
+          },
+          "image": {
+            "src": "images/space-detail-08.webp",
+            "alt": "Close view of a clinical sample rack with cold condensation",
+            "altZh": "带冷凝水珠的临床样本架",
+            "isPlaceholder": false
           }
         },
         {
@@ -6508,6 +6772,12 @@
             "src": "audio/space-8-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 29.711
+          },
+          "image": {
+            "src": "images/space-detail-09.webp",
+            "alt": "Probe tip and a basic temperature display inside an insulated galley cooler",
+            "altZh": "隔热冷箱内部的测温探头和简易显示器",
+            "isPlaceholder": false
           }
         },
         {
@@ -6572,6 +6842,12 @@
             "src": "audio/space-9-2.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 14.186
+          },
+          "image": {
+            "src": "images/space-detail-10.webp",
+            "alt": "Stale biscuit crumbs on a crew table under a flickering status display",
+            "altZh": "闪烁显示器下乘员桌上的饼干碎屑",
+            "isPlaceholder": false
           }
         },
         {
@@ -6639,6 +6915,12 @@
             "src": "audio/space-10-2.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 7.217
+          },
+          "image": {
+            "src": "images/space-detail-11.webp",
+            "alt": "Work-worn portable battery connector being fitted beside a data recorder",
+            "altZh": "数据记录仪旁正在接入的便携电池插头",
+            "isPlaceholder": false
           }
         },
         {
@@ -6677,6 +6959,12 @@
             "src": "audio/space-10-4.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 5.748
+          },
+          "image": {
+            "src": "images/space-detail-12.webp",
+            "alt": "Small brass seed bell beside glowing greenhouse lamps",
+            "altZh": "亮起的温室灯旁的小铜钟",
+            "isPlaceholder": false
           }
         },
         {
@@ -7079,6 +7367,12 @@
             "src": "audio/hearing-2-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 26.264
+          },
+          "image": {
+            "src": "images/hearing-detail-01.webp",
+            "alt": "Wooden model gate with a single bolt, embedded in a hand-cut clay water channel",
+            "altZh": "手挖黏土水渠内用一颗螺栓固定的模型木闸",
+            "isPlaceholder": false
           }
         },
         {
@@ -7132,6 +7426,12 @@
             "src": "audio/hearing-3-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 35.149
+          },
+          "image": {
+            "src": "images/hearing-detail-02.webp",
+            "alt": "Close-up of a splintered timber railing with dark internal decay",
+            "altZh": "内部腐朽发黑的木栏杆断口",
+            "isPlaceholder": false
           }
         },
         {
@@ -7190,6 +7490,12 @@
             "src": "audio/hearing-4-2.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 6.602
+          },
+          "image": {
+            "src": "images/hearing-detail-03.webp",
+            "alt": "Water slowly soaking into the surface of the model soil",
+            "altZh": "水逐渐渗入模型土壤表面",
+            "isPlaceholder": false
           }
         },
         {
@@ -7205,6 +7511,12 @@
             "src": "audio/hearing-4-3.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 5.523
+          },
+          "image": {
+            "src": "images/hearing-detail-04.webp",
+            "alt": "Small current curling around a tight bend while the raised path stays dry",
+            "altZh": "水流绕过模型急弯，高处小路保持干燥",
+            "isPlaceholder": false
           }
         },
         {
@@ -7263,6 +7575,12 @@
             "src": "audio/hearing-5-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 7.409
+          },
+          "image": {
+            "src": "images/hearing-detail-05.webp",
+            "alt": "Reed stems and standing marsh water seen from ground level",
+            "altZh": "贴近水面看沼泽积水和芦苇茎",
+            "isPlaceholder": false
           }
         },
         {
@@ -7309,6 +7627,12 @@
             "src": "audio/hearing-5-3.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 5.961
+          },
+          "image": {
+            "src": "images/hearing-detail-06.webp",
+            "alt": "Loose grey ash piled right at the edge of a patch of reeds",
+            "altZh": "芦苇边缘堆放的松散灰烬",
+            "isPlaceholder": false
           }
         },
         {
@@ -7324,6 +7648,12 @@
             "src": "audio/hearing-5-4.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 4.874
+          },
+          "image": {
+            "src": "images/hearing-detail-07.webp",
+            "alt": "Rainwater carrying a grey trail of sediment between reeds",
+            "altZh": "雨水夹带灰色泥沙流经芦苇",
+            "isPlaceholder": false
           }
         },
         {
@@ -7371,6 +7701,12 @@
             "src": "audio/hearing-6-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 32.362
+          },
+          "image": {
+            "src": "images/hearing-detail-08.webp",
+            "alt": "Calibrated survey meter, safety harness and field map lying on the riverbank",
+            "altZh": "东岸的测量仪、安全带和勘测地图",
+            "isPlaceholder": false
           }
         },
         {
@@ -7423,6 +7759,12 @@
             "src": "audio/hearing-7-2.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 8.69
+          },
+          "image": {
+            "src": "images/hearing-detail-09.webp",
+            "alt": "Millstone grinding surface showing its carved spiral channels",
+            "altZh": "磨石上刻凿的螺旋磨槽",
+            "isPlaceholder": false
           }
         },
         {
@@ -7446,6 +7788,12 @@
             "src": "audio/hearing-7-3.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 5.618
+          },
+          "image": {
+            "src": "images/hearing-detail-10.webp",
+            "alt": "Hands mending a ragged work glove while seated on grain sacks",
+            "altZh": "坐在粮袋上缝补破手套的双手",
+            "isPlaceholder": false
           }
         },
         {
@@ -7537,6 +7885,12 @@
             "src": "audio/hearing-8-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 33.383
+          },
+          "image": {
+            "src": "images/hearing-detail-11.webp",
+            "alt": "Grant worksheet with a narrow highlighted row beside a calculator, no readable lettering",
+            "altZh": "计算器旁只标亮一行的拨款表",
+            "isPlaceholder": false
           }
         },
         {
@@ -7612,6 +7966,12 @@
             "src": "audio/hearing-9-3.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 3.436
+          },
+          "image": {
+            "src": "images/hearing-detail-12.webp",
+            "alt": "Cleaner’s worn mop propped beside the hearing chamber’s door",
+            "altZh": "听证厅门边靠着的旧拖把",
+            "isPlaceholder": false
           }
         },
         {
@@ -7972,6 +8332,12 @@
             "src": "audio/bakery-1-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 4.773
+          },
+          "image": {
+            "src": "images/bakery-detail-01.webp",
+            "alt": "Fresh flour trickling from the lip of an old stone grain mill",
+            "altZh": "新磨面粉从老石磨边缘落下",
+            "isPlaceholder": false
           }
         },
         {
@@ -7995,6 +8361,12 @@
             "src": "audio/bakery-1-2.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 6.857
+          },
+          "image": {
+            "src": "images/bakery-detail-02.webp",
+            "alt": "Fingers rubbing flour over a low wooden stool beside the mill door",
+            "altZh": "磨坊门边在低凳上用手指捻面粉",
+            "isPlaceholder": false
           }
         },
         {
@@ -8018,6 +8390,12 @@
             "src": "audio/bakery-1-3.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 5.764
+          },
+          "image": {
+            "src": "images/bakery-detail-03.webp",
+            "alt": "Fine ridge and worn grain on the wooden seat of a miller's stool",
+            "altZh": "磨坊凳面细棱及磨损木纹",
+            "isPlaceholder": false
           }
         },
         {
@@ -8041,6 +8419,12 @@
             "src": "audio/bakery-1-4.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 6.201
+          },
+          "image": {
+            "src": "images/bakery-detail-04.webp",
+            "alt": "Stack of inherited grain receipts tied with faded twine",
+            "altZh": "旧麻绳捆着的一叠祖传粮食单据",
+            "isPlaceholder": false
           }
         },
         {
@@ -8161,6 +8545,12 @@
             "src": "audio/bakery-3-2.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 5.129
+          },
+          "image": {
+            "src": "images/bakery-detail-05.webp",
+            "alt": "Rotten ash wood fragment broken away from an old loading door",
+            "altZh": "从旧装货门脱落的腐朽白蜡木碎片",
+            "isPlaceholder": false
           }
         },
         {
@@ -8190,6 +8580,12 @@
             "src": "audio/bakery-3-3.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 6.393
+          },
+          "image": {
+            "src": "images/bakery-detail-06.webp",
+            "alt": "Loose bolt beside the darkened opening in a damaged doorframe",
+            "altZh": "腐坏门框孔旁松脱的螺栓",
+            "isPlaceholder": false
           }
         },
         {
@@ -8332,6 +8728,12 @@
             "src": "audio/bakery-4-3.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 4.966
+          },
+          "image": {
+            "src": "images/bakery-detail-07.webp",
+            "alt": "Close view of a hand trimming the dark felt strip beneath a door",
+            "altZh": "手持小刀修整门底深色毛毡条",
+            "isPlaceholder": false
           }
         },
         {
@@ -8402,6 +8804,12 @@
             "src": "audio/bakery-5-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 32.024
+          },
+          "image": {
+            "src": "images/bakery-detail-08.webp",
+            "alt": "Flour sacks lifted onto a rack above damp stone and a patch of mould",
+            "altZh": "架起的面粉袋、潮湿石地与一小片霉菌",
+            "isPlaceholder": false
           }
         },
         {
@@ -8588,6 +8996,12 @@
             "src": "audio/bakery-7-4.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 12.351
+          },
+          "image": {
+            "src": "images/bakery-detail-09.webp",
+            "alt": "Old climbing harness hung next to a grain silo ladder",
+            "altZh": "谷物筒仓梯旁挂着的旧安全带",
+            "isPlaceholder": false
           }
         },
         {
@@ -8641,6 +9055,12 @@
             "src": "audio/bakery-8-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 34.67
+          },
+          "image": {
+            "src": "images/bakery-detail-10.webp",
+            "alt": "A loaf with a charred crust and unset centre cut open beside the old oven",
+            "altZh": "老炉旁切开的外焦内湿面包",
+            "isPlaceholder": false
           }
         },
         {
@@ -8670,6 +9090,12 @@
             "src": "audio/bakery-9-1.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 6.549
+          },
+          "image": {
+            "src": "images/bakery-detail-11.webp",
+            "alt": "Needle stitching a small cloth label into an apricot baker’s apron",
+            "altZh": "针线正把小布标签缝在杏色烘焙围裙上",
+            "isPlaceholder": false
           }
         },
         {
@@ -8693,6 +9119,12 @@
             "src": "audio/bakery-9-2.mp3",
             "mimeType": "audio/mpeg",
             "durationSeconds": 8.238
+          },
+          "image": {
+            "src": "images/bakery-detail-12.webp",
+            "alt": "A rice grain with the first pale sprout emerging",
+            "altZh": "长出第一缕浅色芽的稻粒",
+            "isPlaceholder": false
           }
         },
         {
@@ -9131,7 +9563,13 @@
             "mimeType": "audio/mpeg",
             "durationSeconds": 4.864
           },
-          "passageId": "depot"
+          "passageId": "depot",
+          "image": {
+            "src": "images/exam-detail-01.webp",
+            "alt": "Repair cart tray with a flat spade, axe, and wrapped spare blade",
+            "altZh": "维修车托盘上的铲子、斧头和已包好的备用刀片",
+            "isPlaceholder": false
+          }
         },
         {
           "id": "exam-1-3",
@@ -9167,7 +9605,13 @@
             "mimeType": "audio/mpeg",
             "durationSeconds": 10.26
           },
-          "passageId": "depot"
+          "passageId": "depot",
+          "image": {
+            "src": "images/exam-detail-02.webp",
+            "alt": "Loose cart bolt seen near a wheel, with icy pavement behind it",
+            "altZh": "车轮旁松动的螺栓与后方结冰路面",
+            "isPlaceholder": false
+          }
         },
         {
           "id": "exam-1-4",
@@ -9223,7 +9667,13 @@
             "mimeType": "audio/mpeg",
             "durationSeconds": 7.044
           },
-          "passageId": "depot"
+          "passageId": "depot",
+          "image": {
+            "src": "images/exam-detail-03.webp",
+            "alt": "Safety harness hanging inside a blue equipment cabinet",
+            "altZh": "蓝色器材柜里挂着的安全带",
+            "isPlaceholder": false
+          }
         },
         {
           "id": "exam-2-3",
@@ -9271,7 +9721,13 @@
             "mimeType": "audio/mpeg",
             "durationSeconds": 5.004
           },
-          "passageId": "depot"
+          "passageId": "depot",
+          "image": {
+            "src": "images/exam-detail-04.webp",
+            "alt": "Dry vacuum filter covered in pale workshop dust",
+            "altZh": "沾着浅色工坊干灰的吸尘器滤芯",
+            "isPlaceholder": false
+          }
         },
         {
           "id": "exam-2-5",
@@ -9295,7 +9751,13 @@
             "mimeType": "audio/mpeg",
             "durationSeconds": 9.01
           },
-          "passageId": "depot"
+          "passageId": "depot",
+          "image": {
+            "src": "images/exam-detail-05.webp",
+            "alt": "Single drop of water falling into a catch barrel near the north door",
+            "altZh": "北门旁落入接水桶的一滴水",
+            "isPlaceholder": false
+          }
         },
         {
           "id": "exam-3-1",
@@ -9397,7 +9859,13 @@
             "mimeType": "audio/mpeg",
             "durationSeconds": 5.83
           },
-          "passageId": "archive"
+          "passageId": "archive",
+          "image": {
+            "src": "images/exam-detail-06.webp",
+            "alt": "Ceramic mould packed beside a pale ashwood bench corner",
+            "altZh": "陶模与一旁浅色白蜡木长凳的一角",
+            "isPlaceholder": false
+          }
         },
         {
           "id": "exam-4-3",
@@ -9497,7 +9965,13 @@
             "mimeType": "audio/mpeg",
             "durationSeconds": 29.56
           },
-          "passageId": "archive"
+          "passageId": "archive",
+          "image": {
+            "src": "images/exam-detail-07.webp",
+            "alt": "Moisture meter pressed against a decaying wooden crate seam",
+            "altZh": "含水率仪正贴着腐朽木箱的接缝",
+            "isPlaceholder": false
+          }
         },
         {
           "id": "exam-6-1",
@@ -9675,7 +10149,13 @@
             "mimeType": "audio/mpeg",
             "durationSeconds": 9.044
           },
-          "passageId": "visitor"
+          "passageId": "visitor",
+          "image": {
+            "src": "images/exam-detail-08.webp",
+            "alt": "Raised walkway footings keeping visitors above marsh reeds",
+            "altZh": "把游人步道架在芦苇上方的支脚",
+            "isPlaceholder": false
+          }
         },
         {
           "id": "exam-7-3",
@@ -9801,7 +10281,13 @@
             "mimeType": "audio/mpeg",
             "durationSeconds": 4.534
           },
-          "passageId": "visitor"
+          "passageId": "visitor",
+          "image": {
+            "src": "images/exam-detail-09.webp",
+            "alt": "Locked gate with chain partly hidden in dense reeds",
+            "altZh": "密集芦苇中用铁链锁住的门",
+            "isPlaceholder": false
+          }
         },
         {
           "id": "exam-8-4",
@@ -9919,7 +10405,13 @@
             "mimeType": "audio/mpeg",
             "durationSeconds": 3.844
           },
-          "passageId": "visitor"
+          "passageId": "visitor",
+          "image": {
+            "src": "images/exam-detail-10.webp",
+            "alt": "Trifle served in glass with clear custard and sponge layers",
+            "altZh": "玻璃杯里分层清晰的蛋奶冻与海绵蛋糕",
+            "isPlaceholder": false
+          }
         },
         {
           "id": "exam-9-4",
@@ -9943,7 +10435,13 @@
             "mimeType": "audio/mpeg",
             "durationSeconds": 8.264
           },
-          "passageId": "visitor"
+          "passageId": "visitor",
+          "image": {
+            "src": "images/exam-detail-11.webp",
+            "alt": "Old hand mill on display with whole and ground grain alongside",
+            "altZh": "展出的手摇磨及旁边完整和磨过的谷粒",
+            "isPlaceholder": false
+          }
         },
         {
           "id": "exam-9-5",
@@ -10021,7 +10519,13 @@
             "mimeType": "audio/mpeg",
             "durationSeconds": 4.594
           },
-          "passageId": "mail"
+          "passageId": "mail",
+          "image": {
+            "src": "images/exam-detail-12.webp",
+            "alt": "Discarded paper food wrapper showing a bird's ragged peck marks",
+            "altZh": "带有鸟啄破痕迹的食品包装纸",
+            "isPlaceholder": false
+          }
         },
         {
           "id": "exam-10-3",
@@ -11091,6 +11595,7 @@
       "TOEIC",
       "Vocabulary in context"
     ],
-    "courseRevision": 1
+    "courseRevision": 2,
+    "revisionNotes": "Added segment-level close-up photographs for all seven scenes."
   }
 }

@@ -19,7 +19,7 @@ Read `src/schemas/course.schema.json` and `docs/CONTENT_GENERATION_GUIDE.md` in 
 - **English Difficulty**: {{DIFFICULTY_DEFAULT_TOEIC_800_900}} (e.g., `TOEIC 800-900`, `CEFR: C1`, `level: 4`)
 - **Target Duration per Scene**: {{DURATION_DEFAULT_5_TO_10_MINUTES}}
 - **Bilingual Subtitles**: Required (`textEn` + natural idiomatic `textZh` on every segment)
-- **Image Strategy**: Provide meaningful, plot-relevant illustrations for every scene cover and paragraph (`paragraphIndex`), plus TOEIC Part 1 photograph items. Reference them via relative paths `images/<name>.webp` (or `.svg` schematics clearly marked `isPlaceholder: true` if photographic image generation is unavailable).
+- **Image Strategy**: Provide at least 15 distinct images for every scene, including the TOEIC scene. Use one `scene.coverImage` and at least 14 `segments[].image` backgrounds synchronized to specific lines. Favor distinct 16:9 photo-style close-ups of objects, materials, and actions from the scene alongside establishing shots. Repeated references, crops, or resizes of one frame do not count. Include any TOEIC Part 1 item photos separately. Reference them via relative paths `images/<name>.webp` (or `.svg` schematics clearly marked `isPlaceholder: true` if photographic image generation is unavailable).
 - **Audio Strategy**: {{AUDIO_STRATEGY_TTS_OR_NULL}} (If no audio files are generated, set `audio: null` and ALWAYS provide `quiz.audioTextEn` for every listening/audio quiz.)
 
 ## 2. Target Vocabulary List (50 Words)
