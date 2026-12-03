@@ -173,16 +173,22 @@ const loopModeLabel = computed(() => {
   return map[loopMode.value]
 })
 
-async function persistPositionAndExposure(idx: number) {
-  if (!course.value || !scene.value || !segments.value[idx]) return
+function savePlayerPosition(idx: number) {
   const seg = segments.value[idx]
-  await learningStore.savePlaybackPosition({
+  if (!course.value || !scene.value || !seg) return
+  return learningStore.savePlaybackPosition({
     courseId: course.value.courseId,
     sceneId: scene.value.id,
     segmentId: seg.id,
     segmentIndex: idx,
     mode: 'player'
   })
+}
+
+async function persistPositionAndExposure(idx: number) {
+  if (!course.value || !scene.value || !segments.value[idx]) return
+  const seg = segments.value[idx]
+  await savePlayerPosition(idx)
   await learningStore.markSegmentStudied(
     course.value.courseId,
     scene.value.id,
@@ -319,6 +325,9 @@ function handleSegmentFinished() {
   }
 
   isPlaying.value = false
+  currentIndex.value = 0
+  scrollActiveIntoView()
+  void savePlayerPosition(0)
 }
 
 function togglePlayPause() {
@@ -485,12 +494,13 @@ function syncInitialSegment() {
       return
     }
   }
-  const saved = learningStore.getSceneProgress(props.courseId, props.sceneId)
-  if (saved && saved.lastSegmentIndex >= 0 && saved.lastSegmentIndex < segments.value.length) {
-    currentIndex.value = saved.lastSegmentIndex
-  } else {
-    currentIndex.value = 0
-  }
+  const position = learningStore.playbackPositions[props.courseId]
+  const savedIndex = position?.sceneId === props.sceneId && position.mode === 'player'
+    ? position.segmentIndex
+    : learningStore.getSceneProgress(props.courseId, props.sceneId)?.lastSegmentIndex
+  currentIndex.value = savedIndex !== undefined && savedIndex >= 0 && savedIndex < segments.value.length
+    ? savedIndex
+    : 0
 }
 
 watch(
