@@ -84,6 +84,8 @@ const showZhSub = ref(
 const subtitleFontSize = ref(settingsStore.settings.subtitleFontSize)
 const autoScroll = ref(settingsStore.settings.autoScrollSubtitles)
 const isFullscreen = ref(false)
+const showFullscreenTranscript = ref(false)
+const showTranscript = computed(() => !isFullscreen.value || showFullscreenTranscript.value)
 const showShortcutsModal = ref(false)
 
 // Inspector & Lightbox
@@ -430,10 +432,8 @@ async function toggleFullscreen() {
   try {
     if (!document.fullscreenElement) {
       await playerStageRef.value.requestFullscreen()
-      isFullscreen.value = true
     } else {
       await document.exitFullscreen()
-      isFullscreen.value = false
     }
   } catch {
     toast.info(isZh.value ? '当前浏览器不允许自动全屏' : 'Fullscreen unavailable in this context')
@@ -441,7 +441,8 @@ async function toggleFullscreen() {
 }
 
 function onFullscreenChange() {
-  isFullscreen.value = Boolean(document.fullscreenElement)
+  isFullscreen.value = Boolean(playerStageRef.value && document.fullscreenElement === playerStageRef.value)
+  showFullscreenTranscript.value = false
 }
 
 function onKeydown(e: KeyboardEvent) {
@@ -559,7 +560,7 @@ onUnmounted(() => {
       </div>
 
       <!-- Mode Switch Links -->
-      <div class="flex items-center gap-2">
+      <div class="flex flex-wrap items-center justify-end gap-2">
         <router-link
           :to="`/courses/${course.courseId}/scenes/${scene.id}/read`"
           class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-medium hover:bg-slate-100 dark:hover:bg-slate-800"
@@ -584,6 +585,17 @@ onUnmounted(() => {
           @click="showShortcutsModal = !showShortcutsModal"
         >
           <Keyboard class="w-4 h-4" />
+        </button>
+
+        <button
+          v-if="isFullscreen"
+          type="button"
+          class="px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-medium hover:bg-slate-100 dark:hover:bg-slate-800"
+          aria-controls="scene-transcript"
+          :aria-expanded="showTranscript"
+          @click="showFullscreenTranscript = !showFullscreenTranscript"
+        >
+          {{ showTranscript ? t.player.hideSceneTranscript : t.player.showSceneTranscript }}
         </button>
 
         <button
@@ -622,9 +634,9 @@ onUnmounted(() => {
     </div>
 
     <!-- Main Cinema Stage + Synced Transcript -->
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+    <div class="grid grid-cols-1 gap-5 items-start" :class="{ 'lg:grid-cols-12': showTranscript }">
       <!-- Left: Large Visual Stage + Active Subtitle + Controls -->
-      <div class="lg:col-span-8 space-y-4">
+      <div class="min-w-0 space-y-4" :class="{ 'lg:col-span-8': showTranscript }">
         <div
           class="rounded-2xl overflow-hidden bg-slate-900 border border-slate-800 shadow-xl flex flex-col"
         >
@@ -634,7 +646,9 @@ onUnmounted(() => {
               :asset="currentVisualAsset"
               :course-record="record"
               :placeholder-title="scene.title"
-              aspect-class="aspect-[16/9] rounded-none border-0"
+              :aspect-class="showTranscript
+                ? 'aspect-[16/9] rounded-none border-0'
+                : 'aspect-[16/9] max-h-[70dvh] rounded-none border-0 [&_img]:object-contain'"
               zoomable
               @zoom="lightbox = { open: true, src: $event.src, alt: $event.alt, caption: $event.caption }"
             />
@@ -940,6 +954,8 @@ onUnmounted(() => {
 
       <!-- Right: Interactive Synced Transcript List -->
       <aside
+        v-show="showTranscript"
+        id="scene-transcript"
         class="lg:col-span-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col max-h-[75vh] overflow-hidden"
       >
         <div class="px-4 py-3 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">

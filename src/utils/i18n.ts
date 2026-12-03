@@ -105,7 +105,9 @@ const messages = {
       ttsWarningTitle: '浏览器语音提示',
       audioSourceFile: '课程音频',
       audioSourceTts: 'Web Speech 实时朗读',
-      transcript: '场景台词与字幕'
+      transcript: '场景台词与字幕',
+      showSceneTranscript: '显示场景台词',
+      hideSceneTranscript: '隐藏场景台词'
     },
     reader: {
       singleColumn: '单栏阅读',
@@ -300,7 +302,9 @@ const messages = {
       ttsWarningTitle: 'Browser Speech Notice',
       audioSourceFile: 'Bundled Audio',
       audioSourceTts: 'Web Speech TTS',
-      transcript: 'Scene Transcript'
+      transcript: 'Scene Transcript',
+      showSceneTranscript: 'Show Scene Transcript',
+      hideSceneTranscript: 'Hide Scene Transcript'
     },
     reader: {
       singleColumn: 'Single Column',
