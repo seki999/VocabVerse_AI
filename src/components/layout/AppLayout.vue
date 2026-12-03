@@ -176,8 +176,8 @@ const isImmersivePlayer = computed(() => route.name === 'scene-player')
 
     <!-- Main Content -->
     <main
-      class="flex-1 w-full mx-auto"
-      :class="isImmersivePlayer ? 'max-w-[1440px] px-3 sm:px-6 py-4' : 'max-w-7xl px-4 sm:px-6 py-6 sm:py-8'"
+      class="flex-1 mx-auto"
+      :class="isImmersivePlayer ? 'w-full px-3 py-4 sm:px-6 lg:w-4/5 lg:px-0' : 'w-full max-w-7xl px-4 sm:px-6 py-6 sm:py-8'"
     >
       <div v-if="booting" class="flex items-center justify-center py-24">
         <div class="flex flex-col items-center gap-3 text-slate-500 dark:text-slate-400">
