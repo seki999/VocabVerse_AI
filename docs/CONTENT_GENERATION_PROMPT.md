@@ -19,7 +19,7 @@ Read `src/schemas/course.schema.json` and `docs/CONTENT_GENERATION_GUIDE.md` in 
 - **English Difficulty**: {{DIFFICULTY_DEFAULT_TOEIC_800_900}} (e.g., `TOEIC 800-900`, `CEFR: C1`, `level: 4`)
 - **Target Duration per Scene**: {{DURATION_DEFAULT_5_TO_10_MINUTES}}
 - **Bilingual Subtitles**: Required (`textEn` + natural idiomatic `textZh` on every segment)
-- **Image Strategy**: Provide at least 15 distinct images for every scene, including the TOEIC scene. Use one `scene.coverImage` and at least 14 `segments[].image` backgrounds synchronized to specific lines. Favor distinct 16:9 photo-style close-ups of objects, materials, and actions from the scene alongside establishing shots. Repeated references, crops, or resizes of one frame do not count. Include any TOEIC Part 1 item photos separately. Reference them via relative paths `images/<name>.webp` (or `.svg` schematics clearly marked `isPlaceholder: true` if photographic image generation is unavailable).
+- **Image Strategy**: Provide at least 25 distinct images for every scene, including the TOEIC scene. Use one `scene.coverImage` and at least 24 `segments[].image` backgrounds synchronized to specific lines. Prefer native 3840×2160 16:9 WebP for a typical 32-inch 4K display. Inspect clarity in fullscreen and report actual source resolution. Favor distinct photo-style close-ups of objects, materials, and actions from the scene alongside establishing shots. Repeated references, crops, or resizes of one frame do not count. Include any TOEIC Part 1 item photos separately. Reference them via relative paths `images/<name>.webp` (or `.svg` schematics clearly marked `isPlaceholder: true` if photographic image generation is unavailable).
 - **Audio Strategy**: {{AUDIO_STRATEGY_TTS_OR_NULL}} (If no audio files are generated, set `audio: null` and ALWAYS provide `quiz.audioTextEn` for every listening/audio quiz.)
 
 ## 2. Target Vocabulary List (50 Words)
@@ -30,7 +30,9 @@ Read `src/schemas/course.schema.json` and `docs/CONTENT_GENERATION_GUIDE.md` in 
 
 ## 3. Strict Pedagogical & Technical Requirements
 1. **Dynamic, Diverse Non-TOEIC Scenes**:
-   - Freely invent genres, plots, characters, and settings for all non-TOEIC scenes (e.g., investigative podcast, sci-fi survival dialogue, courtroom/business negotiation, mystery drama, historical documentary, urban journalism, career interview, lively debate).
+   - Freely invent genres, plots, characters, and settings for all non-TOEIC scenes (e.g., investigative podcast, sci-fi survival dialogue, courtroom/business negotiation, mystery drama, historical documentary, urban journalism, career interview, lively debate, news report, workplace status update).
+   - Tell an engaging story with a problem, stakes, and a turn. When relevant, weave the learner’s current cloud computing topic into the action.
+   - Use common English outside the supplied words. Teach essential technical terms in plain English. Keep each English segment to one or two sentences with a matching Chinese subtitle.
    - Set custom `type`, `typeLabel`, and `typeLabelZh` on every scene.
    - Define 2–4 distinct `speakers` per scene with varied `accent` (`"en-US"`, `"en-GB"`, `"en-AU"`) and `gender` (`"male"`, `"female"`).
 2. **Real Text Vocabulary Coverage (~100% Target)**:

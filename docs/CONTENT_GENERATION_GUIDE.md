@@ -17,7 +17,7 @@ public/
       images/
     <your-new-courseId>/        <-- e.g. toeic-core-batch-01
       course.json               <-- REQUIRED: conforms to src/schemas/course.schema.json
-      images/                   <-- Required for new courses: 15+ unique files per scene
+      images/                   <-- Required for new courses: 25+ unique files per scene
         cover.webp
         scene-01-p0.webp
         ...
@@ -52,8 +52,12 @@ For each target word:
 - **Rule 3 (Multi-Speaker Diversity)**: Define 2–4 speakers per scene with distinct `accent` (`en-US`, `en-GB`, `en-AU`) and `gender` (`male`, `female`) so Web Speech API renders lively multi-voice dialogues even without bundled audio.
 - **Rule 4 (Paragraphs & Visual Sync)**:
   - Group segments cleanly using `paragraphIndex` (`0, 1, 2, ...`).
-  - Supply at least 15 distinct images per scene, including one `scene.coverImage` and at least 14 `segments[].image` assets. This also applies to the TOEIC scene. Attach each background to the segment where its subject is taught. Use additional segments in a paragraph when needed.
-  - Target ~5–10 minutes of natural spoken dialogue/narration per scene (roughly 25–45 segments per full 50-word scene).
+  - Supply at least 25 distinct images per scene, including one `scene.coverImage` and at least 24 `segments[].image` assets. This also applies to the TOEIC scene. Attach each background to the segment where its subject is taught. Use additional segments in a paragraph when needed.
+  - Target ~5–10 minutes of natural spoken dialogue/narration per scene (typically 35–65 short segments per full 50-word scene).
+
+### Language and storytelling
+- Use common, plain English outside the supplied vocabulary. Explain essential technical terms in everyday words. Make the difficulty come from inference, context, and distractors. Keep each English subtitle segment to one or two sentences and align it with equivalent Chinese.
+- Give each scene a clear problem, concrete stakes, and a satisfying turn. News reports, field reports, and workplace updates can sit alongside fiction, dialogue, and exams. Where useful, weave the learner’s current cloud computing topics into what the characters do to solve a problem.
 
 ### Step 4: Maximize Real Vocabulary Coverage (Target ~100% = 50 × 7 = 350 slots)
 VocabVerse AI **does not trust `metadata.declaredCoverageRate`**. Its **Vocabulary Coverage Engine** independently scans:
@@ -81,7 +85,7 @@ Best practices:
 
 ### Step 6: Images & Audio Generation Policy
 - **Images**: Place generated images (`.webp`, `.png`, `.jpg`, or `.svg`) inside `public/courses/<courseId>/images/` and reference them with relative paths like `"images/scene-01-p0.webp"`.
-  - Prefer 16:9 WebP. Mix establishing shots with independently composed close-ups of objects, actions, materials, and environmental details mentioned in the English text. Keep the setting consistent. Reusing a file, resizing it, or cropping another view of the same frame does not count as an additional image.
+  - Prefer original 16:9 WebP at 3840×2160 for typical 32-inch 4K fullscreen use. Check actual source detail, crop, and full-screen display. Report any lower-resolution assets honestly. Mix establishing shots with independently composed close-ups of objects, actions, materials, and environmental details mentioned in the English text. Keep the setting consistent. Reusing a file, resizing it, or cropping another view of the same frame does not count as an additional image.
   - Attach any TOEIC clues used as background to learning segments only. In the exam, show only the images needed by the corresponding items.
   - If generating schematic/diagram SVGs when photorealistic generation isn't available, set `"isPlaceholder": true` and `"placeholderLabel"` honestly, and make sure every referenced file actually exists on disk.
 - **Audio**: Place generated TTS files (`.mp3` or `.ogg`, 128 kbps mono recommended) inside `public/courses/<courseId>/audio/` and reference them via `"audio": "audio/scene-01-seg-01.mp3"`.
@@ -107,6 +111,6 @@ npm run validate:courses
 ### Checking Validation Output
 - Ensure `0 errors` and `PASS` status.
 - Check the printed per-scene coverage table. If any word has `0` occurrences in a scene where you intended to cover it, revise the scene text (or add missing inflections to `targetWord.forms`) and re-run `npm run validate:course`.
-- Count distinct `src` paths used by the scene cover and its player segments. Confirm at least 15 files per scene, check they exist and decode, and inspect the images for repeated compositions or incorrect captions.
+- Count distinct `src` paths used by the scene cover and its player segments. Confirm at least 25 files per scene, check they exist and decode, and inspect the images for repeated compositions or incorrect captions.
 - Verify `public/courses/index.json` now contains your new `courseId`.
 - Start `npm run dev` (or build with `npm run build`) and confirm the course opens cleanly in the browser!

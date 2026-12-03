@@ -9,7 +9,7 @@ export interface PromptGeneratorOptions {
   cefr: string
   toeicRange: string
   durationRangeMinutes: string
-  imageStrategy: 'per-paragraph' | 'key-moments' | 'cover-only'
+  imageStrategy: 'per-paragraph' | 'key-moments'
   generateTtsAudio: boolean
   includeBilingualSubtitles: boolean
   includeQuizzes: boolean
@@ -25,9 +25,7 @@ export function generateCoursePrompt(opts: PromptGeneratorOptions): string {
   const imageGuidance =
     opts.imageStrategy === 'per-paragraph'
       ? 'Provide a meaningful, scene-relevant illustration for every paragraph (`paragraphIndex`) plus every scene cover image.'
-      : opts.imageStrategy === 'key-moments'
-        ? 'Provide 3-5 key plot/concept illustrations per scene plus a cover image for each scene.'
-        : 'Provide a cover image for each scene and visual illustrations for TOEIC Part 1 photograph questions.'
+      : 'Use distinct backgrounds for key actions, close-ups, and changes of setting.'
 
   const audioGuidance = opts.generateTtsAudio
     ? 'Generate real TTS audio files (e.g. `audio/scene-01-seg-01.mp3`) and populate `segment.audio` and `quiz.audio`, while also filling `quiz.audioTextEn` as fallback.'
@@ -43,12 +41,14 @@ Generate a complete, valid **VocabVerse AI v1.0.0** course package in strict JSO
 - **Theme / Domain Hint**: ${opts.courseTopicHint || 'Freely design diverse, engaging real-world and imaginative scenarios'}
 - **Schema Version**: \`"1.0.0"\`
 - **Total Scenes**: ${opts.sceneCount} scenes (MUST include at least 1 TOEIC Listening & Reading mock exam scene with \`"isToeicExam": true\` and \`"type": "toeic-mock-exam"\`)
-- **Non-TOEIC Scene Creativity**: Freely invent the genres, characters, settings, and formats for the remaining ${Math.max(1, opts.sceneCount - 1)} scenes (e.g., mystery drama, sci-fi dialogue, investigative journalism, business negotiation, tech podcast, travel documentary, debate, interview, historical narrative). Set dynamic \`type\`, \`typeLabel\`, and \`typeLabelZh\` for each scene.
+- **Non-TOEIC Scene Creativity**: Freely invent the genres, characters, settings, and formats for the remaining ${Math.max(1, opts.sceneCount - 1)} scenes (e.g., mystery drama, sci-fi dialogue, investigative journalism, business negotiation, tech podcast, travel documentary, debate, interview, historical narrative, news report, workplace status update). Set dynamic \`type\`, \`typeLabel\`, and \`typeLabelZh\` for each scene.
 - **Difficulty**: \`${opts.difficultyLabel}\` (CEFR: \`${opts.cefr}\`, TOEIC Range: \`${opts.toeicRange}\`, Level: \`${opts.difficultyLevel}\` on 1-5 scale)
 - **Target Play Duration per Scene**: ${opts.durationRangeMinutes} minutes
 - **Bilingual Subtitles**: ${opts.includeBilingualSubtitles ? 'Required — every segment must include accurate natural `textEn` and `textZh`.' : 'Include `textEn` and concise `textZh` translation.'}
-- **Image Strategy**: ${imageGuidance}
+- **Image Strategy**: ${imageGuidance} Include at least 25 distinct images per scene, including one cover and at least 24 synchronized segment backgrounds. Prefer original 3840×2160 16:9 WebP, inspect fullscreen clarity, and report actual image resolution.
 - **Audio Strategy**: ${audioGuidance}
+- **Plain English**: Outside the supplied target words, prefer common words and clear phrasing. Keep each English segment to one or two sentences with matching Chinese. Explain essential technical terms simply.
+- **Story and topic**: Give each scene a concrete problem, stakes, and a turn. Where relevant, weave the learner’s current cloud computing topics into the action.
 - **Quizzes**: ${opts.includeQuizzes ? 'Include 4-8 varied quizzes per non-TOEIC scene (using multiple question types such as single-choice, multiple-choice, true-false, fill-in-blank, word-meaning-match, image-to-word, audio-to-word, reading-comprehension, listening-comprehension, en-to-zh, zh-to-en, free-sentence) AND a comprehensive multi-part TOEIC mock exam in the TOEIC scene.' : 'Include TOEIC exam items in the TOEIC scene and at least 2 quick check questions per scene.'}
 
 ## 2. Target Vocabulary (${cleanedTarget.length} words)

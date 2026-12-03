@@ -14,7 +14,7 @@ const t = computed(() => settingsStore.t)
 const isZh = computed(() => settingsStore.settings.locale === 'zh')
 
 const courseId = ref('course-toeic-batch-01')
-const courseTopicHint = ref('Global business innovation, urban technology, journalism, and daily workplace dilemmas')
+const courseTopicHint = ref('Cloud computing in everyday settings, including news reports, workplace updates, and fictional stories')
 const rawWordsInput = ref(
   'negotiate\ncollaborate\nstreamline\nallocate\nbenchmark\nresilient\nscrutinize\nincentive\nmitigate\nconsensus'
 )
@@ -24,7 +24,7 @@ const cefr = ref('C1')
 const toeicRange = ref('800-900')
 const difficultyLevel = ref(4)
 const durationRangeMinutes = ref('5-10')
-const imageStrategy = ref<'per-paragraph' | 'key-moments' | 'cover-only'>('per-paragraph')
+const imageStrategy = ref<'per-paragraph' | 'key-moments'>('per-paragraph')
 const generateTtsAudio = ref(false)
 const includeBilingualSubtitles = ref(true)
 const includeQuizzes = ref(true)
@@ -198,7 +198,6 @@ function downloadPrompt() {
           >
             <option value="per-paragraph">{{ isZh ? '每段配图 + 场景封面（最丰富视觉记忆）' : 'Per-paragraph + scene covers' }}</option>
             <option value="key-moments">{{ isZh ? '每场景 3-5 张关键情节图 + 封面' : '3-5 key moments per scene + covers' }}</option>
-            <option value="cover-only">{{ isZh ? '仅场景封面 + TOEIC 图片题配图' : 'Scene covers + TOEIC photograph items' }}</option>
           </select>
         </label>
 

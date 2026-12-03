@@ -11,11 +11,11 @@
   "targetWordCount": 50,
   "duplicatedWords": [],
   "sceneCount": 7,
-  "englishPlaybackSeconds": 2200,
-  "spokenEnglishWordCount": 4469,
+  "englishPlaybackSeconds": 2682,
+  "spokenEnglishWordCount": 5610,
   "quizQuestionAndOptionWordCount": 1203,
-  "imageCount": 112,
-  "audioFileCount": 234,
+  "imageCount": 175,
+  "audioFileCount": 354,
   "quizCount": 45,
   "toeicQuestionCount": 15,
   "toeicParts": [
@@ -24,7 +24,7 @@
     5,
     7
   ],
-  "imageMethod": "Codex built-in ImageGen. Original covers and illustrations plus separately composed photographic close-ups for each scene, exported as 16:9 WebP.",
+  "imageMethod": "Codex ImageGen. Original illustrations and detail shots plus 63 distinct cloud-story photographic frames, delivered as 16:9 WebP.",
   "imagePrompts": {
     "museum": {
       "cover": "Wide 16:9 editorial educational illustration, realistic soft painted textures, coherent navy and amber accents, no text or lettering. museum conservator in green apron inspecting a wooden stool in a flooded archive; close-ups of ceramic mould and restored stool. Clear objects and cinematic lighting.",
@@ -672,8 +672,8 @@
       "titleZh": "水线下的木凳",
       "type": "museum-mystery",
       "typeLabelZh": "博物馆悬疑",
-      "estimatedPlaybackSeconds": 317,
-      "spokenEnglishWordCount": 660,
+      "estimatedPlaybackSeconds": 391,
+      "spokenEnglishWordCount": 836,
       "quizQuestionAndOptionWordCount": 101,
       "quizCount": 5,
       "bodyCoverage": 50,
@@ -686,17 +686,20 @@
       "totalTargetWords": 50,
       "coverageRate": 1,
       "missing": [],
-      "imageCount": 16,
-      "detailPhotoCount": 12
+      "imageCount": 25,
+      "detailPhotoCount": 12,
+      "segmentCount": 53,
+      "maxEnglishSentencesPerSegment": 2,
+      "cloudPhotoCount": 9
     },
     {
       "id": "marsh",
-      "title": "After the First Frost",
-      "titleZh": "初霜之后",
-      "type": "field-documentary",
-      "typeLabelZh": "野外纪录片",
-      "estimatedPlaybackSeconds": 318,
-      "spokenEnglishWordCount": 660,
+      "title": "Marsh Report: After the First Frost",
+      "titleZh": "沼泽新闻：初霜之后",
+      "type": "field-news-report",
+      "typeLabelZh": "野外新闻报道",
+      "estimatedPlaybackSeconds": 402,
+      "spokenEnglishWordCount": 838,
       "quizQuestionAndOptionWordCount": 116,
       "quizCount": 5,
       "bodyCoverage": 50,
@@ -709,8 +712,11 @@
       "totalTargetWords": 50,
       "coverageRate": 1,
       "missing": [],
-      "imageCount": 16,
-      "detailPhotoCount": 12
+      "imageCount": 25,
+      "detailPhotoCount": 12,
+      "segmentCount": 51,
+      "maxEnglishSentencesPerSegment": 2,
+      "cloudPhotoCount": 9
     },
     {
       "id": "theatre",
@@ -718,8 +724,8 @@
       "titleZh": "皇帝消失的甜点",
       "type": "backstage-comedy",
       "typeLabelZh": "后台喜剧",
-      "estimatedPlaybackSeconds": 310,
-      "spokenEnglishWordCount": 612,
+      "estimatedPlaybackSeconds": 372,
+      "spokenEnglishWordCount": 782,
       "quizQuestionAndOptionWordCount": 128,
       "quizCount": 5,
       "bodyCoverage": 50,
@@ -732,8 +738,11 @@
       "totalTargetWords": 50,
       "coverageRate": 1,
       "missing": [],
-      "imageCount": 16,
-      "detailPhotoCount": 12
+      "imageCount": 25,
+      "detailPhotoCount": 12,
+      "segmentCount": 48,
+      "maxEnglishSentencesPerSegment": 2,
+      "cloudPhotoCount": 9
     },
     {
       "id": "space",
@@ -741,8 +750,8 @@
       "titleZh": "种子钟",
       "type": "orbital-dispatch",
       "typeLabelZh": "科幻通讯",
-      "estimatedPlaybackSeconds": 304,
-      "spokenEnglishWordCount": 608,
+      "estimatedPlaybackSeconds": 366,
+      "spokenEnglishWordCount": 756,
       "quizQuestionAndOptionWordCount": 121,
       "quizCount": 5,
       "bodyCoverage": 50,
@@ -755,8 +764,11 @@
       "totalTargetWords": 50,
       "coverageRate": 1,
       "missing": [],
-      "imageCount": 16,
-      "detailPhotoCount": 12
+      "imageCount": 25,
+      "detailPhotoCount": 12,
+      "segmentCount": 44,
+      "maxEnglishSentencesPerSegment": 2,
+      "cloudPhotoCount": 9
     },
     {
       "id": "hearing",
@@ -764,8 +776,8 @@
       "titleZh": "谁为积水买单？",
       "type": "public-hearing",
       "typeLabelZh": "公共听证会",
-      "estimatedPlaybackSeconds": 305,
-      "spokenEnglishWordCount": 614,
+      "estimatedPlaybackSeconds": 366,
+      "spokenEnglishWordCount": 768,
       "quizQuestionAndOptionWordCount": 125,
       "quizCount": 5,
       "bodyCoverage": 50,
@@ -778,17 +790,20 @@
       "totalTargetWords": 50,
       "coverageRate": 1,
       "missing": [],
-      "imageCount": 16,
-      "detailPhotoCount": 12
+      "imageCount": 25,
+      "detailPhotoCount": 12,
+      "segmentCount": 44,
+      "maxEnglishSentencesPerSegment": 2,
+      "cloudPhotoCount": 9
     },
     {
       "id": "bakery",
-      "title": "The Mill That Opened at Noon",
-      "titleZh": "正午开门的磨坊",
-      "type": "culinary-oral-history",
-      "typeLabelZh": "饮食口述史",
-      "estimatedPlaybackSeconds": 309,
-      "spokenEnglishWordCount": 640,
+      "title": "The Mill at Noon: A Work Update",
+      "titleZh": "正午开门的磨坊：工作汇报",
+      "type": "work-status-report",
+      "typeLabelZh": "工作汇报",
+      "estimatedPlaybackSeconds": 378,
+      "spokenEnglishWordCount": 802,
       "quizQuestionAndOptionWordCount": 138,
       "quizCount": 5,
       "bodyCoverage": 50,
@@ -801,8 +816,11 @@
       "totalTargetWords": 50,
       "coverageRate": 1,
       "missing": [],
-      "imageCount": 16,
-      "detailPhotoCount": 12
+      "imageCount": 25,
+      "detailPhotoCount": 12,
+      "segmentCount": 48,
+      "maxEnglishSentencesPerSegment": 2,
+      "cloudPhotoCount": 9
     },
     {
       "id": "exam",
@@ -810,8 +828,8 @@
       "titleZh": "北岸园区开放日",
       "type": "toeic-mock-exam",
       "typeLabelZh": "TOEIC 听力与阅读",
-      "estimatedPlaybackSeconds": 337,
-      "spokenEnglishWordCount": 675,
+      "estimatedPlaybackSeconds": 407,
+      "spokenEnglishWordCount": 828,
       "quizQuestionAndOptionWordCount": 474,
       "quizCount": 15,
       "bodyCoverage": 50,
@@ -824,8 +842,11 @@
       "totalTargetWords": 50,
       "coverageRate": 1,
       "missing": [],
-      "imageCount": 16,
-      "detailPhotoCount": 12
+      "imageCount": 25,
+      "detailPhotoCount": 12,
+      "segmentCount": 57,
+      "maxEnglishSentencesPerSegment": 2,
+      "cloudPhotoCount": 9
     }
   ],
   "validation": {
@@ -855,7 +876,7 @@
     },
     "fullMp3Decoding": {
       "result": "PASS",
-      "files": 234,
+      "files": 354,
       "tool": "FFmpeg -xerror"
     },
     "contentReview": {
@@ -867,15 +888,28 @@
       "uniqueWebpAssets": 112,
       "result": "PASS",
       "browserChecks": "All 84 new player images decoded and displayed at their corresponding test segment in Chromium."
+    },
+    "revision3": {
+      "schema": "PASS",
+      "imagesPerScene": 25,
+      "uniqueImageFiles": 175,
+      "maxEnglishSentencesPerSegment": 2,
+      "computedBodyCoverage": "350/350",
+      "imageAssetReview": "Reviewed the contact-sheet crops and verified distinct image file hashes.",
+      "newImageNativeResolution": {
+        "width": 544,
+        "height": 306
+      },
+      "browserChecks": "All seven revised scene routes and sample synced images, coverage matrix, rewritten subtitle, and rebuilt TOEIC group audio checked in Chromium."
     }
   },
   "limitations": [
     "Both installed voices use US English. British and Australian voices were not available in the Windows speech engine used.",
-    "Some subtitle units contain a short paragraph to preserve bilingual alignment.",
     "TOEIC 800–900 is an editorial difficulty target; no official score conversion or psychometric calibration.",
-    "Browser tests sampled playback and quiz flows; they did not listen through every audio clip."
+    "Browser tests sampled playback and quiz flows; they did not listen through every audio clip.",
+    "The native resolution of the photographic crops is below 4K. They were exported without upscaling. Fullscreen sharpness on a 32-inch 4K display is not guaranteed."
   ],
-  "englishWordCountIncludingQuizStemsAndOptions": 5672,
+  "englishWordCountIncludingQuizStemsAndOptions": 6813,
   "detailPhotoPrompts": {
     "museum": "One full-bleed contact sheet intended to be cut on a precise 3-column by 4-row grid, with 12 distinctly different PHOTO frames. Overall landscape, preferably 4:3. Exact grid geometry: vertical boundaries x=33.33%, x=66.67%, horizontal boundaries y=25%, y=50%, y=75%. No borders, no gutters, no captions, no number labels or text overlays. Every cell must show its own independent image, each with a clear centered subject, no object crossing boundaries. No duplicate imagery. For an illustrated advanced English course on museum, use realistic editorial photography, authentic textures, coherent slightly warm neutral color grade and crisp focal detail. Prefer tight close-ups, use natural perspective. TOP ROW left to right: Water droplets beading along a soaked archive shelf / Frost-split copper pipe dripping into a drain surrounded by wet paper labels / Fine white conservation tissue tightly wrapped around a stool foot. SECOND ROW left to right: Old mop leaning beside an overflowing collection barrel in a museum corridor / Antique infant feeding chair with a small wooden tray / Underside of a pale ash stool with a straight groove catching a loose bolt. THIRD ROW left to right: Coarse halftone printing in an old municipal catalogue open at a tool illustration / Crumbly brown wood fibres exposed on the decaying corner of a shelf / Hand-cranked mill with powdered ochre beside a bag of hide glue. BOTTOM ROW left to right: Antique wetland survey showing rice paddy grid next to reed beds / Hand-sewn square pocket on a faded green conservator's apron / New archival label and a printed object photograph sliding into a file sleeve.",
     "marsh": "One full-bleed contact sheet intended to be cut on a precise 3-column by 4-row grid, with 12 distinctly different PHOTO frames. Overall landscape, preferably 4:3. Exact grid geometry: vertical boundaries x=33.33%, x=66.67%, horizontal boundaries y=25%, y=50%, y=75%. No borders, no gutters, no captions, no number labels or text overlays. Every cell must show its own independent image, each with a clear centered subject, no object crossing boundaries. No duplicate imagery. For an illustrated advanced English course on marsh, use realistic editorial photography, authentic textures, coherent slightly warm neutral color grade and crisp focal detail. Prefer tight close-ups, use natural perspective. TOP ROW left to right: Extreme close-up of ice crystals on individual grass blades / Still floodwater reflecting dawn in a terraced rice paddy / Fine mud rims around fresh shorebird holes beside a ruler. SECOND ROW left to right: Corner of a square sampling frame on moist wetland soil / Open paper map, compact folding stool and short spade beside field gate / Weathered survey scale showing old yard divisions, laid on an outdoor worktable. THIRD ROW left to right: Weathered pumping-shed cornerstone above a concrete drainage channel / Close detail of the handwheel on a steel drainage sluice gate / Duck beside a crinkled food wrapper at the maintenance hut. BOTTOM ROW left to right: Hikers from behind, with a buckled infant-carrier strap in foreground / Identical seedling pots partially immersed in a shallow controlled flooding tray / Loose crushed rice husks beside a jar of glue and field marker.",
@@ -885,5 +919,16 @@
     "bakery": "One full-bleed contact sheet intended to be cut on a precise 3-column by 4-row grid, with 12 distinctly different PHOTO frames. Overall landscape, preferably 4:3. Exact grid geometry: vertical boundaries x=33.33%, x=66.67%, horizontal boundaries y=25%, y=50%, y=75%. No borders, no gutters, no captions, no number labels or text overlays. Every cell must show its own independent image, each with a clear centered subject, no object crossing boundaries. No duplicate imagery. For an illustrated advanced English course on bakery, use realistic editorial photography, authentic textures, coherent slightly warm neutral color grade and crisp focal detail. Prefer tight close-ups, use natural perspective. TOP ROW left to right: Fresh flour trickling from the lip of an old stone grain mill / Fingers rubbing flour over a low wooden stool beside the mill door / Fine ridge and worn grain on the wooden seat of a miller's stool. SECOND ROW left to right: Stack of inherited grain receipts tied with faded twine / Rotten ash wood fragment broken away from an old loading door / Loose bolt beside the darkened opening in a damaged doorframe. THIRD ROW left to right: Close view of a hand trimming the dark felt strip beneath a door / Flour sacks lifted onto a rack above damp stone and a patch of mould / Old climbing harness hung next to a grain silo ladder. BOTTOM ROW left to right: A loaf with a charred crust and unset centre cut open beside the old oven / Needle stitching a small cloth label into an apricot baker’s apron / A rice grain with the first pale sprout emerging.",
     "exam": "One full-bleed contact sheet intended to be cut on a precise 3-column by 4-row grid, with 12 distinctly different PHOTO frames. Overall landscape, preferably 4:3. Exact grid geometry: vertical boundaries x=33.33%, x=66.67%, horizontal boundaries y=25%, y=50%, y=75%. No borders, no gutters, no captions, no number labels or text overlays. Every cell must show its own independent image, each with a clear centered subject, no object crossing boundaries. No duplicate imagery. For an illustrated advanced English course on exam, use realistic editorial photography, authentic textures, coherent slightly warm neutral color grade and crisp focal detail. Prefer tight close-ups, use natural perspective. TOP ROW left to right: Repair cart tray with a flat spade, axe, and wrapped spare blade / Loose cart bolt seen near a wheel, with icy pavement behind it / Safety harness hanging inside a blue equipment cabinet. SECOND ROW left to right: Dry vacuum filter covered in pale workshop dust / Single drop of water falling into a catch barrel near the north door / Ceramic mould packed beside a pale ashwood bench corner. THIRD ROW left to right: Moisture meter pressed against a decaying wooden crate seam / Raised walkway footings keeping visitors above marsh reeds / Locked gate with chain partly hidden in dense reeds. BOTTOM ROW left to right: Trifle served in glass with clear custard and sponge layers / Old hand mill on display with whole and ground grain alongside / Discarded paper food wrapper showing a bird's ragged peck marks."
   },
-  "imageRevisionAt": "2026-12-02T22:20:45.979Z"
+  "imageRevisionAt": "2026-12-02T22:20:45.979Z",
+  "revision": 3,
+  "revisionAt": "2026-12-03T06:03:49.886Z",
+  "cloudStoryImagePrompts": {
+    "museum": "Create one contact sheet of 9 DIFFERENT realistic educational photography shots, exactly three equal-width columns and three equal-height rows, no gaps, borders, lettering, logos, or captions. Overall wide 16:9, highest resolution available. Independent compositions with strong central subjects and visible textures. Context: museum. Left to right, top to bottom: An unplugged floor vacuum with its plug resting safely on a dry shelf / A folded rainwater label beside a dry scan bed / An archive screen showing two similar object cards, no legible words / A hand scanning a workshop serial number with a phone / A laptop offline in a wet stone archive / A reconciled image pair of two marked museum objects on an archive workstation / A bar-coded storage box / Archivist attaching a fresh label to an intact crate / Photograph of the stool underside beside a small archive cloud terminal.",
+    "marsh": "Create one contact sheet of 9 DIFFERENT realistic educational photography shots, exactly three equal-width columns and three equal-height rows, no gaps, borders, lettering, logos, or captions. Overall wide 16:9, highest resolution available. Independent compositions with strong central subjects and visible textures. Context: marsh. Left to right, top to bottom: A compact wildlife camera mounted on a post by reeds / A memory card with droplets on an outdoor field table / Two marked sampling plots beside a rice paddy / A paper notebook used to log sightings / A field worker checking an offline log on a tablet / Nighttime wetland monitoring station with a battery light / A laptop showing two plain bird-count plots / A simple field antenna pointing uphill / Gloved hands packing a camera card in a waterproof case.",
+    "theatre": "Create one contact sheet of 9 DIFFERENT realistic educational photography shots, exactly three equal-width columns and three equal-height rows, no gaps, borders, lettering, logos, or captions. Overall wide 16:9, highest resolution available. Independent compositions with strong central subjects and visible textures. Context: theatre. Left to right, top to bottom: A backup laptop beside a theatre cue board / A single labeled-looking cue switch, no legible text / A phone with an offline cue list beside dark curtains / A projector cable running to a backstage computer / A backstage file access terminal with a lock icon / A prop cue printed on a paper strip at the stage door / A backstage worker testing a lamp without raising the curtain / A spare power cord coiled neatly near a sound desk / A stage manager and assistant checking the same cue on two devices.",
+    "space": "Create one contact sheet of 9 DIFFERENT realistic educational photography shots, exactly three equal-width columns and three equal-height rows, no gaps, borders, lettering, logos, or captions. Overall wide 16:9, highest resolution available. Independent compositions with strong central subjects and visible textures. Context: space. Left to right, top to bottom: An orbiting habitat mission time display / A compact mirrored archive rack in an orbital habitat / A seed tray preserved inside a backup locker / An isolated storage bay with two disconnected data cables / Two antenna dishes across an orbital dome / An astronaut comparing two mission file timestamps / A handheld terminal reconnecting to Earth / Two parallel status lines on a station monitor / A green restored-data indicator near an astronaut's glove.",
+    "hearing": "Create one contact sheet of 9 DIFFERENT realistic educational photography shots, exactly three equal-width columns and three equal-height rows, no gaps, borders, lettering, logos, or captions. Overall wide 16:9, highest resolution available. Independent compositions with strong central subjects and visible textures. Context: hearing. Left to right, top to bottom: A tablet showing a paper drainage map scanned into an archive / Residents sharing a public web map on a laptop / A locked folder icon on a clerk's workstation / Creek gauge transmitting water level readings / A local copy of drainage drawings inside a field case / An office computer beside an older paper survey / A line chart of river level on a municipal dashboard / An engineer printing a plain notice near wetland models / A resident comparing the printed plan with a public tablet display.",
+    "bakery": "Create one contact sheet of 9 DIFFERENT realistic educational photography shots, exactly three equal-width columns and three equal-height rows, no gaps, borders, lettering, logos, or captions. Overall wide 16:9, highest resolution available. Independent compositions with strong central subjects and visible textures. Context: bakery. Left to right, top to bottom: A low-cost point-of-sale tablet beside a loaf / A paper ticket clipped near the oven / A recipe notebook beside a digital backup copy / A bakery worker checking stock on a small tablet / A label printer with a short ingredient strip / Two workers checking the same order at the side door / A handwritten order slip on a flour-dusted workbench / Baker reconnecting a small router by the shelf / An order history beside a bread basket.",
+    "exam": "Create one contact sheet of 9 DIFFERENT realistic educational photography shots, exactly three equal-width columns and three equal-height rows, no gaps, borders, lettering, logos, or captions. Overall wide 16:9, highest resolution available. Independent compositions with strong central subjects and visible textures. Context: exam. Left to right, top to bottom: Repair staff checking a shared task list at a depot / Equipment barcode on a cart tray / A boxed archive object on a scanning desk / Two visitor centre staff comparing a printed map and tablet / A local copy of a visit rota in a classroom / A gate monitor near wetland reeds / A clinic briefing room with an unobtrusive presentation screen / A plain printer copying a notice / A file archive with two backup-drive indicators."
+  }
 }
