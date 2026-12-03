@@ -45,7 +45,7 @@ Generate a complete, valid **VocabVerse AI v1.0.0** course package in strict JSO
 - **Difficulty**: \`${opts.difficultyLabel}\` (CEFR: \`${opts.cefr}\`, TOEIC Range: \`${opts.toeicRange}\`, Level: \`${opts.difficultyLevel}\` on 1-5 scale)
 - **Target Play Duration per Scene**: ${opts.durationRangeMinutes} minutes
 - **Bilingual Subtitles**: ${opts.includeBilingualSubtitles ? 'Required — every segment must include accurate natural `textEn` and `textZh`.' : 'Include `textEn` and concise `textZh` translation.'}
-- **Image Strategy**: ${imageGuidance} Include at least 25 distinct images per scene, including one cover and at least 24 synchronized segment backgrounds. Prefer original 3840×2160 16:9 WebP, inspect fullscreen clarity, and report actual image resolution.
+- **Image Strategy**: ${imageGuidance} Include at least 25 distinct images per scene, including one cover and at least 24 synchronized segment backgrounds. Assign a relevant image to every segment with more than one English word. One-word replies may omit it. Consecutive lines on the same subject may share a frame, counted only once. Prefer original 3840×2160 16:9 WebP, inspect fullscreen clarity, and report actual image resolution.
 - **Audio Strategy**: ${audioGuidance}
 - **Plain English**: Outside the supplied target words, prefer common words and clear phrasing. Keep each English segment to one or two sentences with matching Chinese. Explain essential technical terms simply.
 - **Story and topic**: Give each scene a concrete problem, stakes, and a turn. Where relevant, weave the learner’s current cloud computing topics into the action.

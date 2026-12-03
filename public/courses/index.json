@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:07:58.303Z",
+  "generatedAt": "2026-12-03T07:55:43.492Z",
   "schemaVersion": "1.0.0",
   "courses": [
     {
@@ -16,7 +16,7 @@
         "toeicRange": "800-900",
         "level": 4
       },
-      "updatedAt": "2026-12-03T06:03:49.886Z"
+      "updatedAt": "2026-12-03T07:55:42.527Z"
     },
     {
       "courseId": "demo-course",

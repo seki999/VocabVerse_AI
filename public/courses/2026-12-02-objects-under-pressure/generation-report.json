@@ -901,6 +901,50 @@
         "height": 306
       },
       "browserChecks": "All seven revised scene routes and sample synced images, coverage matrix, rewritten subtitle, and rebuilt TOEIC group audio checked in Chromium."
+    },
+    "segmentImages": {
+      "museum": {
+        "eligible": 53,
+        "covered": 53,
+        "addedReferences": 29,
+        "uniqueFiles": 25
+      },
+      "marsh": {
+        "eligible": 51,
+        "covered": 51,
+        "addedReferences": 27,
+        "uniqueFiles": 25
+      },
+      "theatre": {
+        "eligible": 47,
+        "covered": 47,
+        "addedReferences": 24,
+        "uniqueFiles": 25
+      },
+      "space": {
+        "eligible": 44,
+        "covered": 44,
+        "addedReferences": 20,
+        "uniqueFiles": 25
+      },
+      "hearing": {
+        "eligible": 44,
+        "covered": 44,
+        "addedReferences": 20,
+        "uniqueFiles": 25
+      },
+      "bakery": {
+        "eligible": 48,
+        "covered": 48,
+        "addedReferences": 24,
+        "uniqueFiles": 25
+      },
+      "exam": {
+        "eligible": 57,
+        "covered": 57,
+        "addedReferences": 33,
+        "uniqueFiles": 25
+      }
     }
   },
   "limitations": [
@@ -920,8 +964,8 @@
     "exam": "One full-bleed contact sheet intended to be cut on a precise 3-column by 4-row grid, with 12 distinctly different PHOTO frames. Overall landscape, preferably 4:3. Exact grid geometry: vertical boundaries x=33.33%, x=66.67%, horizontal boundaries y=25%, y=50%, y=75%. No borders, no gutters, no captions, no number labels or text overlays. Every cell must show its own independent image, each with a clear centered subject, no object crossing boundaries. No duplicate imagery. For an illustrated advanced English course on exam, use realistic editorial photography, authentic textures, coherent slightly warm neutral color grade and crisp focal detail. Prefer tight close-ups, use natural perspective. TOP ROW left to right: Repair cart tray with a flat spade, axe, and wrapped spare blade / Loose cart bolt seen near a wheel, with icy pavement behind it / Safety harness hanging inside a blue equipment cabinet. SECOND ROW left to right: Dry vacuum filter covered in pale workshop dust / Single drop of water falling into a catch barrel near the north door / Ceramic mould packed beside a pale ashwood bench corner. THIRD ROW left to right: Moisture meter pressed against a decaying wooden crate seam / Raised walkway footings keeping visitors above marsh reeds / Locked gate with chain partly hidden in dense reeds. BOTTOM ROW left to right: Trifle served in glass with clear custard and sponge layers / Old hand mill on display with whole and ground grain alongside / Discarded paper food wrapper showing a bird's ragged peck marks."
   },
   "imageRevisionAt": "2026-12-02T22:20:45.979Z",
-  "revision": 3,
-  "revisionAt": "2026-12-03T06:03:49.886Z",
+  "revision": 4,
+  "revisionAt": "2026-12-03T07:55:42.527Z",
   "cloudStoryImagePrompts": {
     "museum": "Create one contact sheet of 9 DIFFERENT realistic educational photography shots, exactly three equal-width columns and three equal-height rows, no gaps, borders, lettering, logos, or captions. Overall wide 16:9, highest resolution available. Independent compositions with strong central subjects and visible textures. Context: museum. Left to right, top to bottom: An unplugged floor vacuum with its plug resting safely on a dry shelf / A folded rainwater label beside a dry scan bed / An archive screen showing two similar object cards, no legible words / A hand scanning a workshop serial number with a phone / A laptop offline in a wet stone archive / A reconciled image pair of two marked museum objects on an archive workstation / A bar-coded storage box / Archivist attaching a fresh label to an intact crate / Photograph of the stool underside beside a small archive cloud terminal.",
     "marsh": "Create one contact sheet of 9 DIFFERENT realistic educational photography shots, exactly three equal-width columns and three equal-height rows, no gaps, borders, lettering, logos, or captions. Overall wide 16:9, highest resolution available. Independent compositions with strong central subjects and visible textures. Context: marsh. Left to right, top to bottom: A compact wildlife camera mounted on a post by reeds / A memory card with droplets on an outdoor field table / Two marked sampling plots beside a rice paddy / A paper notebook used to log sightings / A field worker checking an offline log on a tablet / Nighttime wetland monitoring station with a battery light / A laptop showing two plain bird-count plots / A simple field antenna pointing uphill / Gloved hands packing a camera card in a waterproof case.",
@@ -930,5 +974,6 @@
     "hearing": "Create one contact sheet of 9 DIFFERENT realistic educational photography shots, exactly three equal-width columns and three equal-height rows, no gaps, borders, lettering, logos, or captions. Overall wide 16:9, highest resolution available. Independent compositions with strong central subjects and visible textures. Context: hearing. Left to right, top to bottom: A tablet showing a paper drainage map scanned into an archive / Residents sharing a public web map on a laptop / A locked folder icon on a clerk's workstation / Creek gauge transmitting water level readings / A local copy of drainage drawings inside a field case / An office computer beside an older paper survey / A line chart of river level on a municipal dashboard / An engineer printing a plain notice near wetland models / A resident comparing the printed plan with a public tablet display.",
     "bakery": "Create one contact sheet of 9 DIFFERENT realistic educational photography shots, exactly three equal-width columns and three equal-height rows, no gaps, borders, lettering, logos, or captions. Overall wide 16:9, highest resolution available. Independent compositions with strong central subjects and visible textures. Context: bakery. Left to right, top to bottom: A low-cost point-of-sale tablet beside a loaf / A paper ticket clipped near the oven / A recipe notebook beside a digital backup copy / A bakery worker checking stock on a small tablet / A label printer with a short ingredient strip / Two workers checking the same order at the side door / A handwritten order slip on a flour-dusted workbench / Baker reconnecting a small router by the shelf / An order history beside a bread basket.",
     "exam": "Create one contact sheet of 9 DIFFERENT realistic educational photography shots, exactly three equal-width columns and three equal-height rows, no gaps, borders, lettering, logos, or captions. Overall wide 16:9, highest resolution available. Independent compositions with strong central subjects and visible textures. Context: exam. Left to right, top to bottom: Repair staff checking a shared task list at a depot / Equipment barcode on a cart tray / A boxed archive object on a scanning desk / Two visitor centre staff comparing a printed map and tablet / A local copy of a visit rota in a classroom / A gate monitor near wetland reeds / A clinic briefing room with an unobtrusive presentation screen / A plain printer copying a notice / A file archive with two backup-drive indicators."
-  }
+  },
+  "imageReuse": "Existing scene artwork was assigned to additional subtitle segments using image subject, paragraph context and selected manual mappings. The total distinct files is unchanged."
 }

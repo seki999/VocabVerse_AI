@@ -52,7 +52,7 @@ For each target word:
 - **Rule 3 (Multi-Speaker Diversity)**: Define 2–4 speakers per scene with distinct `accent` (`en-US`, `en-GB`, `en-AU`) and `gender` (`male`, `female`) so Web Speech API renders lively multi-voice dialogues even without bundled audio.
 - **Rule 4 (Paragraphs & Visual Sync)**:
   - Group segments cleanly using `paragraphIndex` (`0, 1, 2, ...`).
-  - Supply at least 25 distinct images per scene, including one `scene.coverImage` and at least 24 `segments[].image` assets. This also applies to the TOEIC scene. Attach each background to the segment where its subject is taught. Use additional segments in a paragraph when needed.
+  - Supply at least 25 distinct images per scene, including one `scene.coverImage` and at least 24 `segments[].image` assets. This also applies to the TOEIC scene. Assign a relevant image to every subtitle segment containing more than one English word. A one-word reply may skip the image. Consecutive lines about the same subject may share a frame; count that file only once. Use additional segments in a paragraph when needed.
   - Target ~5–10 minutes of natural spoken dialogue/narration per scene (typically 35–65 short segments per full 50-word scene).
 
 ### Language and storytelling

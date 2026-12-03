@@ -993,19 +993,29 @@ onUnmounted(() => {
               <span class="text-slate-400">#{{ idx + 1 }}</span>
             </div>
 
-            <p v-if="showEnSub" class="text-sm text-slate-900 dark:text-slate-100 leading-relaxed">
-              <WordHighlighter
-                :text="seg.textEn"
-                :target-words="course.targetWords"
-                @select-word="handleSelectWord"
+            <div class="flex items-start gap-3">
+              <MediaImage
+                v-if="seg.image"
+                :asset="seg.image"
+                :course-record="record"
+                aspect-class="aspect-video w-20 sm:w-24 shrink-0 rounded-lg"
               />
-            </p>
-            <p v-if="showZhSub" class="text-xs text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">
-              {{ seg.textZh }}
-            </p>
-            <p v-if="!showEnSub && !showZhSub" class="text-xs italic text-slate-400">
-              {{ isZh ? '点击播放此句' : 'Click to play line' }}
-            </p>
+              <div class="min-w-0 flex-1">
+                <p v-if="showEnSub" class="text-sm text-slate-900 dark:text-slate-100 leading-relaxed">
+                  <WordHighlighter
+                    :text="seg.textEn"
+                    :target-words="course.targetWords"
+                    @select-word="handleSelectWord"
+                  />
+                </p>
+                <p v-if="showZhSub" class="text-xs text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">
+                  {{ seg.textZh }}
+                </p>
+                <p v-if="!showEnSub && !showZhSub" class="text-xs italic text-slate-400">
+                  {{ isZh ? '点击播放此句' : 'Click to play line' }}
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </aside>
