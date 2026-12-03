@@ -648,7 +648,7 @@ onUnmounted(() => {
               :placeholder-title="scene.title"
               :aspect-class="showTranscript
                 ? 'aspect-[16/9] rounded-none border-0'
-                : 'aspect-[16/9] max-h-[70dvh] rounded-none border-0 [&_img]:object-contain'"
+                : 'aspect-[16/9] w-full max-h-[70dvh] rounded-none border-0'"
               zoomable
               @zoom="lightbox = { open: true, src: $event.src, alt: $event.alt, caption: $event.caption }"
             />
