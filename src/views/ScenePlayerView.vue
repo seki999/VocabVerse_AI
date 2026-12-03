@@ -118,6 +118,23 @@ const currentVisualAsset = computed<ImageAsset | null>(() => {
   return scene.value.coverImage || course.value?.coverImage || null
 })
 
+const estimatedPlaybackSeconds = computed(() => {
+  const speakerRates = new Map(scene.value?.speakers.map((speaker) => [speaker.id, speaker.rate ?? 1]))
+  return Math.round(segments.value.reduce((total, segment) => {
+    const speakerRate = segment.speakerId ? speakerRates.get(segment.speakerId) ?? 1 : 1
+    const rate = Math.min(2, Math.max(0.5, playbackRate.value * speakerRate))
+    const audioDuration = typeof segment.audio === 'object' ? segment.audio?.durationSeconds : undefined
+    const englishSeconds = audioDuration && audioDuration > 0 ? audioDuration : segment.durationSeconds
+    // Browser speech does not report a duration before playback.
+    const hanCount = segment.textZh?.match(/\p{Script=Han}/gu)?.length ?? 0
+    const otherWords = segment.textZh?.match(/[A-Za-z0-9]+(?:['’-][A-Za-z0-9]+)*/g)?.length ?? 0
+    const chineseSeconds = hanCount * 60 / 240 + otherWords * 60 / 150
+    const seconds = (audioLangMode.value === 'zh-only' ? 0 : englishSeconds)
+      + (audioLangMode.value === 'en-only' ? 0 : chineseSeconds)
+    return total + seconds / rate
+  }, 0))
+})
+
 const progressPercent = computed(() => {
   if (!segments.value.length) return 0
   return Math.round(((currentIndex.value + 1) / segments.value.length) * 100)
@@ -735,7 +752,7 @@ onUnmounted(() => {
                   · P{{ getParagraphOf(currentIndex) + 1 }}
                 </span>
                 <span class="flex items-center gap-3 tabular-nums">
-                  <span>{{ isZh ? '预计播放时长（英文 1×）' : 'Estimated duration (English, 1×)' }} {{ formatClock(scene.estimatedDurationSeconds) }}</span>
+                  <span>{{ isZh ? '预计播放时长' : 'Estimated duration' }} {{ formatClock(estimatedPlaybackSeconds) }}</span>
                   <span>{{ progressPercent }}%</span>
                 </span>
               </div>
