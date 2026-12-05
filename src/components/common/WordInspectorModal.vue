@@ -113,25 +113,25 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
       @click.self="emit('close')"
     >
       <div
-        class="w-full max-w-3xl max-h-full overscroll-contain overflow-y-auto rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl p-6 flex flex-col gap-5"
+        class="w-full max-w-6xl max-h-full overscroll-contain overflow-y-auto rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl p-4 sm:p-8 flex flex-col gap-6"
       >
         <!-- Header -->
         <div class="flex items-start justify-between gap-3">
           <div>
             <div class="flex items-center gap-2.5 flex-wrap">
-              <h2 class="text-2xl font-bold text-slate-900 dark:text-white">{{ word.lemma }}</h2>
-              <span class="text-sm font-mono text-indigo-600 dark:text-indigo-400">
+              <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white">{{ word.lemma }}</h2>
+              <span class="text-base sm:text-xl font-mono text-indigo-600 dark:text-indigo-400">
                 {{ word.phonetic }}
               </span>
               <span
-                class="px-2 py-0.5 text-xs font-semibold rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300"
+                class="px-2 py-0.5 text-sm sm:text-base font-semibold rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300"
               >
                 {{ word.partOfSpeech }}
               </span>
             </div>
             <div
               v-if="surfaceForm && surfaceForm.toLowerCase() !== word.lemma.toLowerCase()"
-              class="mt-1 text-xs text-slate-500 dark:text-slate-400"
+              class="mt-1 text-sm sm:text-base text-slate-500 dark:text-slate-400"
             >
               {{ t.wordModal.currentForm }}:
               <span class="font-semibold text-amber-600 dark:text-amber-400">{{ surfaceForm }}</span>
@@ -152,7 +152,7 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
         <div class="flex items-center gap-2.5 flex-wrap">
           <button
             type="button"
-            class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium transition-colors"
+            class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-base sm:text-lg font-medium transition-colors"
             @click="pronounce"
           >
             <Volume2 class="w-4 h-4" />
@@ -161,7 +161,7 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
 
           <button
             type="button"
-            class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border text-sm font-medium transition-colors"
+            class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border text-base sm:text-lg font-medium transition-colors"
             :class="
               vocabRecord?.inReviewQueue
                 ? 'border-emerald-500/40 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
@@ -180,25 +180,25 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
         <!-- Meanings & Definition -->
         <section class="space-y-3 p-4 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/70 dark:border-slate-700/50">
           <div>
-            <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+            <h3 class="text-sm sm:text-base font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
               {{ t.wordModal.meaningZh }}
             </h3>
             <ul class="mt-1.5 space-y-1">
-              <li v-for="(m, idx) in word.meanings" :key="idx" class="text-sm text-slate-800 dark:text-slate-100">
-                <span v-if="m.partOfSpeech" class="text-xs text-indigo-600 dark:text-indigo-400 mr-1.5 font-medium">
+              <li v-for="(m, idx) in word.meanings" :key="idx" class="text-base sm:text-lg text-slate-800 dark:text-slate-100">
+                <span v-if="m.partOfSpeech" class="text-sm sm:text-base text-indigo-600 dark:text-indigo-400 mr-1.5 font-medium">
                   {{ m.partOfSpeech }}
                 </span>
                 <span>{{ m.zh }}</span>
-                <span v-if="m.contextHint" class="text-xs text-slate-500 ml-1">({{ m.contextHint }})</span>
+                <span v-if="m.contextHint" class="text-sm sm:text-base text-slate-500 ml-1">({{ m.contextHint }})</span>
               </li>
             </ul>
           </div>
 
           <div class="pt-2 border-t border-slate-200/70 dark:border-slate-700/60">
-            <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+            <h3 class="text-sm sm:text-base font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
               {{ t.wordModal.definitionEn }}
             </h3>
-            <p class="mt-1 text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+            <p class="mt-1 text-base sm:text-lg text-slate-700 dark:text-slate-300 leading-relaxed">
               {{ word.definitionEn }}
             </p>
           </div>
@@ -208,7 +208,7 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
               <span
                 v-for="f in word.forms"
                 :key="f"
-                class="px-2 py-0.5 text-xs rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300"
+                class="px-2 py-0.5 text-sm sm:text-base rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300"
               >
                 {{ f }}
               </span>
@@ -218,7 +218,7 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
 
         <!-- Collocations -->
         <section v-if="word.collocations.length" class="space-y-2">
-          <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+          <h3 class="text-sm sm:text-base font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
             {{ t.wordModal.collocations }}
           </h3>
           <div class="grid grid-cols-1 gap-1.5">
@@ -228,27 +228,27 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
               class="flex items-center justify-between gap-2 px-3 py-2 rounded-lg bg-slate-50 dark:bg-slate-800/50 text-sm"
             >
               <span class="font-medium text-slate-800 dark:text-slate-100">{{ col.en }}</span>
-              <span v-if="col.zh" class="text-xs text-slate-500 dark:text-slate-400">{{ col.zh }}</span>
+              <span v-if="col.zh" class="text-sm sm:text-base text-slate-500 dark:text-slate-400">{{ col.zh }}</span>
             </div>
           </div>
         </section>
 
         <!-- Mastery selector & stats -->
         <section v-if="vocabRecord" class="space-y-2">
-          <div class="flex items-center justify-between">
-            <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-sm sm:text-base font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
               {{ t.wordModal.mastery }}
             </h3>
-            <span class="text-xs text-slate-500 dark:text-slate-400">
+            <span class="text-sm sm:text-base text-slate-500 dark:text-slate-400">
               Exposure: {{ vocabRecord.exposureCount }} · Recall: {{ vocabRecord.activeRecallCount }} · ✓{{ vocabRecord.quizCorrectCount }}/✗{{ vocabRecord.quizWrongCount }}
             </span>
           </div>
-          <div class="grid grid-cols-5 gap-1.5">
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-2">
             <button
               v-for="status in masteryOptions"
               :key="status"
               type="button"
-              class="px-2 py-1.5 rounded-lg text-xs font-medium border transition-colors"
+              class="px-2 py-1.5 rounded-lg text-sm sm:text-base font-medium border transition-colors"
               :class="
                 vocabRecord.masteryStatus === status
                   ? 'bg-indigo-600 border-indigo-600 text-white'
@@ -263,7 +263,7 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
 
         <!-- Current Scene Examples -->
         <section v-if="currentSceneExamples.length" class="space-y-2">
-          <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+          <h3 class="text-sm sm:text-base font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
             {{ t.wordModal.currentSceneExamples }}
           </h3>
           <div class="space-y-2">
@@ -272,15 +272,15 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
               :key="seg.id"
               class="p-3 rounded-lg bg-indigo-50/60 dark:bg-indigo-950/30 border border-indigo-200/60 dark:border-indigo-800/50 space-y-1"
             >
-              <p class="text-sm text-slate-900 dark:text-slate-100 leading-relaxed">{{ seg.textEn }}</p>
-              <p class="text-xs text-slate-600 dark:text-slate-400">{{ seg.textZh }}</p>
+              <p class="text-base sm:text-lg text-slate-900 dark:text-slate-100 leading-relaxed">{{ seg.textEn }}</p>
+              <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400">{{ seg.textZh }}</p>
             </div>
           </div>
         </section>
 
         <!-- Other Scene Examples -->
         <section v-if="otherSceneExamples.length" class="space-y-2">
-          <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+          <h3 class="text-sm sm:text-base font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
             {{ t.wordModal.otherSceneExamples }}
           </h3>
           <div class="space-y-2">
@@ -289,11 +289,11 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
               :key="idx"
               class="p-3 rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200/70 dark:border-slate-700/50 space-y-1"
             >
-              <div class="text-[11px] font-medium text-indigo-600 dark:text-indigo-400">
+              <div class="text-sm sm:text-base font-medium text-indigo-600 dark:text-indigo-400">
                 {{ ex.sceneTitle }}
               </div>
-              <p class="text-sm text-slate-800 dark:text-slate-200">{{ ex.exampleEn }}</p>
-              <p v-if="ex.exampleZh" class="text-xs text-slate-500 dark:text-slate-400">{{ ex.exampleZh }}</p>
+              <p class="text-base sm:text-lg text-slate-800 dark:text-slate-200">{{ ex.exampleEn }}</p>
+              <p v-if="ex.exampleZh" class="text-sm sm:text-base text-slate-500 dark:text-slate-400">{{ ex.exampleZh }}</p>
             </div>
           </div>
         </section>

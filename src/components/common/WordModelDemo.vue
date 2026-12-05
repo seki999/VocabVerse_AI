@@ -38,8 +38,8 @@ function partStyle(part: WordPart) {
 <template>
   <section v-if="model" class="space-y-3 rounded-2xl border border-slate-200 p-4 dark:border-slate-700" :aria-label="isZh ? '3D 单词讲解' : '3D word demonstration'">
     <div class="flex flex-wrap items-center justify-between gap-2">
-      <h3 class="font-semibold">{{ isZh ? '3D 单词讲解' : '3D word demonstration' }}</h3>
-      <span class="text-xs text-slate-500">{{ isZh ? '拖动旋转 · 点击部件名称查看位置' : 'Drag to rotate · Select a part to highlight it' }}</span>
+      <h3 class="text-lg sm:text-xl font-semibold">{{ isZh ? '3D 单词讲解' : '3D word demonstration' }}</h3>
+      <span class="text-sm sm:text-base text-slate-500">{{ isZh ? '拖动旋转 · 点击部件名称查看位置' : 'Drag to rotate · Select a part to highlight it' }}</span>
     </div>
     <div class="viewport touch-none cursor-grab overflow-hidden rounded-xl bg-slate-950 active:cursor-grabbing"
       aria-hidden="true" @pointerdown="grab" @pointermove="drag" @lostpointercapture="pointer = null">
@@ -50,7 +50,7 @@ function partStyle(part: WordPart) {
         </div>
       </div>
     </div>
-    <div class="flex flex-wrap gap-2 text-sm">
+    <div class="flex flex-wrap gap-2 text-base sm:text-lg">
       <button type="button" class="rounded-lg bg-indigo-600 px-3 py-1.5 text-white" @click="assembled = !assembled">
         {{ assembled ? (isZh ? '返回起始状态' : 'Return to start') : (isZh ? '播放演示' : 'Play demonstration') }}
       </button>
@@ -58,14 +58,14 @@ function partStyle(part: WordPart) {
       <button type="button" class="control" :aria-label="isZh ? '向右旋转' : 'Rotate right'" @click="yaw += 30">↷</button>
       <button type="button" class="control" @click="pitch = -27; yaw = -34; selected = null">{{ isZh ? '重置视角' : 'Reset view' }}</button>
     </div>
-    <div class="flex flex-wrap gap-2 text-xs">
+    <div class="flex flex-wrap gap-2 text-sm sm:text-base">
       <button v-for="(part, index) in model.parts" :key="part.en" type="button" class="control inline-flex items-center gap-1.5"
         :aria-pressed="selected === index" @click="selected = selected === index ? null : index">
         <span class="size-2.5 rounded-full" :style="{ background: part.color }" />
         {{ isZh ? part.zh : part.en }}
       </button>
     </div>
-    <p class="text-sm text-slate-700 dark:text-slate-200">{{ isZh ? model.zh : model.en }}</p>
+    <p class="text-base sm:text-lg text-slate-700 dark:text-slate-200">{{ isZh ? model.zh : model.en }}</p>
   </section>
 </template>
 
