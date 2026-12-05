@@ -4,6 +4,7 @@ export interface WordPart {
   color: string
   size: [number, number, number]
   place: [number, number, number]
+  disappearsOnPlay?: boolean
   startOffset?: [number, number, number]
 }
 
@@ -14,6 +15,16 @@ interface WordModel {
 }
 
 export const wordModels: Record<string, WordModel | undefined> = {
+  extinguish: {
+    en: 'The flame goes out when the candle is extinguished. The wick remains.',
+    zh: '蜡烛被熄灭后，火焰消失，灯芯仍在。',
+    parts: [
+      { en: 'Candle', zh: '蜡烛', color: '#f5e6c8', size: [44, 62, 44], place: [0, 25, 0] },
+      { en: 'Wick', zh: '灯芯', color: '#64748b', size: [5, 12, 5], place: [0, -11, 0] },
+      { en: 'Outer flame', zh: '外焰', color: '#fb923c', size: [17, 25, 17], place: [0, -27, 0], disappearsOnPlay: true },
+      { en: 'Flame tip', zh: '焰尖', color: '#fde047', size: [8, 12, 8], place: [2, -43, 0], disappearsOnPlay: true }
+    ]
+  },
   glue: {
     en: 'The yellow glue layer joins the blue and orange boards.',
     zh: '黄色胶层夹在蓝色和橙色木板之间，把两块木板粘在一起。',

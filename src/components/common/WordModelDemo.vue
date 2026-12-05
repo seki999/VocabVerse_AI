@@ -31,7 +31,7 @@ function partStyle(part: WordPart) {
     value + (assembled.value ? 0 : part.startOffset?.[index] ?? 0)
   )
   return { '--w': w + 'px', '--h': h + 'px', '--d': d + 'px', '--color': part.color,
-    transform: `translate3d(${x}px, ${y}px, ${z}px)` }
+    transform: `translate3d(${x}px, ${y}px, ${z}px) scale(${assembled.value && part.disappearsOnPlay ? 0 : 1})` }
 }
 </script>
 
