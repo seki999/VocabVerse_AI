@@ -7,6 +7,7 @@ import { useVocabularyStore } from '@/stores/vocabulary'
 import { useCoursesStore } from '@/stores/courses'
 import { audioEngine } from '@/services/audioEngine'
 import { useToastStore } from '@/stores/toast'
+import WordModelDemo from '@/components/common/WordModelDemo.vue'
 
 const props = defineProps<{
   open: boolean
@@ -106,13 +107,13 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
   <Teleport to="body">
     <div
       v-if="open && word"
-      class="fixed inset-0 z-50 flex items-center justify-end bg-slate-950/60 backdrop-blur-xs"
+      class="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-slate-950/60 backdrop-blur-xs"
       role="dialog"
       aria-modal="true"
       @click.self="emit('close')"
     >
       <div
-        class="w-full max-w-lg h-full overflow-y-auto bg-white dark:bg-slate-900 border-l border-slate-200 dark:border-slate-800 shadow-2xl p-6 flex flex-col gap-5"
+        class="w-full max-w-3xl max-h-full overscroll-contain overflow-y-auto rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl p-6 flex flex-col gap-5"
       >
         <!-- Header -->
         <div class="flex items-start justify-between gap-3">
@@ -173,6 +174,8 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
             {{ vocabRecord?.inReviewQueue ? t.wordModal.inReview : t.wordModal.addToReview }}
           </button>
         </div>
+
+        <WordModelDemo :key="word.lemma" :lemma="word.lemma" :is-zh="settingsStore.settings.locale === 'zh'" />
 
         <!-- Meanings & Definition -->
         <section class="space-y-3 p-4 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/70 dark:border-slate-700/50">
