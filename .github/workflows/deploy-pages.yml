@@ -31,6 +31,7 @@ jobs:
           VITE_BASE_URL: ${{ steps.pages.outputs.base_path }}/
       - uses: actions/upload-pages-artifact@v4
         with:
+          retention-days: 1
           path: dist
 
   deploy:
